@@ -18,7 +18,8 @@ export function build(files) {
   }
   const phrases = (files['phrases.json']?.phrases || []).map(p => ({ ...p, fr: asList(p.fr), en: asList(p.en) }));
   const verbs = (files['verbs.json']?.verbs || []).map(([base, past, pp, fr]) => ({ id: slug(base), base, past, pp, fr }));
-  return { course, units: course.units, lessons, themes, words, phrases, verbs };
+  return { course, units: course.units, lessons, themes, words, phrases, verbs,
+    pron: files['pron.json']?.groups || [], roleplays: files['roleplays.json']?.roleplays || [] };
 }
 
 /** Réponses acceptées pour un temps de verbe noté « was/were » ou « learnt/learned ». */

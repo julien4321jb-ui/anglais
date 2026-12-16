@@ -1,5 +1,5 @@
 {
- "rev": "5d9b523c11",
+ "rev": "7166d31955",
  "files": [
   {
    "f": "course.json",
@@ -80,6 +80,14 @@
   {
    "f": "phrases.json",
    "h": "dd5b8e9c5e"
+  },
+  {
+   "f": "pron.json",
+   "h": "b3301ae230"
+  },
+  {
+   "f": "roleplays.json",
+   "h": "33006239ac"
   },
   {
    "f": "verbs.json",

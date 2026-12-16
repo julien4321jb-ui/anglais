@@ -10,7 +10,12 @@ export const blank = () => ({
   days: [],       // jours d'activité (série)
   fav: {},        // favoris : "g:<leçon>", "w:<mot>", "p:<phrase>"
   errors: [],     // erreurs récentes (serviront aux révisions ciblées)
-  stats: { answers: 0, correct: 0, spokenSec: 0, listenedSec: 0, pron: [] },
+  sounds: {},     // score moyen par son (phonème) : { n, sum }
+  chats: [],      // bilans des conversations avec l'IA
+  seen: {},       // exercices déjà faits (pour proposer d'abord les nouveaux)
+  custom: [],     // mots ajoutés depuis les podcasts
+  gen: { words: [], phrases: [], ex: [], dialogues: [], listening: [], log: [] }, // contenu généré pour toi
+  stats: { answers: 0, correct: 0, spokenSec: 0, listenedSec: 0, pron: [], challenges: [] },
   newDay: { d: '', n: 0 },
   settings: { accent: 'en-GB', voice: '', rate: 0.95, dailyNew: 10 }
 });

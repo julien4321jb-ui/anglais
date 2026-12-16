@@ -182,3 +182,51 @@ small{display:block;font-size:14px;color:var(--mute)}
 #nav a[aria-current=page]{color:var(--ink)}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--nav) + 14px + env(safe-area-inset-bottom));z-index:11;margin:0;padding:10px 16px;border-radius:10px;background:var(--ink);color:var(--bg);font-size:15px;max-width:90vw}
 .page>.wrap>.blk{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
+
+/* Phase 2 : micro, prononciation, shadowing, conversation, clés */
+.micbox{display:flex;flex-direction:column;align-items:center;gap:8px;margin:18px 0 6px}
+.mic{--c:var(--red);--lvl:0;width:84px;height:84px;border-radius:50%;border:0;background:var(--c);color:#fff;display:grid;place-items:center;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;box-shadow:0 0 0 calc(var(--lvl)*18px) color-mix(in srgb,var(--c) 25%,transparent);transition:box-shadow .08s,transform .1s}
+.mic svg{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.mic.on{transform:scale(1.08);--c:#a3101b}
+.mic:disabled{opacity:.5}
+.mic-status{margin:0;font-size:15px;color:var(--mute);text-align:center;min-height:1.5em}
+.heard{font-size:15px;color:var(--mute);margin:6px 0}
+.pw{font-size:20px;line-height:1.8;margin:10px 0}
+.pw span{padding:1px 3px;border-radius:4px}
+.pw .g{color:var(--ok)}.pw .m{color:#b7791f;background:color-mix(in srgb,#b7791f 12%,transparent)}.pw .b{color:var(--red);background:color-mix(in srgb,var(--red) 12%,transparent);font-weight:700}
+.pw .om{color:var(--mute);text-decoration:line-through}.pw .ins{color:var(--mute);font-style:italic}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.sc-pill{font-size:14px;padding:3px 10px;border-radius:99px;border:1px solid currentColor}
+.sc-pill.g,.ok{color:var(--ok)}.sc-pill.m{color:#b7791f}.sc-pill.b,.bad{color:var(--red)}
+.pcard{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:12px 0;background:var(--card)}
+.ptext{display:flex;gap:8px;align-items:center;font-size:19px;margin:0}
+.big-text{font-size:24px;line-height:1.35;margin:14px 0}
+.pairs{list-style:none;padding:0;display:grid;gap:8px}
+.pairs li{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pairs .vs{color:var(--mute);margin:0 6px}
+.sounds{list-style:none;padding:0;display:grid;gap:8px}
+.sounds li{display:grid;grid-template-columns:56px 1fr auto;gap:10px;align-items:center}
+.warn{border-left:4px solid #b7791f;background:color-mix(in srgb,#b7791f 10%,transparent);padding:8px 14px;border-radius:8px;margin:14px 0}
+.warn p{margin:0}
+.tile.wide{display:block;margin:16px 0}
+.btnlink{display:inline-block;text-decoration:none;padding:10px 16px;border-radius:12px}
+.linkbtn{background:none;border:0;padding:0;text-decoration:underline;color:var(--blue)}
+.small{font-size:15px;padding:6px 12px}
+.chat .sbar .wrap{display:flex;align-items:center;gap:12px}
+.ctitle{flex:1}
+.endbtn{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 14px;font-size:15px}
+.msgs{display:flex;flex-direction:column;gap:10px;margin:14px 0 8px}
+.msg{max-width:86%;padding:10px 14px;border-radius:16px;display:flex;gap:6px;align-items:flex-end}
+.msg p{margin:0}
+.msg.ai{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px}
+.msg.me{align-self:flex-end;background:color-mix(in srgb,var(--c,#0d5c63) 14%,var(--bg));border-bottom-right-radius:4px}
+.composer{position:sticky;bottom:calc(var(--nav) + env(safe-area-inset-bottom));background:var(--bg);padding:4px 0 10px;display:flex;flex-direction:column;align-items:center;border-top:1px solid var(--line)}
+.corr{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0}
+.corr p{margin:4px 0}.corr .bad{text-decoration:line-through;text-decoration-thickness:1px}
+.corr .good{color:var(--ok);font-weight:600}.corr .why{font-size:15px;color:var(--mute)}
+.tag{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.key details{margin:8px 0}.key summary{cursor:pointer;color:var(--blue)}
+.key ol{padding-left:22px}.key li{margin:6px 0}
+.kstate{font-size:14px;color:var(--ok);font-weight:400}
+.kmsg{min-height:1.4em;font-size:15px}
+.field input[type=password],.field input[type=text]{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}

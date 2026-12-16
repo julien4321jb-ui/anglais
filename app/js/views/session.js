@@ -4,6 +4,9 @@ import { app } from '../state.js';
 import { check, shuffle } from '../core/match.js';
 import { speak } from '../core/tts.js';
 import { esc, vars, pct, speakBtn, plural } from '../ui.js';
+import { micHTML, bindMic } from './mic.js';
+import { SpeechError } from '../core/speech.js';
+import { NoAIError } from '../core/ai.js';
 
 const GRADES = [[1, 'Raté'], [3, 'Difficile'], [4, 'Correct'], [5, 'Facile']];
 
@@ -32,16 +35,30 @@ export function runSession(el, o) {
       ans = `<input class="in" type="text" lang="${lang}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="Ta réponse" placeholder="${lang === 'en' ? 'Ta réponse en anglais' : 'Ta réponse en français'}">`;
     } else if (it.kind === 'choice') {
       ans = `<div class="opts">${it.options.map((x, j) => `<button data-j="${j}">${esc(x)}</button>`).join('')}</div>`;
+    } else if (it.kind === 'speak') {
+      ans = micHTML() + '<p class="heard" hidden></p>';
     } else if (it.kind === 'order') {
       it._words = it._words || shuffle(it.words, i * 7919 + it.words.length);
       ans = `<div class="line" aria-label="Ta phrase"></div><div class="chips">${it._words.map((w, j) => `<button class="chip" data-w="${j}">${esc(w)}</button>`).join('')}</div>`;
     }
-    const main = it.kind === 'flash' ? 'Voir la réponse' : it.kind === 'choice' ? '' : 'Vérifier';
+    const main = it.kind === 'flash' ? 'Voir la réponse' : it.kind === 'choice' || it.kind === 'speak' ? '' : 'Vérifier';
     body.innerHTML = `${it.hint ? `<p class="hint">${it.hint}</p>` : ''}<div class="prompt">${it.prompt}</div>${ans}
       <div class="fb" hidden></div>
-      <div class="acts">${it.kind === 'text' || it.kind === 'order' ? '<button class="ghost" data-act="skip">Je ne sais pas</button>' : ''}${main ? `<button class="primary" data-act="go">${main}</button>` : ''}</div>`;
+      <div class="acts">${it.kind === 'speak' ? '<button class="ghost" data-act="skip">Je ne sais pas</button><button class="ghost" data-act="type">Écrire plutôt</button>' : ''}${it.kind === 'text' || it.kind === 'order' ? '<button class="ghost" data-act="skip">Je ne sais pas</button>' : ''}${main ? `<button class="primary" data-act="go">${main}</button>` : ''}</div>`;
     const inp = body.querySelector('.in');
     if (inp) inp.focus();
+    if (it.kind === 'speak') {
+      const mic = bindMic(body.querySelector('.micbox'), { maxSec: 25, onDone: async rec => {
+        try {
+          const r = await it.listen(rec);
+          const h = body.querySelector('.heard'); h.hidden = false; h.innerHTML = r.heardHTML || ('J\'ai entendu : « ' + esc(r.heard || '…') + ' »');
+          body.querySelector('.micbox').hidden = true;
+          feedback({ ...r, given: r.heard || '' });
+        } catch (e) {
+          mic.set(e instanceof SpeechError || e instanceof NoAIError ? e.message : 'Analyse impossible. Réessaie.');
+        }
+      } });
+    }
   }
 
   function feedback(res) {
@@ -92,7 +109,8 @@ export function runSession(el, o) {
     const it = items[i];
     const act = e.target.closest('[data-act]')?.dataset.act;
     if (act === 'next') { next(); return; }
-    if (act === 'skip' && !done) { submit(true); return; }
+    if (act === 'skip' && !done) { if (it.kind === 'speak') { feedback({ ok: false, typo: false, given: '', expected: it.answers[0] }); return; } submit(true); return; }
+    if (act === 'type' && !done) { items[i] = { ...it, kind: 'text' }; show(); return; }
     if (act === 'go' && !done) {
       if (it.kind === 'flash') {
         body.querySelector('.fb').innerHTML = it.back; body.querySelector('.fb').hidden = false; body.querySelector('.fb').className = 'fb';

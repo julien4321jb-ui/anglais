@@ -2,7 +2,7 @@
 import { app } from './state.js';
 import { build } from './core/content.js';
 import { setToday, today } from './core/dates.js';
-import { speak } from './core/tts.js';
+import { speak, setNeuralVoices } from './core/tts.js';
 import { $, toast } from './ui.js';
 import { DATA_VERSION } from './core/store.js';
 import { routes } from './views/routes.js';
@@ -19,6 +19,7 @@ let REV = '';
 async function loadContent() {
   const [cfg, idx] = await Promise.all([getJSON('config.json'), getJSON('data/index.json')]);
   app.CFG = cfg;
+  setNeuralVoices(cfg.voices);
   if (idx.rev === REV) return false;
   // L'empreinte fait partie de l'adresse : un fichier modifié est retéléchargé, les autres viennent du cache.
   const entries = await Promise.all(idx.files.map(async f => [f.f, await getJSON(`data/${f.f}?h=${f.h}`)]));
@@ -32,7 +33,7 @@ export function parseHash() {
   const [path, qs] = (location.hash.slice(1) || '/').split('?');
   return { parts: path.split('/').filter(Boolean).map(decodeURIComponent), q: new URLSearchParams(qs || '') };
 }
-const TABS = { '': 'today', parcours: 'parcours', unit: 'parcours', speak: 'speak', me: 'me', favs: 'me', settings: 'me' };
+const TABS = { '': 'today', parcours: 'parcours', unit: 'parcours', mission: 'parcours', speak: 'speak', pron: 'speak', shadow: 'speak', chat: 'speak', challenge: 'speak', errors: 'speak', me: 'me', favs: 'me', keys: 'me' };
 function render() {
   if (!app.C) return;
   const { parts, q } = parseHash();

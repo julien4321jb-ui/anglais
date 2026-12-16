@@ -11,13 +11,15 @@ const dateFr = d => parse(d).toLocaleDateString('fr-FR', { weekday: 'long', day:
 /** Prochaine étape à faire dans une unité, et son adresse. */
 export function nextStep(u) {
   const r = app.S.units[u.id] || {};
-  const k = ['g', 'v', 't'].find(k => !(k in r)) || ['g', 'v', 't'].sort((a, b) => (r[a] || 0) - (r[b] || 0))[0];
+  const ks = STEPS.filter(s => s.phase <= PHASE).map(s => s.k);
+  const k = ks.find(k => !(k in r)) || [...ks].sort((a, b) => (r[a] || 0) - (r[b] || 0))[0];
   return { k, name: STEPS.find(s => s.k === k).name, href: stepHref(u, k) };
 }
 export function stepHref(u, k) {
   if (k === 'g') return `#/grammar/${u.grammar}?unit=${u.id}`;
   if (k === 'v') return `#/vocab/${u.vocab}?unit=${u.id}`;
   if (k === 't') return `#/translate/run?unit=${u.id}`;
+  if (k === 'o') return `#/mission/${u.id}`;
   return '';
 }
 

@@ -1,11 +1,13 @@
 // Écrans d'apprentissage : grammaire, vocabulaire, révisions, traduction, verbes irréguliers.
 import { app } from '../state.js';
 import { best } from '../core/store.js';
-import { currentUnit, dueKeys, newWords } from '../core/progress.js';
+import { currentUnit, dueKeys, newWords, activeSteps } from '../core/progress.js';
 import { isDue } from '../core/srs.js';
 import { shuffle } from '../core/match.js';
 import { runSession } from './session.js';
-import { grammarItems, wordChoice, wordChoiceFr, wordText, wordFlash, wordReview, phraseItem, verbItem } from './items.js';
+import { grammarItems, wordChoice, wordChoiceFr, wordText, wordFlash, wordReview, phraseItem, verbItem, lessonOralItems, phraseOral, oralWord } from './items.js';
+import { hasAzure, hasGroq } from '../core/keys.js';
+import { PHASE } from '../state.js';
 import { esc, rich, vars, pct, plural, speakBtn, favBtn, svg } from '../ui.js';
 
 const unitParam = q => app.C.units.find(u => u.id === q.get('unit')) || null;
@@ -13,14 +15,15 @@ const back = (u, fallback) => u ? `#/unit/${u.id}` : fallback;
 const head = (mod, title, sub = '', crumb = '') => `<div class="hero" style="${vars(app.color(mod))}"><div class="wrap">
   ${crumb ? `<p class="crumb"><a href="${crumb}">← Retour</a></p>` : ''}<p class="k">${esc(app.mod(mod).name)}</p><h1>${title}</h1>${sub ? `<p class="sub">${sub}</p>` : ''}</div></div>`;
 /** Enregistre le score d'une étape d'unité et renvoie un message si l'unité vient d'être validée. */
-function unitDone(u, k, score) {
+export function unitDone(u, k, score) {
   if (!u) return '';
   const before = app.S.units[u.id] ? { ...app.S.units[u.id] } : {};
   app.S.units[u.id] = app.S.units[u.id] || {};
   best(app.S.units[u.id], k, score);
   const pass = app.CFG.unitPass;
-  const avg = r => ['g', 'v', 't'].reduce((t, s) => t + (r[s] || 0), 0) / 3;
-  const all = r => ['g', 'v', 't'].every(s => s in r);
+  const keys = activeSteps(PHASE).map(s => s.k);
+  const avg = r => keys.reduce((t, s) => t + (r[s] || 0), 0) / keys.length;
+  const all = r => keys.every(s => s in r);
   if (all(app.S.units[u.id]) && avg(app.S.units[u.id]) >= pass && !(all(before) && avg(before) >= pass)) {
     const nxt = currentUnit(app.C.units, app.S, app.opts());
     return `<p class="win">Unité validée ! ${nxt ? `Prochaine unité : <a href="#/unit/${nxt.id}">${esc(nxt.title)}</a>${nxt.level !== u.level ? ` — tu passes au niveau ${esc(nxt.level)} 🎉` : ''}` : ''}</p>`;
@@ -43,6 +46,10 @@ export function grammar(el, [id, sub], q) {
   const L = C.lessons.get(id);
   if (!L) { el.innerHTML = '<div class="wrap"><p class="empty">Leçon introuvable.</p></div>'; return; }
   const u = unitParam(q);
+  if (sub === 'oral') {
+    runSession(el, { color: app.color('grammar'), back: `#/grammar/${id}${u ? '?unit=' + u.id : ''}`, items: shuffle(lessonOralItems(L)) });
+    return;
+  }
   if (sub === 'ex') {
     runSession(el, { color: app.color('grammar'), back: `#/grammar/${id}${u ? '?unit=' + u.id : ''}`, items: grammarItems(L),
       onDone: score => { best(S.lessons, id, score); return unitDone(u, 'g', score); } });
@@ -56,8 +63,8 @@ export function grammar(el, [id, sub], q) {
       `<div class="trap"><p class="bad" lang="en"><s>${esc(bad)}</s></p><p class="good" lang="en">${esc(good)} ${speakBtn(good)}</p><p class="why">${rich(why)}</p></div>`).join('')}</section>` : ''}
     <a class="primary big-btn" href="#/grammar/${id}/ex${u ? '?unit=' + u.id : ''}">Faire les exercices (${L.ex.length})</a>
     ${L.id in S.lessons ? `<p class="meta center">Meilleur score : ${pct(S.lessons[L.id])}</p>` : ''}
-    ${L.oral?.length ? `<section class="blk soon-blk"><h3>À l'oral (phase 2)</h3><p class="meta">Avec le micro, tu diras ces phrases et l'app vérifiera la forme grammaticale. En attendant, entraîne-toi à voix haute :</p>
-      <ul class="exs">${L.oral.map(([fr, en]) => `<li>${speakBtn(en[0])}<span><span>${esc(fr)}</span><small lang="en">${esc(en[0])}</small></span></li>`).join('')}</ul></section>` : ''}
+    ${L.oral?.length ? `<section class="blk"><h3>À l'oral</h3><p class="meta">Tu dis la phrase en anglais, l'app vérifie la forme grammaticale de ce qu'elle a entendu.${hasAzure() || hasGroq() ? '' : ' Il faut une clé Azure ou Groq (Moi → Clés).'}</p>
+      <a class="primary big-btn" href="#/grammar/${id}/oral${u ? '?unit=' + u.id : ''}">Exercice oral (${L.oral.length} phrases)</a></section>` : ''}
   </div>`;
 }
 
@@ -131,7 +138,8 @@ export function translate(el, [sub], q) {
       const rank = p => { const r = S.srs['p:' + p.id]; return !r ? 1 : isDue(r) ? 0 : 2; };
       pool = shuffle(pool).sort((a, b) => rank(a) - rank(b)).slice(0, +q.get('n') || 10);
     }
-    const items = shuffle(pool).map((p, k) => phraseItem(p, dir === 'mix' ? (k % 2 ? 'fr' : 'en') : dir));
+    const oral = q.get('mode') === 'oral';
+    const items = shuffle(pool).map((p, k) => oral ? phraseOral(p) : phraseItem(p, dir === 'mix' ? (k % 2 ? 'fr' : 'en') : dir));
     runSession(el, { color: app.color('translate'), back: u ? `#/unit/${u.id}` : '#/translate', items, onDone: score => unitDone(u, 't', score) });
     return;
   }
@@ -142,10 +150,13 @@ export function translate(el, [sub], q) {
     <h2 class="sec">Phrases</h2><div class="list">
       <button class="row" data-go="n=10"><span><b>Mon niveau</b><span class="meta">10 phrases des unités déjà ouvertes, révisions d'abord</span></span></button>
       ${levels.map(l => `<button class="row" data-go="level=${l}&n=10"><span><b>Niveau ${l}</b><span class="meta">10 phrases au hasard</span></span></button>`).join('')}
-    </div><p class="meta">Le mode oral (dire la traduction au lieu de l'écrire) arrive en phase 2.</p></div>`;
+    </div>
+    <h2 class="sec">Mode</h2><div class="seg" role="radiogroup" aria-label="Mode de réponse"><label><input type="radio" name="mode" value="write" checked> À l'écrit</label><label><input type="radio" name="mode" value="oral"> À l'oral</label></div>
+    <p class="meta">À l'oral, tu dis la traduction anglaise de la phrase française (micro et clé Azure ou Groq nécessaires).</p></div>`;
   el.addEventListener('click', e => {
     const b = e.target.closest('[data-go]'); if (!b) return;
-    location.hash = `#/translate/run?${b.dataset.go}&dir=${el.querySelector('input[name=dir]:checked').value}`;
+    const mode = el.querySelector('input[name=mode]:checked').value;
+    location.hash = `#/translate/run?${b.dataset.go}&dir=${mode === 'oral' ? 'en' : el.querySelector('input[name=dir]:checked').value}${mode === 'oral' ? '&mode=oral' : ''}`;
   });
 }
 
@@ -171,4 +182,18 @@ export function verbs(el, [sub]) {
     el.querySelectorAll('tbody tr').forEach(tr => { tr.hidden = !!t && !tr.dataset.k.includes(t); });
   });
   el.querySelector('tbody').addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.dataset.say) e.target.click(); });
+}
+
+// ---------- Mission orale d'une unité ----------
+export function mission(el, [id]) {
+  const { C } = app;
+  const u = C.units.find(x => x.id === id);
+  if (!u) { el.innerHTML = '<div class="wrap"><p class="empty">Unité introuvable.</p></div>'; return; }
+  const L = C.lessons.get(u.grammar), T = C.themes.get(u.vocab);
+  const items = [
+    ...shuffle(lessonOralItems(L)).slice(0, 4),
+    ...shuffle(C.phrases.filter(p => p.u === u.id)).slice(0, 4).map(phraseOral),
+    ...shuffle(T ? T.words : []).slice(0, 4).map(oralWord)
+  ];
+  runSession(el, { color: app.color('chat'), back: `#/unit/${u.id}`, items, onDone: score => unitDone(u, 'o', score) });
 }

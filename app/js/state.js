@@ -3,7 +3,7 @@ import { load, save } from './core/store.js';
 import { today } from './core/dates.js';
 import { markDay } from './core/progress.js';
 
-export const PHASE = 1; // étapes et modules disponibles dans cette version
+export const PHASE = 2; // étapes et modules disponibles dans cette version
 export const app = {
   S: load(localStorage),
   C: null,

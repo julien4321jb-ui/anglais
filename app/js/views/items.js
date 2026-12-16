@@ -7,6 +7,8 @@ import { forms } from '../core/content.js';
 import { today } from '../core/dates.js';
 import { countNew } from '../core/progress.js';
 import { esc, rich } from '../ui.js';
+import { transcribe, assess } from '../core/speech.js';
+import { wordsHTML } from './mic.js';
 
 /**
  * Met à jour la révision espacée d'un élément. Le calendrier n'avance que pour un élément nouveau
@@ -99,3 +101,45 @@ export function verbItem(v) {
     onResult: res => { srsUpdate('iv:' + v.id, res); err('verbs', v.id, res); }
   };
 }
+
+// ---------- Réponses à l'oral (phase 2) ----------
+
+/**
+ * Phrase à dire : ce qui est reconnu (mot pour mot) est comparé aux réponses acceptées.
+ * Azure est préféré à Whisper car il « corrige » moins les fautes de grammaire.
+ */
+export function oralSentence({ prompt, hint = 'Dis la phrase en anglais.', answers, explain = '', recap, onResult }) {
+  return {
+    kind: 'speak', lang: 'en', hint, prompt, answers, explain, recap, say: answers[0], showAnswer: true, typos: true, onResult,
+    async listen(rec) {
+      const t = await transcribe(rec.wav);
+      const r1 = check(t.lexical, answers), r2 = check(t.text, answers);
+      const r = r1.ok ? r1 : r2;
+      return { ...r, heard: t.text || t.lexical };
+    }
+  };
+}
+
+/** Mot à prononcer : réussi si Azure l'a entendu en entier et assez clairement. */
+export function oralWord(w) {
+  const ref = forms(w.en)[0];
+  return {
+    kind: 'speak', lang: 'en', hint: 'Dis le mot en anglais.', prompt: `<p class="word">${esc(w.fr)}</p>`, answers: forms(w.en), say: ref, recap: esc(w.fr), showAnswer: true,
+    async listen(rec) {
+      const a = await assess(rec.wav, ref);
+      const ok = (a.completeness ?? 0) >= 80 && (a.accuracy ?? 0) >= 60;
+      return { ok, typo: false, expected: ref, heard: a.text, heardHTML: `${wordsHTML(a.words, esc)}<span class="meta">Prononciation : ${Math.round(a.pron ?? a.accuracy ?? 0)} / 100</span>` };
+    },
+    onResult: res => { srsUpdate('w:' + w.id, res); err('vocab-oral', w.id, res); }
+  };
+}
+
+export const lessonOralItems = lesson => (lesson.oral || []).map(([fr, en], k) => oralSentence({
+  prompt: `<p class="sent">${esc(fr)}</p>`, answers: en, recap: esc(fr),
+  onResult: res => err('grammar-oral', lesson.id + '#o' + k, res)
+}));
+
+export const phraseOral = p => oralSentence({
+  prompt: `<p class="sent">${esc(p.fr[0])}</p>`, hint: 'Dis la traduction en anglais.', answers: p.en, recap: esc(p.fr[0]),
+  onResult: res => { srsUpdate('p:' + p.id, res); err('translate-oral', p.id, res); }
+});
