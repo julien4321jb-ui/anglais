@@ -55,6 +55,7 @@ export function newWords(units, vocabByTheme, S, { limit = 10, day = today(), op
   const cur = currentUnit(units, S, opts);
   const upto = cur ? units.indexOf(cur) : units.length - 1;
   const out = [];
+  for (const w of vocabByTheme.get('mine')?.words || []) if (!S.srs['w:' + w.id] && out.length < left) out.push(w);
   for (const u of units.slice(0, upto + 1)) for (const w of vocabByTheme.get(u.vocab)?.words || []) {
     if (!S.srs['w:' + w.id] && out.length < left) out.push(w);
   }

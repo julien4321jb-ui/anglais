@@ -2,8 +2,9 @@
 import { load, save } from './core/store.js';
 import { today } from './core/dates.js';
 import { markDay } from './core/progress.js';
+import { build } from './core/content.js';
 
-export const PHASE = 2; // étapes et modules disponibles dans cette version
+export const PHASE = 3; // étapes et modules disponibles dans cette version
 export const app = {
   S: load(localStorage),
   C: null,
@@ -13,6 +14,13 @@ export const app = {
   answered(ok) {
     markDay(app.S, today());
     app.S.stats.answers++; if (ok) app.S.stats.correct++;
+  },
+  /** Ajoute un mot à « Mes mots » (cartes) et reconstruit le contenu. */
+  addWord(w) {
+    if (app.C.words.has(w.id)) return false;
+    app.S.custom.push(w); app.save();
+    app.C = build(app.files, app.S.custom);
+    return true;
   },
   mod: id => app.CFG.modules.find(m => m.id === id),
   color: id => app.mod(id)?.color || '#45474d',

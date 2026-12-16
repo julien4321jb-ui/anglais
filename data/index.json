@@ -1,9 +1,13 @@
 {
- "rev": "7166d31955",
+ "rev": "37a11f51fa",
  "files": [
   {
    "f": "course.json",
-   "h": "456a193145"
+   "h": "99f73b3d2d"
+  },
+  {
+   "f": "dialogues.json",
+   "h": "4a48572882"
   },
   {
    "f": "grammar/comparatives.json",
@@ -78,8 +82,16 @@
    "h": "be6c204efb"
   },
   {
+   "f": "listening.json",
+   "h": "e051572f58"
+  },
+  {
    "f": "phrases.json",
    "h": "dd5b8e9c5e"
+  },
+  {
+   "f": "podcasts.json",
+   "h": "1cd7a591bf"
   },
   {
    "f": "pron.json",

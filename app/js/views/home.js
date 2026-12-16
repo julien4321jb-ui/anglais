@@ -20,6 +20,8 @@ export function stepHref(u, k) {
   if (k === 'v') return `#/vocab/${u.vocab}?unit=${u.id}`;
   if (k === 't') return `#/translate/run?unit=${u.id}`;
   if (k === 'o') return `#/mission/${u.id}`;
+  if (k === 'd') return `#/dialogues/${u.dialogue}?unit=${u.id}`;
+  if (k === 'l') return `#/listening/${u.listening}?unit=${u.id}`;
   return '';
 }
 

@@ -1,0 +1,2513 @@
+{
+ "items": [
+  {
+   "id": "d-a2-01",
+   "level": "A2",
+   "unit": "a2-01",
+   "title": "Le matin chez des colocataires",
+   "fr": "Emma et Tom partagent un appartement. Ils parlent de leurs habitudes du matin.",
+   "who": {
+    "A": "Emma",
+    "B": "Tom"
+   },
+   "lines": [
+    [
+     "A",
+     "Morning, Tom! You're up early today.",
+     "Salut Tom ! Tu es levé tôt aujourd'hui."
+    ],
+    [
+     "B",
+     "Yes, I usually get up at eight, but I've got a meeting at nine.",
+     "Oui, d'habitude je me lève à huit heures, mais j'ai une réunion à neuf heures."
+    ],
+    [
+     "A",
+     "I always get up at half past six. I go for a run before work.",
+     "Moi, je me lève toujours à six heures et demie. Je vais courir avant le travail."
+    ],
+    [
+     "B",
+     "Every day? I don't know how you do it.",
+     "Tous les jours ? Je ne sais pas comment tu fais."
+    ],
+    [
+     "A",
+     "Well, not on Sundays. On Sundays I stay in bed until ten.",
+     "Enfin, pas le dimanche. Le dimanche, je reste au lit jusqu'à dix heures."
+    ],
+    [
+     "B",
+     "Do you have breakfast before or after your run?",
+     "Tu prends ton petit-déjeuner avant ou après ta course ?"
+    ],
+    [
+     "A",
+     "After. I have a shower, then I have some toast and a coffee.",
+     "Après. Je prends une douche, puis je mange des tartines et je bois un café."
+    ],
+    [
+     "B",
+     "I never have breakfast. I just drink a cup of tea on the bus.",
+     "Moi, je ne prends jamais de petit-déjeuner. Je bois juste une tasse de thé dans le bus."
+    ],
+    [
+     "A",
+     "That's not very healthy, you know!",
+     "Ce n'est pas très sain, tu sais !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "What time does Tom usually get up?",
+     "o": [
+      "At eight o'clock",
+      "At half past six",
+      "At nine o'clock"
+     ]
+    },
+    {
+     "q": "What does Emma do before work?",
+     "o": [
+      "She goes for a run",
+      "She has a meeting",
+      "She takes the bus"
+     ]
+    },
+    {
+     "q": "When does Emma stay in bed until ten?",
+     "o": [
+      "On Sundays",
+      "Every day",
+      "On Saturdays"
+     ]
+    },
+    {
+     "q": "What does Tom have in the morning?",
+     "o": [
+      "A cup of tea",
+      "Toast and coffee",
+      "Nothing at all"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-a2-02",
+   "level": "A2",
+   "unit": "a2-02",
+   "title": "Au téléphone avec maman",
+   "fr": "Lucy appelle sa mère pendant le week-end. Tout le monde est occupé.",
+   "who": {
+    "A": "Lucy",
+    "B": "Mum"
+   },
+   "lines": [
+    [
+     "A",
+     "Hi Mum, it's me. What are you doing?",
+     "Salut maman, c'est moi. Qu'est-ce que tu fais ?"
+    ],
+    [
+     "B",
+     "Oh, hello love! I'm cooking lunch. Your dad's watching the football.",
+     "Oh, bonjour ma chérie ! Je prépare le déjeuner. Ton père regarde le foot."
+    ],
+    [
+     "A",
+     "As usual! And where's Jack?",
+     "Comme d'habitude ! Et où est Jack ?"
+    ],
+    [
+     "B",
+     "He's upstairs. I think he's studying for his exams, but he's probably playing video games.",
+     "Il est en haut. Je pense qu'il révise ses examens, mais il joue sans doute aux jeux vidéo."
+    ],
+    [
+     "A",
+     "Ha! And Grandma? Is she staying with you this week?",
+     "Ha ! Et mamie ? Elle passe la semaine chez vous ?"
+    ],
+    [
+     "B",
+     "Yes, she's sitting in the garden. She's reading a book in the sun.",
+     "Oui, elle est assise dans le jardin. Elle lit un livre au soleil."
+    ],
+    [
+     "A",
+     "Lucky her! It's raining here in Manchester.",
+     "Elle a de la chance ! Ici, à Manchester, il pleut."
+    ],
+    [
+     "B",
+     "Are you working this weekend?",
+     "Tu travailles ce week-end ?"
+    ],
+    [
+     "A",
+     "No, I'm having a quiet day at home. I'm cleaning my flat.",
+     "Non, je passe une journée tranquille à la maison. Je fais le ménage dans mon appartement."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What is Lucy's mother doing?",
+     "o": [
+      "She's cooking lunch",
+      "She's watching football",
+      "She's reading a book"
+     ]
+    },
+    {
+     "q": "Where is Jack?",
+     "o": [
+      "Upstairs",
+      "In the garden",
+      "In Manchester"
+     ]
+    },
+    {
+     "q": "What's the weather like in Manchester?",
+     "o": [
+      "It's raining",
+      "It's sunny",
+      "It's snowing"
+     ]
+    },
+    {
+     "q": "What is Lucy doing today?",
+     "o": [
+      "Cleaning her flat",
+      "Working",
+      "Visiting her parents"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-a2-03",
+   "level": "A2",
+   "unit": "a2-03",
+   "title": "Au café",
+   "fr": "Sam commande au comptoir d'un café londonien.",
+   "who": {
+    "A": "Barista",
+    "B": "Sam"
+   },
+   "lines": [
+    [
+     "A",
+     "Hi there, what can I get you?",
+     "Bonjour, qu'est-ce que je vous sers ?"
+    ],
+    [
+     "B",
+     "Can I have a large cappuccino, please?",
+     "Je peux avoir un grand cappuccino, s'il vous plaît ?"
+    ],
+    [
+     "A",
+     "Sure. Do you want regular milk or oat milk?",
+     "Bien sûr. Lait normal ou lait d'avoine ?"
+    ],
+    [
+     "B",
+     "Oat milk, please. How much is the carrot cake?",
+     "Lait d'avoine, s'il vous plaît. Combien coûte le gâteau aux carottes ?"
+    ],
+    [
+     "A",
+     "It's three pounds fifty. It's homemade.",
+     "Trois livres cinquante. Il est fait maison."
+    ],
+    [
+     "B",
+     "OK, one slice, please. Which sandwiches are vegetarian?",
+     "D'accord, une part, s'il vous plaît. Quels sandwichs sont végétariens ?"
+    ],
+    [
+     "A",
+     "The cheese and tomato and the egg mayo. Is that to eat in or take away?",
+     "Le fromage-tomate et l'œuf-mayonnaise. C'est sur place ou à emporter ?"
+    ],
+    [
+     "B",
+     "To eat in. Where can I sit?",
+     "Sur place. Où est-ce que je peux m'asseoir ?"
+    ],
+    [
+     "A",
+     "Anywhere you like. That's seven twenty, please.",
+     "Où vous voulez. Ça fait sept livres vingt, s'il vous plaît."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What drink does Sam order?",
+     "o": [
+      "A large cappuccino",
+      "A small tea",
+      "An orange juice"
+     ]
+    },
+    {
+     "q": "How much is the carrot cake?",
+     "o": [
+      "£3.50",
+      "£7.20",
+      "£3.15"
+     ]
+    },
+    {
+     "q": "Which sandwich is vegetarian?",
+     "o": [
+      "Cheese and tomato",
+      "Chicken",
+      "Tuna"
+     ]
+    },
+    {
+     "q": "Does Sam eat in or take away?",
+     "o": [
+      "Eat in",
+      "Take away",
+      "We don't know"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-a2-04",
+   "level": "A2",
+   "unit": "a2-04",
+   "title": "Retour de vacances",
+   "fr": "Deux collègues parlent de leurs vacances au retour au bureau.",
+   "who": {
+    "A": "Priya",
+    "B": "Mark"
+   },
+   "lines": [
+    [
+     "A",
+     "Welcome back, Mark! How was your holiday?",
+     "Bon retour, Mark ! C'était comment, tes vacances ?"
+    ],
+    [
+     "B",
+     "It was great, thanks. We went to Scotland for a week.",
+     "C'était super, merci. On est allés en Écosse pendant une semaine."
+    ],
+    [
+     "A",
+     "Lovely! How did you get there?",
+     "Génial ! Comment vous y êtes allés ?"
+    ],
+    [
+     "B",
+     "We took the train from London to Edinburgh. It took about four and a half hours.",
+     "On a pris le train de Londres à Édimbourg. Ça a pris environ quatre heures et demie."
+    ],
+    [
+     "A",
+     "And what did you do?",
+     "Et qu'est-ce que vous avez fait ?"
+    ],
+    [
+     "B",
+     "We visited the castle and we walked a lot. Then we rented a car and drove to the Highlands.",
+     "On a visité le château et on a beaucoup marché. Ensuite, on a loué une voiture et on est allés dans les Highlands."
+    ],
+    [
+     "A",
+     "Did you have good weather?",
+     "Vous avez eu beau temps ?"
+    ],
+    [
+     "B",
+     "Not really. It rained almost every day! But the views were amazing.",
+     "Pas vraiment. Il a plu presque tous les jours ! Mais les paysages étaient magnifiques."
+    ],
+    [
+     "A",
+     "Did you see the Loch Ness monster?",
+     "Vous avez vu le monstre du Loch Ness ?"
+    ],
+    [
+     "B",
+     "No, but I bought a T-shirt with Nessie on it!",
+     "Non, mais j'ai acheté un t-shirt avec Nessie dessus !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "Where did Mark go on holiday?",
+     "o": [
+      "Scotland",
+      "Ireland",
+      "Wales"
+     ]
+    },
+    {
+     "q": "How did he travel to Edinburgh?",
+     "o": [
+      "By train",
+      "By plane",
+      "By car"
+     ]
+    },
+    {
+     "q": "What was the weather like?",
+     "o": [
+      "It rained a lot",
+      "It was hot and sunny",
+      "It snowed"
+     ]
+    },
+    {
+     "q": "What did Mark buy?",
+     "o": [
+      "A T-shirt",
+      "A map",
+      "A book"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-a2-05",
+   "level": "A2",
+   "unit": "a2-05",
+   "title": "Un témoin dans la rue",
+   "fr": "Une policière interroge un témoin après un accident de vélo.",
+   "who": {
+    "A": "Officer",
+    "B": "Mr"
+   },
+   "lines": [
+    [
+     "A",
+     "Excuse me, sir. Did you see the accident?",
+     "Excusez-moi, monsieur. Vous avez vu l'accident ?"
+    ],
+    [
+     "B",
+     "Yes, I did. I was standing at the bus stop.",
+     "Oui. J'étais à l'arrêt de bus."
+    ],
+    [
+     "A",
+     "What was happening when the accident happened?",
+     "Que se passait-il au moment de l'accident ?"
+    ],
+    [
+     "B",
+     "Well, a woman was riding her bike down the street. She wasn't going very fast.",
+     "Eh bien, une femme descendait la rue à vélo. Elle n'allait pas très vite."
+    ],
+    [
+     "A",
+     "And the car?",
+     "Et la voiture ?"
+    ],
+    [
+     "B",
+     "A red car was coming out of the car park. The driver was looking at his phone.",
+     "Une voiture rouge sortait du parking. Le conducteur regardait son téléphone."
+    ],
+    [
+     "A",
+     "Was it raining at the time?",
+     "Il pleuvait à ce moment-là ?"
+    ],
+    [
+     "B",
+     "No, but the road was wet because it was raining all morning.",
+     "Non, mais la route était mouillée parce qu'il avait plu toute la matinée."
+    ],
+    [
+     "A",
+     "Thank you, that's very helpful. Can I have your phone number?",
+     "Merci, c'est très utile. Je peux avoir votre numéro de téléphone ?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "Where was Mr Hill?",
+     "o": [
+      "At the bus stop",
+      "In the car park",
+      "In a shop"
+     ]
+    },
+    {
+     "q": "What was the woman doing?",
+     "o": [
+      "Riding a bike",
+      "Driving a car",
+      "Waiting for a bus"
+     ]
+    },
+    {
+     "q": "What was the driver doing?",
+     "o": [
+      "Looking at his phone",
+      "Talking to a passenger",
+      "Eating"
+     ]
+    },
+    {
+     "q": "Why was the road wet?",
+     "o": [
+      "It rained in the morning",
+      "Someone washed it",
+      "It was snowing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-a2-06",
+   "level": "A2",
+   "unit": "a2-06",
+   "title": "Quel téléphone choisir ?",
+   "fr": "Une cliente compare deux téléphones avec un vendeur.",
+   "who": {
+    "A": "Assistant",
+    "B": "Nadia"
+   },
+   "lines": [
+    [
+     "A",
+     "Hello, can I help you?",
+     "Bonjour, je peux vous aider ?"
+    ],
+    [
+     "B",
+     "Yes, I'm looking for a new phone. What's the difference between these two?",
+     "Oui, je cherche un nouveau téléphone. Quelle est la différence entre ces deux-là ?"
+    ],
+    [
+     "A",
+     "Well, this one is cheaper. It's two hundred pounds. The other one is four hundred.",
+     "Eh bien, celui-ci est moins cher. Il coûte deux cents livres. L'autre coûte quatre cents."
+    ],
+    [
+     "B",
+     "Is the expensive one better?",
+     "Le cher est-il meilleur ?"
+    ],
+    [
+     "A",
+     "The camera is much better, and the battery lasts longer.",
+     "L'appareil photo est bien meilleur, et la batterie dure plus longtemps."
+    ],
+    [
+     "B",
+     "Which one is lighter? I want something small.",
+     "Lequel est le plus léger ? Je veux quelque chose de petit."
+    ],
+    [
+     "A",
+     "The cheaper one is smaller and lighter. It's the lightest phone in the shop.",
+     "Le moins cher est plus petit et plus léger. C'est le téléphone le plus léger du magasin."
+    ],
+    [
+     "B",
+     "I don't take many photos, so I'll take the cheaper one. Can I pay by card?",
+     "Je ne prends pas beaucoup de photos, donc je vais prendre le moins cher. Je peux payer par carte ?"
+    ],
+    [
+     "A",
+     "Of course.",
+     "Bien sûr."
+    ]
+   ],
+   "q": [
+    {
+     "q": "How much is the cheaper phone?",
+     "o": [
+      "£200",
+      "£400",
+      "£300"
+     ]
+    },
+    {
+     "q": "What is better on the expensive phone?",
+     "o": [
+      "The camera and the battery",
+      "The size",
+      "The colour"
+     ]
+    },
+    {
+     "q": "Why does Nadia choose the cheaper phone?",
+     "o": [
+      "She doesn't take many photos",
+      "It's the newest",
+      "The battery is better"
+     ]
+    },
+    {
+     "q": "How does she want to pay?",
+     "o": [
+      "By card",
+      "In cash",
+      "By phone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-a2-07",
+   "level": "A2",
+   "unit": "a2-07",
+   "title": "Projets pour le week-end",
+   "fr": "Deux amis organisent leur samedi.",
+   "who": {
+    "A": "Ben",
+    "B": "Chloe"
+   },
+   "lines": [
+    [
+     "A",
+     "What are you doing this weekend?",
+     "Tu fais quoi ce week-end ?"
+    ],
+    [
+     "B",
+     "On Saturday morning I'm playing tennis with my sister. Why?",
+     "Samedi matin, je joue au tennis avec ma sœur. Pourquoi ?"
+    ],
+    [
+     "A",
+     "I'm going to see the new Spider-Man film on Saturday evening. Do you want to come?",
+     "Je vais voir le nouveau film Spider-Man samedi soir. Tu veux venir ?"
+    ],
+    [
+     "B",
+     "I'd love to! What time does it start?",
+     "Avec plaisir ! Ça commence à quelle heure ?"
+    ],
+    [
+     "A",
+     "The film starts at eight, at the cinema in town.",
+     "Le film commence à huit heures, au cinéma du centre-ville."
+    ],
+    [
+     "B",
+     "Great. I think it's going to rain, so a film is a good idea.",
+     "Super. Je crois qu'il va pleuvoir, donc un film, c'est une bonne idée."
+    ],
+    [
+     "A",
+     "Shall we have dinner before? There's a nice pizza place next to the cinema.",
+     "On dîne avant ? Il y a une bonne pizzeria à côté du cinéma."
+    ],
+    [
+     "B",
+     "Good idea. I'll book a table for half past six.",
+     "Bonne idée. Je réserve une table pour six heures et demie."
+    ],
+    [
+     "A",
+     "Perfect. See you on Saturday!",
+     "Parfait. À samedi !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "What is Chloe doing on Saturday morning?",
+     "o": [
+      "Playing tennis",
+      "Going to the cinema",
+      "Working"
+     ]
+    },
+    {
+     "q": "What time does the film start?",
+     "o": [
+      "At eight",
+      "At half past six",
+      "At seven"
+     ]
+    },
+    {
+     "q": "Why is a film a good idea?",
+     "o": [
+      "It's going to rain",
+      "The tickets are cheap",
+      "Chloe loves Spider-Man"
+     ]
+    },
+    {
+     "q": "Who is going to book the table?",
+     "o": [
+      "Chloe",
+      "Ben",
+      "Chloe's sister"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-a2-08",
+   "level": "A2",
+   "unit": "a2-08",
+   "title": "Chez le pharmacien",
+   "fr": "Un client explique ses symptômes à une pharmacienne.",
+   "who": {
+    "A": "Pharmacist",
+    "B": "David"
+   },
+   "lines": [
+    [
+     "A",
+     "Good afternoon. How can I help?",
+     "Bonjour. Que puis-je faire pour vous ?"
+    ],
+    [
+     "B",
+     "I've got a terrible cold. I've got a sore throat and a headache.",
+     "J'ai un rhume terrible. J'ai mal à la gorge et à la tête."
+    ],
+    [
+     "A",
+     "Have you got a temperature?",
+     "Vous avez de la fièvre ?"
+    ],
+    [
+     "B",
+     "I don't think so. But I can't sleep at night because I'm coughing.",
+     "Je ne crois pas. Mais je n'arrive pas à dormir la nuit parce que je tousse."
+    ],
+    [
+     "A",
+     "OK. You should take these tablets three times a day. You mustn't take more than six a day.",
+     "D'accord. Vous devriez prendre ces comprimés trois fois par jour. Vous ne devez pas en prendre plus de six par jour."
+    ],
+    [
+     "B",
+     "Do I have to take them with food?",
+     "Est-ce que je dois les prendre en mangeant ?"
+    ],
+    [
+     "A",
+     "Yes, you have to take them after meals. And you should drink lots of water.",
+     "Oui, vous devez les prendre après les repas. Et vous devriez boire beaucoup d'eau."
+    ],
+    [
+     "B",
+     "Can I go to work?",
+     "Je peux aller travailler ?"
+    ],
+    [
+     "A",
+     "You can, but you should stay at home if you feel worse. If it doesn't get better in a week, you must see a doctor.",
+     "Vous pouvez, mais vous devriez rester chez vous si ça empire. Si ça ne va pas mieux dans une semaine, vous devez consulter un médecin."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What's wrong with David?",
+     "o": [
+      "He has a bad cold",
+      "He broke his arm",
+      "He has a stomach ache"
+     ]
+    },
+    {
+     "q": "How many tablets can he take in one day?",
+     "o": [
+      "Six at most",
+      "Three at most",
+      "Ten"
+     ]
+    },
+    {
+     "q": "When does he have to take them?",
+     "o": [
+      "After meals",
+      "Before bed",
+      "Every hour"
+     ]
+    },
+    {
+     "q": "When must he see a doctor?",
+     "o": [
+      "If he isn't better in a week",
+      "Tomorrow",
+      "Never"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-a2-09",
+   "level": "A2",
+   "unit": "a2-09",
+   "title": "L'entretien de stage",
+   "fr": "Une responsable pose des questions à un candidat sur son expérience.",
+   "who": {
+    "A": "Ms",
+    "B": "Hugo"
+   },
+   "lines": [
+    [
+     "A",
+     "So, Hugo, have you ever worked in a hotel?",
+     "Alors Hugo, avez-vous déjà travaillé dans un hôtel ?"
+    ],
+    [
+     "B",
+     "Yes, I have. I've worked at a hotel in Lyon for two years.",
+     "Oui. Je travaille dans un hôtel à Lyon depuis deux ans."
+    ],
+    [
+     "A",
+     "What do you do there?",
+     "Qu'est-ce que vous y faites ?"
+    ],
+    [
+     "B",
+     "I work at reception. I've met a lot of English-speaking guests.",
+     "Je travaille à la réception. J'ai rencontré beaucoup de clients anglophones."
+    ],
+    [
+     "A",
+     "Have you ever lived abroad?",
+     "Avez-vous déjà vécu à l'étranger ?"
+    ],
+    [
+     "B",
+     "No, I haven't, but I've travelled a lot. I've been to Ireland three times.",
+     "Non, mais j'ai beaucoup voyagé. Je suis allé trois fois en Irlande."
+    ],
+    [
+     "A",
+     "How long have you studied English?",
+     "Depuis combien de temps étudiez-vous l'anglais ?"
+    ],
+    [
+     "B",
+     "Since I was eleven. And I've taken evening classes since September.",
+     "Depuis l'âge de onze ans. Et je prends des cours du soir depuis septembre."
+    ],
+    [
+     "A",
+     "Very good. Have you got any questions for me?",
+     "Très bien. Avez-vous des questions à me poser ?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "Where does Hugo work now?",
+     "o": [
+      "In a hotel in Lyon",
+      "In an Irish restaurant",
+      "In a school"
+     ]
+    },
+    {
+     "q": "How long has he worked there?",
+     "o": [
+      "For two years",
+      "For six months",
+      "Since he was eleven"
+     ]
+    },
+    {
+     "q": "How many times has he been to Ireland?",
+     "o": [
+      "Three times",
+      "Never",
+      "Once"
+     ]
+    },
+    {
+     "q": "Since when has he taken evening classes?",
+     "o": [
+      "Since September",
+      "Since last year",
+      "Since he was eleven"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-b1-01",
+   "level": "B1",
+   "unit": "b1-01",
+   "title": "Une journée catastrophe",
+   "fr": "Alice raconte à son ami une journée où tout est allé de travers.",
+   "who": {
+    "A": "Alice",
+    "B": "Josh"
+   },
+   "lines": [
+    [
+     "A",
+     "You won't believe the day I had yesterday.",
+     "Tu ne vas pas croire la journée que j'ai eue hier."
+    ],
+    [
+     "B",
+     "Why? What happened?",
+     "Pourquoi ? Qu'est-ce qui s'est passé ?"
+    ],
+    [
+     "A",
+     "When I got to the station, the train had already left. I'd forgotten to set my alarm.",
+     "Quand je suis arrivée à la gare, le train était déjà parti. J'avais oublié de mettre mon réveil."
+    ],
+    [
+     "B",
+     "Oh no! Were you late for work?",
+     "Oh non ! Tu étais en retard au travail ?"
+    ],
+    [
+     "A",
+     "An hour late. And my boss was furious because I had promised to give a presentation at nine.",
+     "Une heure de retard. Et ma cheffe était furieuse parce que j'avais promis de faire une présentation à neuf heures."
+    ],
+    [
+     "B",
+     "That's awful. Did the presentation go well in the end?",
+     "C'est horrible. La présentation s'est bien passée finalement ?"
+    ],
+    [
+     "A",
+     "Not really. I realised I had left my laptop on the train!",
+     "Pas vraiment. Je me suis rendu compte que j'avais laissé mon ordinateur dans le train !"
+    ],
+    [
+     "B",
+     "You're joking! Did you get it back?",
+     "Tu plaisantes ! Tu l'as récupéré ?"
+    ],
+    [
+     "A",
+     "Yes, luckily someone had given it to the lost property office. I was so relieved.",
+     "Oui, heureusement quelqu'un l'avait déposé aux objets trouvés. J'étais tellement soulagée."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Why did Alice miss her train?",
+     "o": [
+      "She had forgotten to set her alarm",
+      "The train was early",
+      "She went to the wrong station"
+     ]
+    },
+    {
+     "q": "Why was her boss angry?",
+     "o": [
+      "Alice had promised to give a presentation",
+      "Alice had lost a client",
+      "Alice had broken her laptop"
+     ]
+    },
+    {
+     "q": "Where had Alice left her laptop?",
+     "o": [
+      "On the train",
+      "At home",
+      "In the office"
+     ]
+    },
+    {
+     "q": "How did Alice feel at the end?",
+     "o": [
+      "Relieved",
+      "Furious",
+      "Bored"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-b1-02",
+   "level": "B1",
+   "unit": "b1-02",
+   "title": "Vol annulé",
+   "fr": "Un voyageur apprend au comptoir que son vol est annulé.",
+   "who": {
+    "A": "Agent",
+    "B": "Paul"
+   },
+   "lines": [
+    [
+     "A",
+     "I'm sorry, sir, but your flight to Dublin has been cancelled because of the storm.",
+     "Je suis désolée, monsieur, mais votre vol pour Dublin a été annulé à cause de la tempête."
+    ],
+    [
+     "B",
+     "Cancelled? But I have a meeting there tomorrow morning!",
+     "Annulé ? Mais j'ai une réunion là-bas demain matin !"
+    ],
+    [
+     "A",
+     "If the weather improves, there's a flight at six tomorrow morning. I can put you on it.",
+     "Si le temps s'améliore, il y a un vol à six heures demain matin. Je peux vous mettre dessus."
+    ],
+    [
+     "B",
+     "And if that one's cancelled too?",
+     "Et si celui-là est annulé aussi ?"
+    ],
+    [
+     "A",
+     "If it's cancelled, you'll get a full refund, or you can take the ferry.",
+     "S'il est annulé, vous serez entièrement remboursé, ou vous pourrez prendre le ferry."
+    ],
+    [
+     "B",
+     "Where will I sleep tonight?",
+     "Où est-ce que je vais dormir ce soir ?"
+    ],
+    [
+     "A",
+     "The airline will pay for a hotel. If you show this voucher at the Airport Inn, they'll give you a room and dinner.",
+     "La compagnie paiera l'hôtel. Si vous montrez ce bon à l'Airport Inn, ils vous donneront une chambre et le dîner."
+    ],
+    [
+     "B",
+     "OK. Unless I hear from you, I'll be back here at five.",
+     "D'accord. Sauf si j'ai de vos nouvelles, je serai de retour ici à cinq heures."
+    ],
+    [
+     "A",
+     "Perfect. We'll send you a text if anything changes.",
+     "Parfait. Nous vous enverrons un SMS si quelque chose change."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Why was the flight cancelled?",
+     "o": [
+      "Because of a storm",
+      "Because of a strike",
+      "Because the plane was full"
+     ]
+    },
+    {
+     "q": "What will happen if the morning flight is cancelled?",
+     "o": [
+      "Paul will get a refund",
+      "Paul will stay at the airport",
+      "Paul will miss nothing"
+     ]
+    },
+    {
+     "q": "Who will pay for the hotel?",
+     "o": [
+      "The airline",
+      "Paul",
+      "Paul's company"
+     ]
+    },
+    {
+     "q": "How will the airline contact Paul?",
+     "o": [
+      "By text message",
+      "By email",
+      "By phone call"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-b1-03",
+   "level": "B1",
+   "unit": "b1-03",
+   "title": "Si je gagnais au loto…",
+   "fr": "Deux amies imaginent ce qu'elles feraient avec beaucoup d'argent, puis parlent de regrets.",
+   "who": {
+    "A": "Grace",
+    "B": "Sophie"
+   },
+   "lines": [
+    [
+     "A",
+     "What would you do if you won the lottery?",
+     "Qu'est-ce que tu ferais si tu gagnais au loto ?"
+    ],
+    [
+     "B",
+     "I'd buy a little house by the sea and I'd stop working. What about you?",
+     "J'achèterais une petite maison au bord de la mer et j'arrêterais de travailler. Et toi ?"
+    ],
+    [
+     "A",
+     "I wouldn't stop working, but I'd travel more. And I'd give some money to an environmental charity.",
+     "Je n'arrêterais pas de travailler, mais je voyagerais plus. Et je donnerais de l'argent à une association pour l'environnement."
+    ],
+    [
+     "B",
+     "That's nice. If I were you, I'd plant a forest!",
+     "C'est gentil. Si j'étais toi, je planterais une forêt !"
+    ],
+    [
+     "A",
+     "Ha! Do you have any regrets, Sophie?",
+     "Ha ! Tu as des regrets, Sophie ?"
+    ],
+    [
+     "B",
+     "Well, if I had studied harder at school, I would have gone to university.",
+     "Eh bien, si j'avais plus travaillé à l'école, je serais allée à l'université."
+    ],
+    [
+     "A",
+     "But if you'd gone to university, you wouldn't have met Daniel at the café!",
+     "Mais si tu étais allée à l'université, tu n'aurais pas rencontré Daniel au café !"
+    ],
+    [
+     "B",
+     "That's true. I'm happy I didn't, then!",
+     "C'est vrai. Alors, je suis contente de ne pas y être allée !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "What would Sophie buy?",
+     "o": [
+      "A house by the sea",
+      "A forest",
+      "A café"
+     ]
+    },
+    {
+     "q": "Would Grace stop working?",
+     "o": [
+      "No, she'd travel more",
+      "Yes, immediately",
+      "She doesn't know"
+     ]
+    },
+    {
+     "q": "What does Sophie regret?",
+     "o": [
+      "Not studying harder",
+      "Meeting Daniel",
+      "Buying a house"
+     ]
+    },
+    {
+     "q": "Where did Sophie meet Daniel?",
+     "o": [
+      "At a café",
+      "At university",
+      "By the sea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-b1-04",
+   "level": "B1",
+   "unit": "b1-04",
+   "title": "Visite d'usine",
+   "fr": "Un guide explique comment le chocolat est fabriqué.",
+   "who": {
+    "A": "Guide",
+    "B": "Visitor"
+   },
+   "lines": [
+    [
+     "A",
+     "Welcome to the factory. This building was built in 1905, and chocolate has been made here ever since.",
+     "Bienvenue à l'usine. Ce bâtiment a été construit en 1905 et on y fabrique du chocolat depuis."
+    ],
+    [
+     "B",
+     "Where do the cocoa beans come from?",
+     "D'où viennent les fèves de cacao ?"
+    ],
+    [
+     "A",
+     "They're grown in Ghana and Ecuador. They're picked by hand and dried in the sun.",
+     "Elles sont cultivées au Ghana et en Équateur. Elles sont cueillies à la main et séchées au soleil."
+    ],
+    [
+     "B",
+     "And what happens when they arrive here?",
+     "Et que se passe-t-il quand elles arrivent ici ?"
+    ],
+    [
+     "A",
+     "First, they're roasted. Then the shells are removed and the beans are crushed into a paste.",
+     "D'abord, elles sont torréfiées. Ensuite, les coques sont enlevées et les fèves sont écrasées en pâte."
+    ],
+    [
+     "B",
+     "Is the chocolate made by machines?",
+     "Le chocolat est-il fabriqué par des machines ?"
+    ],
+    [
+     "A",
+     "Mostly, yes. But every bar is checked by a person before it's packed.",
+     "En grande partie, oui. Mais chaque tablette est vérifiée par une personne avant d'être emballée."
+    ],
+    [
+     "B",
+     "How many bars are produced every day?",
+     "Combien de tablettes sont produites chaque jour ?"
+    ],
+    [
+     "A",
+     "About fifty thousand. And at the end of the tour, you'll be given a free sample!",
+     "Environ cinquante mille. Et à la fin de la visite, on vous offrira un échantillon gratuit !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "When was the building built?",
+     "o": [
+      "In 1905",
+      "In 1950",
+      "In 2005"
+     ]
+    },
+    {
+     "q": "Where are the beans grown?",
+     "o": [
+      "In Ghana and Ecuador",
+      "In England",
+      "In Brazil and Peru"
+     ]
+    },
+    {
+     "q": "What is done by a person?",
+     "o": [
+      "Every bar is checked",
+      "The beans are roasted",
+      "The beans are crushed"
+     ]
+    },
+    {
+     "q": "How many bars are made every day?",
+     "o": [
+      "About 50,000",
+      "About 5,000",
+      "About 500,000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-b1-05",
+   "level": "B1",
+   "unit": "b1-05",
+   "title": "Tu as vu les infos ?",
+   "fr": "Deux voisins discutent d'une nouvelle annoncée par le maire.",
+   "who": {
+    "A": "Ruth",
+    "B": "Kevin"
+   },
+   "lines": [
+    [
+     "A",
+     "Did you hear what the mayor said on the news last night?",
+     "Tu as entendu ce que le maire a dit aux infos hier soir ?"
+    ],
+    [
+     "B",
+     "No, I missed it. What did he say?",
+     "Non, je l'ai raté. Qu'est-ce qu'il a dit ?"
+    ],
+    [
+     "A",
+     "He said that they were going to close the town centre to cars on Saturdays.",
+     "Il a dit qu'ils allaient fermer le centre-ville aux voitures le samedi."
+    ],
+    [
+     "B",
+     "Really? When?",
+     "Vraiment ? Quand ?"
+    ],
+    [
+     "A",
+     "He said it would start next month. He told journalists the air was too polluted.",
+     "Il a dit que ça commencerait le mois prochain. Il a dit aux journalistes que l'air était trop pollué."
+    ],
+    [
+     "B",
+     "The shop owners won't be happy. My brother says he'll lose customers.",
+     "Les commerçants ne vont pas être contents. Mon frère dit qu'il va perdre des clients."
+    ],
+    [
+     "A",
+     "The mayor said that more buses would run on Saturdays.",
+     "Le maire a dit qu'il y aurait plus de bus le samedi."
+    ],
+    [
+     "B",
+     "Did he say if parking would be free outside the centre?",
+     "Il a dit si le stationnement serait gratuit en dehors du centre ?"
+    ],
+    [
+     "A",
+     "He asked people to give their opinion online. You should tell him!",
+     "Il a demandé aux gens de donner leur avis en ligne. Tu devrais lui dire !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "What is the mayor going to do?",
+     "o": [
+      "Close the town centre to cars on Saturdays",
+      "Build a new car park",
+      "Stop the buses"
+     ]
+    },
+    {
+     "q": "Why?",
+     "o": [
+      "The air is too polluted",
+      "There are too many accidents",
+      "The roads are old"
+     ]
+    },
+    {
+     "q": "Who is worried about losing customers?",
+     "o": [
+      "Kevin's brother",
+      "The mayor",
+      "Ruth"
+     ]
+    },
+    {
+     "q": "What did the mayor ask people to do?",
+     "o": [
+      "Give their opinion online",
+      "Use their cars less",
+      "Vote next month"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-b1-06",
+   "level": "B1",
+   "unit": "b1-06",
+   "title": "Le cours du soir",
+   "fr": "Deux personnes se rencontrent à la pause d'un cours du soir.",
+   "who": {
+    "A": "Leo",
+    "B": "Hannah"
+   },
+   "lines": [
+    [
+     "A",
+     "Is this the class that starts at seven?",
+     "C'est bien le cours qui commence à sept heures ?"
+    ],
+    [
+     "B",
+     "Yes, it's the photography course. Are you the person who emailed the teacher yesterday?",
+     "Oui, c'est le cours de photo. Tu es la personne qui a envoyé un mail au prof hier ?"
+    ],
+    [
+     "A",
+     "That's me. I'm Leo. I'm looking for a course where I can learn the basics.",
+     "C'est moi. Je suis Leo. Je cherche un cours où je peux apprendre les bases."
+    ],
+    [
+     "B",
+     "You'll love it. The teacher, whose photos are in the National Gallery, is brilliant.",
+     "Tu vas adorer. Le prof, dont les photos sont à la National Gallery, est génial."
+    ],
+    [
+     "A",
+     "Wow. What kind of camera do you need?",
+     "Waouh. Il faut quel genre d'appareil ?"
+    ],
+    [
+     "B",
+     "Any camera that has a manual mode. The one I use is quite old.",
+     "N'importe quel appareil qui a un mode manuel. Celui que j'utilise est assez vieux."
+    ],
+    [
+     "A",
+     "And is there homework?",
+     "Et il y a des devoirs ?"
+    ],
+    [
+     "B",
+     "Yes, every week there's a theme. Last week it was \"the place where you grew up\".",
+     "Oui, chaque semaine il y a un thème. La semaine dernière, c'était « l'endroit où tu as grandi »."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What kind of course is it?",
+     "o": [
+      "Photography",
+      "Painting",
+      "Cooking"
+     ]
+    },
+    {
+     "q": "Who emailed the teacher yesterday?",
+     "o": [
+      "Leo",
+      "Hannah",
+      "The teacher's friend"
+     ]
+    },
+    {
+     "q": "Where are the teacher's photos?",
+     "o": [
+      "In the National Gallery",
+      "In a magazine",
+      "On a website"
+     ]
+    },
+    {
+     "q": "What camera do you need?",
+     "o": [
+      "One with a manual mode",
+      "A new one",
+      "A phone"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-b1-07",
+   "level": "B1",
+   "unit": "b1-07",
+   "title": "À la machine à café",
+   "fr": "Deux collègues parlent du travail avec des question tags.",
+   "who": {
+    "A": "Olivia",
+    "B": "James"
+   },
+   "lines": [
+    [
+     "A",
+     "You're the new project manager, aren't you?",
+     "Tu es le nouveau chef de projet, non ?"
+    ],
+    [
+     "B",
+     "That's right. I started on Monday. It's a nice office, isn't it?",
+     "C'est ça. J'ai commencé lundi. Il est sympa, ce bureau, non ?"
+    ],
+    [
+     "A",
+     "It is. But the coffee machine is terrible, isn't it?",
+     "Oui. Mais la machine à café est horrible, hein ?"
+    ],
+    [
+     "B",
+     "Ha, yes! You haven't seen Mike today, have you? I need to ask him about the budget.",
+     "Ha, oui ! Tu n'as pas vu Mike aujourd'hui, par hasard ? Je dois lui parler du budget."
+    ],
+    [
+     "A",
+     "He's working from home today. You can send him a message, can't you?",
+     "Il est en télétravail aujourd'hui. Tu peux lui envoyer un message, non ?"
+    ],
+    [
+     "B",
+     "I'll do that. The team meeting is at three, isn't it?",
+     "Je vais faire ça. La réunion d'équipe est à quinze heures, c'est ça ?"
+    ],
+    [
+     "A",
+     "No, it's been moved to four. Didn't you get the email?",
+     "Non, elle a été déplacée à seize heures. Tu n'as pas reçu le mail ?"
+    ],
+    [
+     "B",
+     "I didn't. Let's go together, shall we?",
+     "Non. On y va ensemble ?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "When did James start the job?",
+     "o": [
+      "On Monday",
+      "Last month",
+      "Today"
+     ]
+    },
+    {
+     "q": "What do they think of the coffee machine?",
+     "o": [
+      "It's terrible",
+      "It's great",
+      "It's new"
+     ]
+    },
+    {
+     "q": "Where is Mike today?",
+     "o": [
+      "Working from home",
+      "In the meeting",
+      "On holiday"
+     ]
+    },
+    {
+     "q": "What time is the team meeting now?",
+     "o": [
+      "At four",
+      "At three",
+      "At two"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-b1-08",
+   "level": "B1",
+   "unit": "b1-08",
+   "title": "Mystère au bureau",
+   "fr": "Deux collègues essaient de deviner pourquoi une collègue est absente.",
+   "who": {
+    "A": "Tara",
+    "B": "Will"
+   },
+   "lines": [
+    [
+     "A",
+     "Sarah isn't at her desk. She must be ill. She's never late.",
+     "Sarah n'est pas à son bureau. Elle doit être malade. Elle n'est jamais en retard."
+    ],
+    [
+     "B",
+     "She can't be ill. I saw her at the gym this morning.",
+     "Elle ne peut pas être malade. Je l'ai vue à la salle de sport ce matin."
+    ],
+    [
+     "A",
+     "Then she might be stuck in traffic. There was an accident on the motorway.",
+     "Alors, elle est peut-être coincée dans les bouchons. Il y a eu un accident sur l'autoroute."
+    ],
+    [
+     "B",
+     "She could be, but she always takes the train.",
+     "C'est possible, mais elle prend toujours le train."
+    ],
+    [
+     "A",
+     "Look, her coat is here. She must have arrived already.",
+     "Regarde, son manteau est là. Elle a dû déjà arriver."
+    ],
+    [
+     "B",
+     "You're right. She might be in a meeting with the boss.",
+     "Tu as raison. Elle est peut-être en réunion avec le patron."
+    ],
+    [
+     "A",
+     "Or… it's her birthday today! They must be organising a surprise in the kitchen.",
+     "Ou alors… c'est son anniversaire aujourd'hui ! Ils doivent préparer une surprise dans la cuisine."
+    ],
+    [
+     "B",
+     "That's it! I can hear people singing. Come on!",
+     "C'est ça ! J'entends des gens chanter. Allez, viens !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "Why can't Sarah be ill?",
+     "o": [
+      "Will saw her at the gym",
+      "She called the office",
+      "She is never ill"
+     ]
+    },
+    {
+     "q": "How does Sarah usually travel?",
+     "o": [
+      "By train",
+      "By car",
+      "By bike"
+     ]
+    },
+    {
+     "q": "What shows she has arrived?",
+     "o": [
+      "Her coat is there",
+      "Her computer is on",
+      "Her bag is on the desk"
+     ]
+    },
+    {
+     "q": "What is happening in the kitchen?",
+     "o": [
+      "A birthday surprise",
+      "A meeting with the boss",
+      "Lunch"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-b1-09",
+   "level": "B1",
+   "unit": "b1-09",
+   "title": "Déménagement",
+   "fr": "Une amie aide un ami à préparer son déménagement.",
+   "who": {
+    "A": "Zoe",
+    "B": "Ryan"
+   },
+   "lines": [
+    [
+     "A",
+     "So when are you moving out?",
+     "Alors, tu déménages quand ?"
+    ],
+    [
+     "B",
+     "On Saturday. I need to sort out all this stuff. I can't believe how much I've got.",
+     "Samedi. Je dois trier toutes ces affaires. Je n'en reviens pas de tout ce que j'ai."
+    ],
+    [
+     "A",
+     "You should throw away these old magazines. And give away the clothes you don't wear.",
+     "Tu devrais jeter ces vieux magazines. Et donner les vêtements que tu ne portes pas."
+    ],
+    [
+     "B",
+     "Good idea. Can you help me pick up the van on Friday?",
+     "Bonne idée. Tu peux m'aider à aller chercher la camionnette vendredi ?"
+    ],
+    [
+     "A",
+     "Sure. I'll come round after work. Have you found out how to get the deposit back?",
+     "Bien sûr. Je passerai après le travail. Tu as trouvé comment récupérer la caution ?"
+    ],
+    [
+     "B",
+     "The landlord will check the flat. I have to clean it up before he comes.",
+     "Le propriétaire va inspecter l'appartement. Je dois le nettoyer avant qu'il vienne."
+    ],
+    [
+     "A",
+     "Don't put it off until the last minute!",
+     "Ne remets pas ça à la dernière minute !"
+    ],
+    [
+     "B",
+     "I won't. I'm going to get on with it tonight. Thanks for helping me out.",
+     "Non. Je m'y mets ce soir. Merci de me donner un coup de main."
+    ]
+   ],
+   "q": [
+    {
+     "q": "When is Ryan moving?",
+     "o": [
+      "On Saturday",
+      "On Friday",
+      "Tonight"
+     ]
+    },
+    {
+     "q": "What should he do with the clothes?",
+     "o": [
+      "Give them away",
+      "Throw them away",
+      "Sell them"
+     ]
+    },
+    {
+     "q": "What will they pick up on Friday?",
+     "o": [
+      "A van",
+      "The keys",
+      "The deposit"
+     ]
+    },
+    {
+     "q": "When will Ryan start cleaning?",
+     "o": [
+      "Tonight",
+      "On Saturday",
+      "Next week"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x01",
+   "level": "A2",
+   "unit": null,
+   "title": "Demander son chemin",
+   "fr": "Une touriste demande comment aller au musée.",
+   "who": {
+    "A": "Tourist",
+    "B": "Local"
+   },
+   "lines": [
+    [
+     "A",
+     "Excuse me, how do I get to the Science Museum?",
+     "Excusez-moi, comment je vais au musée des Sciences ?"
+    ],
+    [
+     "B",
+     "Go straight on and turn left at the traffic lights.",
+     "Allez tout droit et tournez à gauche aux feux."
+    ],
+    [
+     "A",
+     "Is it far?",
+     "C'est loin ?"
+    ],
+    [
+     "B",
+     "Not really. It's about ten minutes on foot. It's opposite the park.",
+     "Pas vraiment. C'est à environ dix minutes à pied. C'est en face du parc."
+    ],
+    [
+     "A",
+     "Is there a bus?",
+     "Il y a un bus ?"
+    ],
+    [
+     "B",
+     "Yes, the number 14 stops right outside, but walking is quicker.",
+     "Oui, le 14 s'arrête juste devant, mais c'est plus rapide à pied."
+    ],
+    [
+     "A",
+     "Thanks a lot!",
+     "Merci beaucoup !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "Where is the museum?",
+     "o": [
+      "Opposite the park",
+      "Next to the station",
+      "Behind the hotel"
+     ]
+    },
+    {
+     "q": "How long does it take on foot?",
+     "o": [
+      "About ten minutes",
+      "About an hour",
+      "Two minutes"
+     ]
+    },
+    {
+     "q": "Which is quicker?",
+     "o": [
+      "Walking",
+      "The bus",
+      "A taxi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x02",
+   "level": "A2",
+   "unit": null,
+   "title": "Au guichet de la gare",
+   "fr": "Un voyageur achète un billet de train.",
+   "who": {
+    "A": "Clerk",
+    "B": "Traveller"
+   },
+   "lines": [
+    [
+     "A",
+     "Next, please!",
+     "Au suivant !"
+    ],
+    [
+     "B",
+     "A return ticket to Oxford, please.",
+     "Un aller-retour pour Oxford, s'il vous plaît."
+    ],
+    [
+     "A",
+     "Are you coming back today?",
+     "Vous revenez aujourd'hui ?"
+    ],
+    [
+     "B",
+     "Yes, this evening.",
+     "Oui, ce soir."
+    ],
+    [
+     "A",
+     "That's a day return. It's twenty-four pounds. The next train leaves at 10:15 from platform 3.",
+     "C'est un aller-retour dans la journée. Vingt-quatre livres. Le prochain train part à 10 h 15 du quai 3."
+    ],
+    [
+     "B",
+     "Do I need to change?",
+     "Je dois changer ?"
+    ],
+    [
+     "A",
+     "No, it's direct. It takes about an hour.",
+     "Non, il est direct. Il met environ une heure."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Where is the traveller going?",
+     "o": [
+      "Oxford",
+      "Cambridge",
+      "Bristol"
+     ]
+    },
+    {
+     "q": "Which platform?",
+     "o": [
+      "Platform 3",
+      "Platform 10",
+      "Platform 15"
+     ]
+    },
+    {
+     "q": "Is it a direct train?",
+     "o": [
+      "Yes",
+      "No, he changes once",
+      "No, he changes twice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x03",
+   "level": "A2",
+   "unit": null,
+   "title": "Arrivée à l'hôtel",
+   "fr": "Une cliente arrive à la réception d'un hôtel.",
+   "who": {
+    "A": "Receptionist",
+    "B": "Guest"
+   },
+   "lines": [
+    [
+     "A",
+     "Good evening. Welcome to the Park Hotel.",
+     "Bonsoir. Bienvenue au Park Hotel."
+    ],
+    [
+     "B",
+     "Hi, I have a reservation. My name is Martin, Claire Martin.",
+     "Bonjour, j'ai une réservation. Je m'appelle Martin, Claire Martin."
+    ],
+    [
+     "A",
+     "Yes, a single room for three nights. Can I see your passport, please?",
+     "Oui, une chambre simple pour trois nuits. Je peux voir votre passeport, s'il vous plaît ?"
+    ],
+    [
+     "B",
+     "Here you are. What time is breakfast?",
+     "Le voici. Le petit-déjeuner est à quelle heure ?"
+    ],
+    [
+     "A",
+     "From seven to ten, in the restaurant on the ground floor.",
+     "De sept à dix heures, au restaurant du rez-de-chaussée."
+    ],
+    [
+     "B",
+     "And is there Wi-Fi in the room?",
+     "Et il y a le Wi-Fi dans la chambre ?"
+    ],
+    [
+     "A",
+     "Yes, it's free. The password is on your key card. Your room is 312, on the third floor.",
+     "Oui, il est gratuit. Le mot de passe est sur votre carte-clé. Votre chambre est la 312, au troisième étage."
+    ]
+   ],
+   "q": [
+    {
+     "q": "How many nights is Claire staying?",
+     "o": [
+      "Three",
+      "One",
+      "Two"
+     ]
+    },
+    {
+     "q": "Where is breakfast served?",
+     "o": [
+      "On the ground floor",
+      "In the room",
+      "On the third floor"
+     ]
+    },
+    {
+     "q": "Where is the Wi-Fi password?",
+     "o": [
+      "On the key card",
+      "At reception",
+      "On the door"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x04",
+   "level": "A2",
+   "unit": null,
+   "title": "Prendre rendez-vous",
+   "fr": "Un patient appelle le cabinet médical.",
+   "who": {
+    "A": "Receptionist",
+    "B": "Patient"
+   },
+   "lines": [
+    [
+     "A",
+     "Hello, Greenfield Surgery.",
+     "Allô, cabinet médical Greenfield."
+    ],
+    [
+     "B",
+     "Hello, I'd like to make an appointment with Dr Patel, please.",
+     "Bonjour, je voudrais prendre rendez-vous avec le Dr Patel, s'il vous plaît."
+    ],
+    [
+     "A",
+     "Is it urgent?",
+     "C'est urgent ?"
+    ],
+    [
+     "B",
+     "Not really. I've had a pain in my back for two weeks.",
+     "Pas vraiment. J'ai mal au dos depuis deux semaines."
+    ],
+    [
+     "A",
+     "Dr Patel is free on Thursday at 4:30. Is that OK?",
+     "Le Dr Patel est libre jeudi à 16 h 30. Ça vous va ?"
+    ],
+    [
+     "B",
+     "Thursday's fine.",
+     "Jeudi, c'est parfait."
+    ],
+    [
+     "A",
+     "Can I have your date of birth?",
+     "Je peux avoir votre date de naissance ?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "What's the problem?",
+     "o": [
+      "Back pain",
+      "A headache",
+      "A cold"
+     ]
+    },
+    {
+     "q": "When is the appointment?",
+     "o": [
+      "Thursday at 4:30",
+      "Tuesday at 4:30",
+      "Thursday at 2:30"
+     ]
+    },
+    {
+     "q": "Is it urgent?",
+     "o": [
+      "Not really",
+      "Yes, very",
+      "We don't know"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x05",
+   "level": "A2",
+   "unit": null,
+   "title": "Au supermarché",
+   "fr": "Deux colocataires font les courses.",
+   "who": {
+    "A": "Mia",
+    "B": "Jake"
+   },
+   "lines": [
+    [
+     "A",
+     "Have we got any eggs at home?",
+     "On a des œufs à la maison ?"
+    ],
+    [
+     "B",
+     "No, we haven't. And we need some milk too.",
+     "Non. Et il nous faut du lait aussi."
+    ],
+    [
+     "A",
+     "How many eggs? Six or twelve?",
+     "Combien d'œufs ? Six ou douze ?"
+    ],
+    [
+     "B",
+     "Twelve. I want to make a cake for Saturday.",
+     "Douze. Je veux faire un gâteau pour samedi."
+    ],
+    [
+     "A",
+     "OK. Are there any apples on the list?",
+     "D'accord. Il y a des pommes sur la liste ?"
+    ],
+    [
+     "B",
+     "Yes, a kilo of apples, but not those ones. They're too expensive.",
+     "Oui, un kilo de pommes, mais pas celles-là. Elles sont trop chères."
+    ],
+    [
+     "A",
+     "Let's get the bag of apples. It's cheaper.",
+     "Prenons le sac de pommes. C'est moins cher."
+    ]
+   ],
+   "q": [
+    {
+     "q": "How many eggs do they buy?",
+     "o": [
+      "Twelve",
+      "Six",
+      "Ten"
+     ]
+    },
+    {
+     "q": "Why does Jake need eggs?",
+     "o": [
+      "To make a cake",
+      "For breakfast",
+      "For a salad"
+     ]
+    },
+    {
+     "q": "Why don't they buy those apples?",
+     "o": [
+      "They're too expensive",
+      "They're bad",
+      "They're green"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x06",
+   "level": "B1",
+   "unit": null,
+   "title": "Une réclamation au restaurant",
+   "fr": "Un client signale un problème au serveur.",
+   "who": {
+    "A": "Customer",
+    "B": "Waiter"
+   },
+   "lines": [
+    [
+     "A",
+     "Excuse me, I'm afraid there's a problem with my steak. I asked for it well done, but it's quite rare.",
+     "Excusez-moi, j'ai peur qu'il y ait un problème avec mon steak. Je l'ai demandé bien cuit, mais il est plutôt saignant."
+    ],
+    [
+     "B",
+     "I'm so sorry about that. I'll take it back to the kitchen straight away.",
+     "Je suis vraiment désolé. Je le rapporte tout de suite en cuisine."
+    ],
+    [
+     "A",
+     "Thank you. And we've been waiting for our drinks for twenty minutes.",
+     "Merci. Et nous attendons nos boissons depuis vingt minutes."
+    ],
+    [
+     "B",
+     "I apologise. We're very busy tonight. I'll bring them right now.",
+     "Je m'excuse. Nous avons beaucoup de monde ce soir. Je les apporte tout de suite."
+    ],
+    [
+     "A",
+     "That's fine, these things happen.",
+     "Ce n'est pas grave, ça arrive."
+    ],
+    [
+     "B",
+     "Desserts are on the house tonight, to say sorry.",
+     "Les desserts sont offerts ce soir, pour nous excuser."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What was wrong with the steak?",
+     "o": [
+      "It wasn't cooked enough",
+      "It was cold",
+      "It was too salty"
+     ]
+    },
+    {
+     "q": "How long have they waited for drinks?",
+     "o": [
+      "Twenty minutes",
+      "Five minutes",
+      "An hour"
+     ]
+    },
+    {
+     "q": "What does the waiter offer?",
+     "o": [
+      "Free desserts",
+      "A discount",
+      "Free drinks"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x07",
+   "level": "B1",
+   "unit": null,
+   "title": "Visiter un appartement",
+   "fr": "Une locataire potentielle visite un appartement avec l'agent.",
+   "who": {
+    "A": "Agent",
+    "B": "Emily"
+   },
+   "lines": [
+    [
+     "A",
+     "So this is the living room. It gets a lot of light in the afternoon.",
+     "Voici le salon. Il est très lumineux l'après-midi."
+    ],
+    [
+     "B",
+     "It's lovely. How much is the rent?",
+     "Il est très beau. Combien coûte le loyer ?"
+    ],
+    [
+     "A",
+     "Nine hundred and fifty pounds a month, bills not included.",
+     "Neuf cent cinquante livres par mois, charges non comprises."
+    ],
+    [
+     "B",
+     "Is the flat furnished?",
+     "L'appartement est meublé ?"
+    ],
+    [
+     "A",
+     "Partly. The kitchen has a fridge and a washing machine, but there's no bed.",
+     "En partie. La cuisine a un frigo et une machine à laver, mais il n'y a pas de lit."
+    ],
+    [
+     "B",
+     "Are pets allowed? I've got a cat.",
+     "Les animaux sont acceptés ? J'ai un chat."
+    ],
+    [
+     "A",
+     "I'll have to ask the landlord, but I think a cat should be fine.",
+     "Je dois demander au propriétaire, mais je pense qu'un chat, ça devrait aller."
+    ]
+   ],
+   "q": [
+    {
+     "q": "How much is the rent?",
+     "o": [
+      "£950 a month",
+      "£900 a month",
+      "£590 a month"
+     ]
+    },
+    {
+     "q": "What is missing in the flat?",
+     "o": [
+      "A bed",
+      "A fridge",
+      "A washing machine"
+     ]
+    },
+    {
+     "q": "What does Emily have?",
+     "o": [
+      "A cat",
+      "A dog",
+      "A car"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x08",
+   "level": "B1",
+   "unit": null,
+   "title": "Bagage perdu",
+   "fr": "Un voyageur signale une valise perdue à l'aéroport.",
+   "who": {
+    "A": "Agent",
+    "B": "Tom"
+   },
+   "lines": [
+    [
+     "A",
+     "How can I help you?",
+     "Je peux vous aider ?"
+    ],
+    [
+     "B",
+     "My suitcase didn't arrive. I've been waiting at the carousel for forty minutes.",
+     "Ma valise n'est pas arrivée. J'attends au tapis depuis quarante minutes."
+    ],
+    [
+     "A",
+     "I'm sorry. Can you describe it?",
+     "Je suis désolée. Pouvez-vous la décrire ?"
+    ],
+    [
+     "B",
+     "It's a large blue suitcase with a yellow ribbon on the handle.",
+     "C'est une grande valise bleue avec un ruban jaune sur la poignée."
+    ],
+    [
+     "A",
+     "It looks like it was put on the wrong plane in Madrid. It should arrive tomorrow.",
+     "On dirait qu'elle a été mise dans le mauvais avion à Madrid. Elle devrait arriver demain."
+    ],
+    [
+     "B",
+     "Tomorrow? All my clothes are in it!",
+     "Demain ? Tous mes vêtements sont dedans !"
+    ],
+    [
+     "A",
+     "We'll deliver it to your hotel, and you can claim up to fifty euros for essentials.",
+     "Nous la livrerons à votre hôtel, et vous pouvez vous faire rembourser jusqu'à cinquante euros pour le nécessaire."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What colour is the suitcase?",
+     "o": [
+      "Blue",
+      "Yellow",
+      "Black"
+     ]
+    },
+    {
+     "q": "Where did the problem happen?",
+     "o": [
+      "In Madrid",
+      "In London",
+      "In Paris"
+     ]
+    },
+    {
+     "q": "How much can Tom claim?",
+     "o": [
+      "Up to 50 euros",
+      "Up to 15 euros",
+      "Nothing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x09",
+   "level": "B1",
+   "unit": null,
+   "title": "Small talk à une fête",
+   "fr": "Deux invités se rencontrent à une fête chez des amis.",
+   "who": {
+    "A": "Nina",
+    "B": "Sam"
+   },
+   "lines": [
+    [
+     "A",
+     "Hi, I don't think we've met. I'm Nina, a friend of Kate's from work.",
+     "Salut, je crois qu'on ne se connaît pas. Je suis Nina, une collègue de Kate."
+    ],
+    [
+     "B",
+     "Nice to meet you, I'm Sam. I live next door to Kate.",
+     "Enchanté, moi c'est Sam. J'habite à côté de chez Kate."
+    ],
+    [
+     "A",
+     "Oh, so you're the one with the piano!",
+     "Ah, c'est toi qui as le piano !"
+    ],
+    [
+     "B",
+     "Guilty! I hope it's not too loud. Do you play anything?",
+     "Coupable ! J'espère que ce n'est pas trop fort. Tu joues d'un instrument ?"
+    ],
+    [
+     "A",
+     "I used to play the guitar, but I haven't played for years.",
+     "Je jouais de la guitare, mais je n'ai pas joué depuis des années."
+    ],
+    [
+     "B",
+     "You should start again. Kate and I are thinking of starting a band!",
+     "Tu devrais t'y remettre. Kate et moi, on pense monter un groupe !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "How does Nina know Kate?",
+     "o": [
+      "They work together",
+      "They are neighbours",
+      "They are sisters"
+     ]
+    },
+    {
+     "q": "What instrument does Sam play?",
+     "o": [
+      "The piano",
+      "The guitar",
+      "The drums"
+     ]
+    },
+    {
+     "q": "What are Sam and Kate thinking of doing?",
+     "o": [
+      "Starting a band",
+      "Moving house",
+      "Having another party"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x10",
+   "level": "B1",
+   "unit": null,
+   "title": "Appel au service client",
+   "fr": "Une cliente appelle sa banque au sujet d'un paiement.",
+   "who": {
+    "A": "Advisor",
+    "B": "Laura"
+   },
+   "lines": [
+    [
+     "A",
+     "Thank you for calling. How can I help?",
+     "Merci de votre appel. Que puis-je faire pour vous ?"
+    ],
+    [
+     "B",
+     "There's a payment on my account that I don't recognise. Eighty-nine pounds to an online shop.",
+     "Il y a un paiement sur mon compte que je ne reconnais pas. Quatre-vingt-neuf livres à une boutique en ligne."
+    ],
+    [
+     "A",
+     "I see. Do you still have your card with you?",
+     "Je vois. Vous avez toujours votre carte sur vous ?"
+    ],
+    [
+     "B",
+     "Yes, it's in my hand.",
+     "Oui, je l'ai à la main."
+    ],
+    [
+     "A",
+     "For your security, I'm going to block this card and send you a new one. It'll arrive within five working days.",
+     "Pour votre sécurité, je vais bloquer cette carte et vous en envoyer une nouvelle. Elle arrivera sous cinq jours ouvrés."
+    ],
+    [
+     "B",
+     "And will I get my money back?",
+     "Et je serai remboursée ?"
+    ],
+    [
+     "A",
+     "We'll investigate, and if it's fraud, the money will be refunded.",
+     "Nous allons enquêter et, si c'est une fraude, l'argent sera remboursé."
+    ]
+   ],
+   "q": [
+    {
+     "q": "How much was the payment?",
+     "o": [
+      "£89",
+      "£98",
+      "£19"
+     ]
+    },
+    {
+     "q": "What will the advisor do with the card?",
+     "o": [
+      "Block it",
+      "Send it back",
+      "Nothing"
+     ]
+    },
+    {
+     "q": "When will the new card arrive?",
+     "o": [
+      "Within five working days",
+      "Tomorrow",
+      "In a month"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x11",
+   "level": "A2",
+   "unit": null,
+   "title": "S'inscrire à la salle de sport",
+   "fr": "Un client se renseigne sur l'abonnement.",
+   "who": {
+    "A": "Staff",
+    "B": "Customer"
+   },
+   "lines": [
+    [
+     "A",
+     "Hi! Are you interested in joining?",
+     "Bonjour ! Vous voulez vous inscrire ?"
+    ],
+    [
+     "B",
+     "Yes. How much does it cost?",
+     "Oui. Combien ça coûte ?"
+    ],
+    [
+     "A",
+     "It's thirty pounds a month, or three hundred for the year.",
+     "Trente livres par mois, ou trois cents pour l'année."
+    ],
+    [
+     "B",
+     "What time do you open?",
+     "Vous ouvrez à quelle heure ?"
+    ],
+    [
+     "A",
+     "We open at six in the morning and close at ten at night. At weekends we open at eight.",
+     "On ouvre à six heures du matin et on ferme à dix heures du soir. Le week-end, on ouvre à huit heures."
+    ],
+    [
+     "B",
+     "Are classes included?",
+     "Les cours sont compris ?"
+    ],
+    [
+     "A",
+     "Yes, yoga and cycling are included. Swimming is extra.",
+     "Oui, le yoga et le vélo sont compris. La natation est en supplément."
+    ]
+   ],
+   "q": [
+    {
+     "q": "How much is it per month?",
+     "o": [
+      "£30",
+      "£300",
+      "£13"
+     ]
+    },
+    {
+     "q": "What time do they open at weekends?",
+     "o": [
+      "At eight",
+      "At six",
+      "At ten"
+     ]
+    },
+    {
+     "q": "Which activity costs extra?",
+     "o": [
+      "Swimming",
+      "Yoga",
+      "Cycling"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-x12",
+   "level": "B1",
+   "unit": null,
+   "title": "Préparer une fête surprise",
+   "fr": "Deux amis organisent les 30 ans d'une amie.",
+   "who": {
+    "A": "Max",
+    "B": "Ella"
+   },
+   "lines": [
+    [
+     "A",
+     "Have you sent the invitations for Jess's party?",
+     "Tu as envoyé les invitations pour la fête de Jess ?"
+    ],
+    [
+     "B",
+     "Yes, I sent them yesterday. Twenty people have already said yes.",
+     "Oui, je les ai envoyées hier. Vingt personnes ont déjà dit oui."
+    ],
+    [
+     "A",
+     "Great. I've booked the room above the pub for Friday.",
+     "Génial. J'ai réservé la salle au-dessus du pub pour vendredi."
+    ],
+    [
+     "B",
+     "Perfect. How are we going to get Jess there without her knowing?",
+     "Parfait. Comment on va l'emmener là-bas sans qu'elle le sache ?"
+    ],
+    [
+     "A",
+     "Her boyfriend's going to tell her they're having a quiet dinner.",
+     "Son copain va lui dire qu'ils vont dîner tranquillement."
+    ],
+    [
+     "B",
+     "Brilliant. I'll order the cake. Chocolate, obviously!",
+     "Excellent. Je commande le gâteau. Au chocolat, évidemment !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "How many people have said yes?",
+     "o": [
+      "Twenty",
+      "Thirty",
+      "Ten"
+     ]
+    },
+    {
+     "q": "Where is the party?",
+     "o": [
+      "Above a pub",
+      "At Jess's house",
+      "In a restaurant"
+     ]
+    },
+    {
+     "q": "What will Jess's boyfriend tell her?",
+     "o": [
+      "They're having a quiet dinner",
+      "They're going to the cinema",
+      "It's a work meeting"
+     ]
+    }
+   ]
+  }
+ ]
+}

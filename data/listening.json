@@ -1,0 +1,1138 @@
+{
+ "items": [
+  {
+   "id": "l-a2-01",
+   "level": "A2",
+   "unit": "a2-01",
+   "title": "Message vocal d'un ami",
+   "fr": "Tu écoutes un message vocal de ton ami Dan.",
+   "who": {
+    "A": "Dan"
+   },
+   "lines": [
+    [
+     "A",
+     "Hi, it's Dan. I'm just calling about Saturday.",
+     "Salut, c'est Dan. J'appelle pour samedi."
+    ],
+    [
+     "A",
+     "I usually play football on Saturday mornings, so I can't meet you before twelve.",
+     "D'habitude, je joue au foot le samedi matin, donc je ne peux pas te voir avant midi."
+    ],
+    [
+     "A",
+     "How about lunch at the Italian place near the station? They do great pizzas.",
+     "Que dirais-tu d'un déjeuner au restaurant italien près de la gare ? Ils font de super pizzas."
+    ],
+    [
+     "A",
+     "I finish work at six tonight, so call me back after that.",
+     "Je finis le travail à six heures ce soir, alors rappelle-moi après."
+    ],
+    [
+     "A",
+     "Oh, and my new number is 07700 900 461. Bye!",
+     "Ah, et mon nouveau numéro est le 07700 900 461. Salut !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "What does Dan usually do on Saturday mornings?",
+     "o": [
+      "He plays football",
+      "He works",
+      "He goes shopping"
+     ]
+    },
+    {
+     "q": "Where does he suggest having lunch?",
+     "o": [
+      "At an Italian restaurant",
+      "At his house",
+      "At the station café"
+     ]
+    },
+    {
+     "q": "When should you call him back?",
+     "o": [
+      "After six",
+      "Before twelve",
+      "Tomorrow morning"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-a2-02",
+   "level": "A2",
+   "unit": "a2-02",
+   "title": "Présentation d'une famille",
+   "fr": "Maya présente les photos de sa famille.",
+   "who": {
+    "A": "Maya"
+   },
+   "lines": [
+    [
+     "A",
+     "This is a photo of my family at my brother's wedding.",
+     "Voici une photo de ma famille au mariage de mon frère."
+    ],
+    [
+     "A",
+     "The man in the grey suit is my brother Leo. He's smiling because he's very happy!",
+     "L'homme en costume gris, c'est mon frère Leo. Il sourit parce qu'il est très heureux !"
+    ],
+    [
+     "A",
+     "The woman next to him is his wife, Anna. She's wearing a long white dress.",
+     "La femme à côté de lui, c'est sa femme, Anna. Elle porte une longue robe blanche."
+    ],
+    [
+     "A",
+     "My parents are standing behind them. My dad is wearing glasses.",
+     "Mes parents sont debout derrière eux. Mon père porte des lunettes."
+    ],
+    [
+     "A",
+     "And the little girl who's eating cake is my niece, Rosie. She's four.",
+     "Et la petite fille qui mange du gâteau, c'est ma nièce, Rosie. Elle a quatre ans."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Whose wedding is it?",
+     "o": [
+      "Maya's brother's",
+      "Maya's",
+      "Maya's parents'"
+     ]
+    },
+    {
+     "q": "Who is wearing glasses?",
+     "o": [
+      "Maya's dad",
+      "Leo",
+      "Anna"
+     ]
+    },
+    {
+     "q": "What is Rosie doing?",
+     "o": [
+      "Eating cake",
+      "Dancing",
+      "Crying"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-a2-03",
+   "level": "A2",
+   "unit": "a2-03",
+   "title": "Le menu du jour",
+   "fr": "Un serveur présente les plats du jour.",
+   "who": {
+    "A": "Waiter"
+   },
+   "lines": [
+    [
+     "A",
+     "Good evening, and welcome. Let me tell you about today's specials.",
+     "Bonsoir et bienvenue. Laissez-moi vous présenter les plats du jour."
+    ],
+    [
+     "A",
+     "For starters, we have a tomato soup or a goat's cheese salad.",
+     "En entrée, nous avons une soupe à la tomate ou une salade au fromage de chèvre."
+    ],
+    [
+     "A",
+     "For the main course, there's grilled salmon with potatoes, or a mushroom risotto, which is vegetarian.",
+     "En plat principal, il y a du saumon grillé avec des pommes de terre, ou un risotto aux champignons, qui est végétarien."
+    ],
+    [
+     "A",
+     "The salmon is eighteen pounds and the risotto is fourteen.",
+     "Le saumon coûte dix-huit livres et le risotto quatorze."
+    ],
+    [
+     "A",
+     "And for dessert, the chef recommends the apple pie with ice cream.",
+     "Et en dessert, le chef recommande la tarte aux pommes avec de la glace."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Which dish is vegetarian?",
+     "o": [
+      "The mushroom risotto",
+      "The salmon",
+      "The tomato soup only"
+     ]
+    },
+    {
+     "q": "How much is the salmon?",
+     "o": [
+      "£18",
+      "£14",
+      "£8"
+     ]
+    },
+    {
+     "q": "What does the chef recommend for dessert?",
+     "o": [
+      "Apple pie",
+      "Chocolate cake",
+      "Fruit salad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-a2-04",
+   "level": "A2",
+   "unit": "a2-04",
+   "title": "Un voyage à Rome",
+   "fr": "Carla raconte son week-end à Rome.",
+   "who": {
+    "A": "Carla"
+   },
+   "lines": [
+    [
+     "A",
+     "Last month I went to Rome for a long weekend with my best friend.",
+     "Le mois dernier, je suis allée à Rome pour un long week-end avec ma meilleure amie."
+    ],
+    [
+     "A",
+     "We flew from Paris on Friday morning and arrived at eleven.",
+     "Nous avons pris l'avion depuis Paris vendredi matin et nous sommes arrivées à onze heures."
+    ],
+    [
+     "A",
+     "We stayed in a small hotel near the Colosseum.",
+     "Nous avons logé dans un petit hôtel près du Colisée."
+    ],
+    [
+     "A",
+     "We ate pasta every day and we walked about fifteen kilometres on Saturday!",
+     "Nous avons mangé des pâtes tous les jours et nous avons marché environ quinze kilomètres samedi !"
+    ],
+    [
+     "A",
+     "On Sunday it was very hot, so we didn't go out in the afternoon. We had a long nap instead.",
+     "Dimanche, il faisait très chaud, donc nous ne sommes pas sorties l'après-midi. Nous avons fait une longue sieste à la place."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Who did Carla go with?",
+     "o": [
+      "Her best friend",
+      "Her sister",
+      "Her husband"
+     ]
+    },
+    {
+     "q": "Where was the hotel?",
+     "o": [
+      "Near the Colosseum",
+      "Near the airport",
+      "In the city centre"
+     ]
+    },
+    {
+     "q": "Why didn't they go out on Sunday afternoon?",
+     "o": [
+      "It was very hot",
+      "It was raining",
+      "They were ill"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-a2-05",
+   "level": "A2",
+   "unit": "a2-05",
+   "title": "Souvenir d'une coupure de courant",
+   "fr": "Ahmed raconte ce qui se passait pendant une panne d'électricité.",
+   "who": {
+    "A": "Ahmed"
+   },
+   "lines": [
+    [
+     "A",
+     "Last winter there was a power cut in our street.",
+     "L'hiver dernier, il y a eu une coupure de courant dans notre rue."
+    ],
+    [
+     "A",
+     "It was about eight in the evening. I was cooking dinner and my wife was watching TV.",
+     "Il était environ huit heures du soir. Je préparais le dîner et ma femme regardait la télé."
+    ],
+    [
+     "A",
+     "Our son was doing his homework on the computer.",
+     "Notre fils faisait ses devoirs sur l'ordinateur."
+    ],
+    [
+     "A",
+     "Suddenly, everything went dark. Outside, it was snowing and the street lights were off too.",
+     "Soudain, tout est devenu noir. Dehors, il neigeait et les lampadaires étaient éteints aussi."
+    ],
+    [
+     "A",
+     "So we lit some candles and played cards. It was actually a lovely evening!",
+     "Alors, nous avons allumé des bougies et joué aux cartes. En fait, c'était une très bonne soirée !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "What was Ahmed doing when the power went off?",
+     "o": [
+      "Cooking dinner",
+      "Watching TV",
+      "Doing homework"
+     ]
+    },
+    {
+     "q": "What was the weather like?",
+     "o": [
+      "It was snowing",
+      "It was raining",
+      "It was sunny"
+     ]
+    },
+    {
+     "q": "What did the family do?",
+     "o": [
+      "They played cards",
+      "They went to bed",
+      "They went out"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-a2-06",
+   "level": "A2",
+   "unit": "a2-06",
+   "title": "Les soldes",
+   "fr": "Une annonce dans un grand magasin.",
+   "who": {
+    "A": "Announcer"
+   },
+   "lines": [
+    [
+     "A",
+     "Attention, shoppers! Our big winter sale starts today.",
+     "Votre attention, chers clients ! Nos grandes soldes d'hiver commencent aujourd'hui."
+    ],
+    [
+     "A",
+     "Everything in the clothes department on the first floor is half price.",
+     "Tout le rayon vêtements au premier étage est à moitié prix."
+    ],
+    [
+     "A",
+     "Shoes are twenty percent cheaper, and in the electronics department, TVs are cheaper than ever.",
+     "Les chaussures sont vingt pour cent moins chères, et au rayon électronique, les télévisions sont moins chères que jamais."
+    ],
+    [
+     "A",
+     "The sale ends on Sunday, and the store closes at eight tonight.",
+     "Les soldes se terminent dimanche, et le magasin ferme à huit heures ce soir."
+    ],
+    [
+     "A",
+     "Don't forget: our café on the top floor serves the best hot chocolate in town!",
+     "N'oubliez pas : notre café au dernier étage sert le meilleur chocolat chaud de la ville !"
+    ]
+   ],
+   "q": [
+    {
+     "q": "What is half price?",
+     "o": [
+      "Clothes",
+      "Shoes",
+      "TVs"
+     ]
+    },
+    {
+     "q": "When does the sale end?",
+     "o": [
+      "On Sunday",
+      "Tonight",
+      "Next month"
+     ]
+    },
+    {
+     "q": "Where is the café?",
+     "o": [
+      "On the top floor",
+      "On the first floor",
+      "Outside the store"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-a2-07",
+   "level": "A2",
+   "unit": "a2-07",
+   "title": "Les vacances d'été",
+   "fr": "Tom parle de ses projets pour l'été.",
+   "who": {
+    "A": "Tom"
+   },
+   "lines": [
+    [
+     "A",
+     "This summer I'm going to try something new.",
+     "Cet été, je vais essayer quelque chose de nouveau."
+    ],
+    [
+     "A",
+     "I'm going to learn to surf! I've booked a week of lessons in Cornwall.",
+     "Je vais apprendre à surfer ! J'ai réservé une semaine de cours en Cornouailles."
+    ],
+    [
+     "A",
+     "The course starts on the fifteenth of July.",
+     "Le stage commence le quinze juillet."
+    ],
+    [
+     "A",
+     "My girlfriend isn't going to surf. She's going to read on the beach and go hiking.",
+     "Ma copine ne va pas surfer. Elle va lire sur la plage et faire de la randonnée."
+    ],
+    [
+     "A",
+     "I think the water will be cold, but I'm sure it'll be fun.",
+     "Je pense que l'eau sera froide, mais je suis sûr que ce sera amusant."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What is Tom going to learn?",
+     "o": [
+      "To surf",
+      "To swim",
+      "To sail"
+     ]
+    },
+    {
+     "q": "When does the course start?",
+     "o": [
+      "On 15 July",
+      "On 5 July",
+      "On 15 June"
+     ]
+    },
+    {
+     "q": "What does Tom think about the water?",
+     "o": [
+      "It will be cold",
+      "It will be warm",
+      "It will be dirty"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-a2-08",
+   "level": "A2",
+   "unit": "a2-08",
+   "title": "Conseils du coach",
+   "fr": "Un coach donne des conseils avant une course de 10 km.",
+   "who": {
+    "A": "Coach"
+   },
+   "lines": [
+    [
+     "A",
+     "OK everyone, the race is on Sunday, so here's some advice.",
+     "Bon, tout le monde, la course est dimanche, alors voici quelques conseils."
+    ],
+    [
+     "A",
+     "You should go to bed early on Saturday and you must eat a good breakfast.",
+     "Vous devriez vous coucher tôt samedi et vous devez prendre un bon petit-déjeuner."
+    ],
+    [
+     "A",
+     "You don't have to run fast. The important thing is to finish.",
+     "Vous n'êtes pas obligés de courir vite. L'important, c'est de finir."
+    ],
+    [
+     "A",
+     "You mustn't wear new shoes. Wear the shoes you train in.",
+     "Vous ne devez pas porter de chaussures neuves. Portez celles avec lesquelles vous vous entraînez."
+    ],
+    [
+     "A",
+     "And you can drink water every two kilometres. There are tables along the route.",
+     "Et vous pouvez boire de l'eau tous les deux kilomètres. Il y a des tables le long du parcours."
+    ]
+   ],
+   "q": [
+    {
+     "q": "When is the race?",
+     "o": [
+      "On Sunday",
+      "On Saturday",
+      "Tomorrow"
+     ]
+    },
+    {
+     "q": "What mustn't the runners wear?",
+     "o": [
+      "New shoes",
+      "Old shoes",
+      "Shorts"
+     ]
+    },
+    {
+     "q": "How often can they drink water?",
+     "o": [
+      "Every two kilometres",
+      "Every kilometre",
+      "Only at the end"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-a2-09",
+   "level": "A2",
+   "unit": "a2-09",
+   "title": "Un métier passionnant",
+   "fr": "Une infirmière parle de son travail.",
+   "who": {
+    "A": "Grace"
+   },
+   "lines": [
+    [
+     "A",
+     "I'm a nurse. I've worked at St Mary's Hospital for twelve years.",
+     "Je suis infirmière. Je travaille à l'hôpital St Mary depuis douze ans."
+    ],
+    [
+     "A",
+     "I've worked in many departments, but I've been in the children's department since 2019.",
+     "J'ai travaillé dans beaucoup de services, mais je suis au service pédiatrie depuis 2019."
+    ],
+    [
+     "A",
+     "The job is hard. I've often worked at night and at weekends.",
+     "Le métier est dur. J'ai souvent travaillé la nuit et le week-end."
+    ],
+    [
+     "A",
+     "But I've never wanted to change jobs. I love helping people.",
+     "Mais je n'ai jamais voulu changer de métier. J'adore aider les gens."
+    ],
+    [
+     "A",
+     "This year I've started training new nurses, and I really enjoy it.",
+     "Cette année, j'ai commencé à former de nouvelles infirmières, et ça me plaît beaucoup."
+    ]
+   ],
+   "q": [
+    {
+     "q": "How long has Grace worked at the hospital?",
+     "o": [
+      "Twelve years",
+      "Two years",
+      "Since 2012"
+     ]
+    },
+    {
+     "q": "Which department does she work in now?",
+     "o": [
+      "The children's department",
+      "Emergency",
+      "Surgery"
+     ]
+    },
+    {
+     "q": "What has she started this year?",
+     "o": [
+      "Training new nurses",
+      "Working at night",
+      "A new job"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-b1-01",
+   "level": "B1",
+   "unit": "b1-01",
+   "title": "Une rencontre inattendue",
+   "fr": "Ben raconte comment il a retrouvé un vieil ami.",
+   "who": {
+    "A": "Ben"
+   },
+   "lines": [
+    [
+     "A",
+     "Last year I went to a conference in New York.",
+     "L'année dernière, je suis allé à une conférence à New York."
+    ],
+    [
+     "A",
+     "On the first evening, I was waiting for a taxi when I heard someone call my name.",
+     "Le premier soir, j'attendais un taxi quand j'ai entendu quelqu'un m'appeler."
+    ],
+    [
+     "A",
+     "It was Chris, my best friend from primary school. I hadn't seen him for twenty years!",
+     "C'était Chris, mon meilleur ami de l'école primaire. Je ne l'avais pas vu depuis vingt ans !"
+    ],
+    [
+     "A",
+     "He had moved to America after university and had started his own company.",
+     "Il était parti en Amérique après l'université et avait créé sa propre entreprise."
+    ],
+    [
+     "A",
+     "We had dinner together and talked until two in the morning. I felt as if we had never been apart.",
+     "Nous avons dîné ensemble et parlé jusqu'à deux heures du matin. J'avais l'impression que nous ne nous étions jamais quittés."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What was Ben doing when he heard his name?",
+     "o": [
+      "Waiting for a taxi",
+      "Having dinner",
+      "Giving a talk"
+     ]
+    },
+    {
+     "q": "How long had it been since they last met?",
+     "o": [
+      "Twenty years",
+      "Two years",
+      "Ten years"
+     ]
+    },
+    {
+     "q": "What had Chris done after university?",
+     "o": [
+      "Moved to America",
+      "Become a teacher",
+      "Gone back to school"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-b1-02",
+   "level": "B1",
+   "unit": "b1-02",
+   "title": "Annonce à l'aéroport",
+   "fr": "Une annonce dans le terminal d'un aéroport.",
+   "who": {
+    "A": "Announcer"
+   },
+   "lines": [
+    [
+     "A",
+     "This is an announcement for passengers on flight BA 304 to Lisbon.",
+     "Ceci est une annonce pour les passagers du vol BA 304 à destination de Lisbonne."
+    ],
+    [
+     "A",
+     "Due to a technical problem, this flight is delayed by approximately ninety minutes.",
+     "En raison d'un problème technique, ce vol est retardé d'environ quatre-vingt-dix minutes."
+    ],
+    [
+     "A",
+     "The new departure time is 4:45, and boarding will now take place at gate 22.",
+     "La nouvelle heure de départ est 16 h 45 et l'embarquement se fera désormais porte 22."
+    ],
+    [
+     "A",
+     "If you have a connecting flight in Lisbon, please speak to a member of staff at the gate.",
+     "Si vous avez une correspondance à Lisbonne, veuillez vous adresser à un membre du personnel à la porte."
+    ],
+    [
+     "A",
+     "Passengers can collect a ten-pound food voucher at the information desk.",
+     "Les passagers peuvent retirer un bon repas de dix livres au comptoir d'information."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Why is the flight delayed?",
+     "o": [
+      "A technical problem",
+      "Bad weather",
+      "A strike"
+     ]
+    },
+    {
+     "q": "Which gate should passengers go to?",
+     "o": [
+      "Gate 22",
+      "Gate 4",
+      "Gate 34"
+     ]
+    },
+    {
+     "q": "What can passengers get at the information desk?",
+     "o": [
+      "A food voucher",
+      "A new ticket",
+      "A hotel room"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-b1-03",
+   "level": "B1",
+   "unit": "b1-03",
+   "title": "Le plastique dans les océans",
+   "fr": "Un court passage radio sur l'environnement.",
+   "who": {
+    "A": "Presenter"
+   },
+   "lines": [
+    [
+     "A",
+     "Every year, around eleven million tonnes of plastic end up in the oceans.",
+     "Chaque année, environ onze millions de tonnes de plastique finissent dans les océans."
+    ],
+    [
+     "A",
+     "If we don't change our habits, there could be more plastic than fish in the sea by 2050.",
+     "Si nous ne changeons pas nos habitudes, il pourrait y avoir plus de plastique que de poissons dans la mer d'ici 2050."
+    ],
+    [
+     "A",
+     "Some countries have already banned plastic bags, and the results are encouraging.",
+     "Certains pays ont déjà interdit les sacs plastique, et les résultats sont encourageants."
+    ],
+    [
+     "A",
+     "Experts say that if everyone used a reusable bottle, we would save billions of plastic bottles a year.",
+     "Les experts disent que si tout le monde utilisait une gourde, nous économiserions des milliards de bouteilles en plastique par an."
+    ],
+    [
+     "A",
+     "So next time you go shopping, why not take your own bag?",
+     "Alors, la prochaine fois que vous faites les courses, pourquoi ne pas prendre votre propre sac ?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "How much plastic ends up in the oceans each year?",
+     "o": [
+      "Around 11 million tonnes",
+      "Around 1 million tonnes",
+      "Around 50 million tonnes"
+     ]
+    },
+    {
+     "q": "What has happened in some countries?",
+     "o": [
+      "Plastic bags have been banned",
+      "Fishing has been banned",
+      "Bottles are free"
+     ]
+    },
+    {
+     "q": "What does the presenter suggest?",
+     "o": [
+      "Taking your own bag",
+      "Eating less fish",
+      "Going to the beach"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-b1-04",
+   "level": "B1",
+   "unit": "b1-04",
+   "title": "L'histoire du téléphone portable",
+   "fr": "Un extrait de documentaire.",
+   "who": {
+    "A": "Narrator"
+   },
+   "lines": [
+    [
+     "A",
+     "The first mobile phone call was made in 1973 by an engineer called Martin Cooper.",
+     "Le premier appel depuis un téléphone portable a été passé en 1973 par un ingénieur nommé Martin Cooper."
+    ],
+    [
+     "A",
+     "The phone weighed more than a kilo and the battery lasted only thirty minutes.",
+     "Le téléphone pesait plus d'un kilo et la batterie ne durait que trente minutes."
+    ],
+    [
+     "A",
+     "The first text message was sent in 1992. It said \"Merry Christmas\".",
+     "Le premier SMS a été envoyé en 1992. Il disait « Joyeux Noël »."
+    ],
+    [
+     "A",
+     "Today, more than six billion smartphones are used around the world.",
+     "Aujourd'hui, plus de six milliards de smartphones sont utilisés dans le monde."
+    ],
+    [
+     "A",
+     "And most of them are replaced after just two or three years.",
+     "Et la plupart sont remplacés au bout de seulement deux ou trois ans."
+    ]
+   ],
+   "q": [
+    {
+     "q": "When was the first mobile phone call made?",
+     "o": [
+      "In 1973",
+      "In 1992",
+      "In 1983"
+     ]
+    },
+    {
+     "q": "What did the first text message say?",
+     "o": [
+      "Merry Christmas",
+      "Hello",
+      "Happy New Year"
+     ]
+    },
+    {
+     "q": "How long do most people keep a smartphone?",
+     "o": [
+      "Two or three years",
+      "Ten years",
+      "Six months"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-b1-05",
+   "level": "B1",
+   "unit": "b1-05",
+   "title": "Ce que la directrice a dit",
+   "fr": "Un employé rapporte à ses collègues ce que la directrice a annoncé.",
+   "who": {
+    "A": "Jamal"
+   },
+   "lines": [
+    [
+     "A",
+     "I've just been to the meeting with the director.",
+     "Je sors de la réunion avec la directrice."
+    ],
+    [
+     "A",
+     "She said that the company had had a very good year and that everyone would get a bonus.",
+     "Elle a dit que l'entreprise avait fait une très bonne année et que tout le monde aurait une prime."
+    ],
+    [
+     "A",
+     "She told us that the office was going to move to a bigger building in March.",
+     "Elle nous a dit que le bureau allait déménager dans un bâtiment plus grand en mars."
+    ],
+    [
+     "A",
+     "Someone asked if we could work from home on Fridays, and she said she would think about it.",
+     "Quelqu'un a demandé si on pourrait télétravailler le vendredi, et elle a dit qu'elle y réfléchirait."
+    ],
+    [
+     "A",
+     "She also asked us not to tell the clients about the move yet.",
+     "Elle nous a aussi demandé de ne pas encore parler du déménagement aux clients."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What did the director say about the year?",
+     "o": [
+      "It had been very good",
+      "It had been difficult",
+      "It wasn't finished"
+     ]
+    },
+    {
+     "q": "When is the office moving?",
+     "o": [
+      "In March",
+      "Next week",
+      "In May"
+     ]
+    },
+    {
+     "q": "What did she ask the staff not to do?",
+     "o": [
+      "Tell the clients about the move",
+      "Work from home",
+      "Ask questions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-b1-06",
+   "level": "B1",
+   "unit": "b1-06",
+   "title": "Bienvenue à l'université",
+   "fr": "Le discours d'accueil d'une responsable d'université.",
+   "who": {
+    "A": "Dr"
+   },
+   "lines": [
+    [
+     "A",
+     "Welcome to all of you who are starting your first year here.",
+     "Bienvenue à tous ceux qui commencent leur première année ici."
+    ],
+    [
+     "A",
+     "The building where we are now is the library, which is open twenty-four hours a day.",
+     "Le bâtiment où nous sommes est la bibliothèque, qui est ouverte vingt-quatre heures sur vingt-quatre."
+    ],
+    [
+     "A",
+     "Students whose classes start before nine can get free breakfast in the canteen.",
+     "Les étudiants dont les cours commencent avant neuf heures peuvent prendre un petit-déjeuner gratuit à la cantine."
+    ],
+    [
+     "A",
+     "Each of you has a tutor who will help you plan your studies.",
+     "Chacun d'entre vous a un tuteur qui vous aidera à organiser vos études."
+    ],
+    [
+     "A",
+     "The person you should contact if you have any problems is Mrs Lee, whose office is next to the main entrance.",
+     "La personne à contacter en cas de problème est Mme Lee, dont le bureau est à côté de l'entrée principale."
+    ]
+   ],
+   "q": [
+    {
+     "q": "When is the library open?",
+     "o": [
+      "24 hours a day",
+      "Only in the morning",
+      "Until nine"
+     ]
+    },
+    {
+     "q": "Who can get free breakfast?",
+     "o": [
+      "Students whose classes start before nine",
+      "All students",
+      "Tutors"
+     ]
+    },
+    {
+     "q": "Where is Mrs Lee's office?",
+     "o": [
+      "Next to the main entrance",
+      "In the library",
+      "In the canteen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-b1-07",
+   "level": "B1",
+   "unit": "b1-07",
+   "title": "Message d'un client",
+   "fr": "Un message laissé sur le répondeur du service commercial.",
+   "who": {
+    "A": "Mr"
+   },
+   "lines": [
+    [
+     "A",
+     "Hello, this is Peter Grant from Northway Logistics. You're expecting my call, aren't you?",
+     "Bonjour, Peter Grant de Northway Logistics. Vous attendiez mon appel, n'est-ce pas ?"
+    ],
+    [
+     "A",
+     "It's about the order we placed on the third. It hasn't arrived yet, has it?",
+     "C'est au sujet de la commande que nous avons passée le trois. Elle n'est pas encore arrivée, si ?"
+    ],
+    [
+     "A",
+     "We really need the printers by Friday, because we're opening a new office on Monday.",
+     "Nous avons vraiment besoin des imprimantes avant vendredi, parce que nous ouvrons un nouveau bureau lundi."
+    ],
+    [
+     "A",
+     "Could someone call me back before four? My number is on the order form.",
+     "Quelqu'un pourrait-il me rappeler avant seize heures ? Mon numéro est sur le bon de commande."
+    ],
+    [
+     "A",
+     "Thanks very much. Speak soon.",
+     "Merci beaucoup. À bientôt."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What did Mr Grant order?",
+     "o": [
+      "Printers",
+      "Computers",
+      "Desks"
+     ]
+    },
+    {
+     "q": "Why does he need them by Friday?",
+     "o": [
+      "A new office is opening on Monday",
+      "His old ones are broken",
+      "He's going on holiday"
+     ]
+    },
+    {
+     "q": "When should someone call back?",
+     "o": [
+      "Before four",
+      "After four",
+      "On Monday"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-b1-08",
+   "level": "B1",
+   "unit": "b1-08",
+   "title": "Un mystère dans le jardin",
+   "fr": "Une voisine essaie de comprendre ce qui se passe.",
+   "who": {
+    "A": "Mrs"
+   },
+   "lines": [
+    [
+     "A",
+     "Something strange is happening in my garden.",
+     "Il se passe quelque chose de bizarre dans mon jardin."
+    ],
+    [
+     "A",
+     "Every morning, my flowers have been dug up. It can't be the cat, because the cat stays inside at night.",
+     "Tous les matins, mes fleurs ont été déterrées. Ça ne peut pas être le chat, parce que le chat reste à l'intérieur la nuit."
+    ],
+    [
+     "A",
+     "It might be the neighbour's dog, but there's a high fence.",
+     "C'est peut-être le chien du voisin, mais il y a une haute clôture."
+    ],
+    [
+     "A",
+     "Yesterday I found small footprints near the pond. They must be from a fox.",
+     "Hier, j'ai trouvé de petites empreintes près de la mare. Elles doivent être celles d'un renard."
+    ],
+    [
+     "A",
+     "Or it could be a badger. I'm going to put a camera in the garden tonight to find out.",
+     "Ou ce pourrait être un blaireau. Je vais installer une caméra dans le jardin ce soir pour le savoir."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Why can't it be the cat?",
+     "o": [
+      "It stays inside at night",
+      "It's too small",
+      "It's afraid of the garden"
+     ]
+    },
+    {
+     "q": "What did Mrs Brown find near the pond?",
+     "o": [
+      "Small footprints",
+      "A dog",
+      "Some flowers"
+     ]
+    },
+    {
+     "q": "What is she going to do tonight?",
+     "o": [
+      "Put a camera in the garden",
+      "Call the neighbour",
+      "Build a fence"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-b1-09",
+   "level": "B1",
+   "unit": "b1-09",
+   "title": "Ma nouvelle vie à la campagne",
+   "fr": "Sophie explique pourquoi elle a quitté la ville.",
+   "who": {
+    "A": "Sophie"
+   },
+   "lines": [
+    [
+     "A",
+     "Two years ago, I decided to give up my job in London and move to the countryside.",
+     "Il y a deux ans, j'ai décidé de quitter mon travail à Londres et de partir à la campagne."
+    ],
+    [
+     "A",
+     "I'd been thinking about it for a long time, but I kept putting it off.",
+     "J'y pensais depuis longtemps, mais je n'arrêtais pas de repousser."
+    ],
+    [
+     "A",
+     "At first it was hard to get used to the silence, and I found it difficult to make friends.",
+     "Au début, c'était dur de m'habituer au silence, et j'ai eu du mal à me faire des amis."
+    ],
+    [
+     "A",
+     "Then I joined a choir, and I got on really well with the other singers.",
+     "Puis j'ai rejoint une chorale, et je me suis très bien entendue avec les autres chanteurs."
+    ],
+    [
+     "A",
+     "Now I've set up a small bakery in the village, and I wouldn't go back for anything.",
+     "Maintenant, j'ai monté une petite boulangerie au village, et je ne reviendrais en arrière pour rien au monde."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What did Sophie give up two years ago?",
+     "o": [
+      "Her job in London",
+      "Singing",
+      "Her bakery"
+     ]
+    },
+    {
+     "q": "What was difficult at first?",
+     "o": [
+      "Getting used to the silence",
+      "Finding a house",
+      "Driving"
+     ]
+    },
+    {
+     "q": "What has she set up?",
+     "o": [
+      "A bakery",
+      "A choir",
+      "A shop in London"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "_aide": "Liste des podcasts, modifiable : ajoute ou retire une ligne. level = A2 (facile), B1 (moyen) ou B2 (natif). Chaque nuit, les derniers épisodes de chaque flux sont récupérés (titre, date, lien audio seulement).",
+  "keep": 12,
+  "feeds": [
+    { "id": "voa", "name": "VOA Learning English Podcast", "level": "A2", "url": "https://learningenglish.voanews.com/podcast/?zoneId=1689", "note": "Archive : plus de nouveaux épisodes depuis mars 2025." },
+    { "id": "voa-asitis", "name": "VOA As It Is", "level": "A2", "url": "https://learningenglish.voanews.com/podcast/?zoneId=3521", "note": "Archive : plus de nouveaux épisodes depuis mars 2025." },
+    { "id": "6min", "name": "BBC 6 Minute English", "level": "B1", "url": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss" },
+    { "id": "bbc-conv", "name": "BBC Learning English Conversations", "level": "B1", "url": "https://podcasts.files.bbci.co.uk/p02pc9zn.rss" },
+    { "id": "eslpod", "name": "ESL Pod", "level": "B1", "url": "https://www.eslpod.com/feed.xml" },
+    { "id": "bbc-news", "name": "BBC Global News Podcast", "level": "B2", "url": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss" },
+    { "id": "daily", "name": "The Daily (New York Times)", "level": "B2", "url": "https://feeds.simplecast.com/54nAGcIl" }
+  ]
+}

@@ -23,7 +23,8 @@ async function loadContent() {
   if (idx.rev === REV) return false;
   // L'empreinte fait partie de l'adresse : un fichier modifié est retéléchargé, les autres viennent du cache.
   const entries = await Promise.all(idx.files.map(async f => [f.f, await getJSON(`data/${f.f}?h=${f.h}`)]));
-  app.C = build(Object.fromEntries(entries));
+  app.files = Object.fromEntries(entries);
+  app.C = build(app.files, app.S.custom);
   REV = idx.rev;
   return true;
 }

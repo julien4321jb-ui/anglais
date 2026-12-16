@@ -1,22 +1,184 @@
 {
  "units": [
-  { "id": "a2-01", "level": "A2", "title": "Ma vie de tous les jours", "sub": "Présent simple · la routine et la maison", "grammar": "present-simple", "vocab": "daily-routine" },
-  { "id": "a2-02", "level": "A2", "title": "En ce moment", "sub": "Be + -ing · la famille et les gens", "grammar": "present-continuous", "vocab": "people-family" },
-  { "id": "a2-03", "level": "A2", "title": "Poser des questions", "sub": "Questions et mots interrogatifs · manger et boire", "grammar": "questions", "vocab": "food-drink" },
-  { "id": "a2-04", "level": "A2", "title": "Raconter ses vacances", "sub": "Prétérit · voyages et transports", "grammar": "past-simple", "vocab": "travel-transport" },
-  { "id": "a2-05", "level": "A2", "title": "Ce qui se passait", "sub": "Past continuous · la ville", "grammar": "past-continuous", "vocab": "town-places" },
-  { "id": "a2-06", "level": "A2", "title": "Comparer et choisir", "sub": "Comparatifs et superlatifs · achats et argent", "grammar": "comparatives", "vocab": "shopping-money" },
-  { "id": "a2-07", "level": "A2", "title": "Faire des projets", "sub": "Les formes du futur · loisirs et sports", "grammar": "future", "vocab": "free-time" },
-  { "id": "a2-08", "level": "A2", "title": "Conseils et obligations", "sub": "Modaux : can, must, have to, should · santé et corps", "grammar": "modals-1", "vocab": "health-body" },
-  { "id": "a2-09", "level": "A2", "title": "Mon expérience", "sub": "Present perfect, for et since · travail et métiers", "grammar": "present-perfect", "vocab": "work-jobs" },
-  { "id": "b1-01", "level": "B1", "title": "Raconter une histoire", "sub": "Past perfect · émotions et caractère", "grammar": "past-perfect", "vocab": "feelings" },
-  { "id": "b1-02", "level": "B1", "title": "Si jamais…", "sub": "Conditionnels 0 et 1 · aéroport et hôtel", "grammar": "conditionals-1", "vocab": "airport-hotel" },
-  { "id": "b1-03", "level": "B1", "title": "Imaginer et regretter", "sub": "Conditionnels 2 et 3 · nature et environnement", "grammar": "conditionals-2", "vocab": "environment" },
-  { "id": "b1-04", "level": "B1", "title": "Comment c'est fait", "sub": "Le passif · technologie et médias", "grammar": "passive", "vocab": "tech-media" },
-  { "id": "b1-05", "level": "B1", "title": "Rapporter des paroles", "sub": "Discours indirect · société et actualité", "grammar": "reported-speech", "vocab": "society-news" },
-  { "id": "b1-06", "level": "B1", "title": "Préciser de qui on parle", "sub": "Pronoms relatifs · études et apprentissage", "grammar": "relatives", "vocab": "education" },
-  { "id": "b1-07", "level": "B1", "title": "Discuter au travail", "sub": "Question tags · le bureau et la vie pro", "grammar": "question-tags", "vocab": "office" },
-  { "id": "b1-08", "level": "B1", "title": "Supposer et déduire", "sub": "Modaux : might, must, can't, could · expressions idiomatiques", "grammar": "modals-2", "vocab": "idioms" },
-  { "id": "b1-09", "level": "B1", "title": "Parler comme un natif", "sub": "Phrasal verbs courants", "grammar": "phrasal-verbs", "vocab": "phrasal-verbs" }
+  {
+   "id": "a2-01",
+   "level": "A2",
+   "title": "Ma vie de tous les jours",
+   "sub": "Présent simple · la routine et la maison",
+   "grammar": "present-simple",
+   "vocab": "daily-routine",
+   "dialogue": "d-a2-01",
+   "listening": "l-a2-01"
+  },
+  {
+   "id": "a2-02",
+   "level": "A2",
+   "title": "En ce moment",
+   "sub": "Be + -ing · la famille et les gens",
+   "grammar": "present-continuous",
+   "vocab": "people-family",
+   "dialogue": "d-a2-02",
+   "listening": "l-a2-02"
+  },
+  {
+   "id": "a2-03",
+   "level": "A2",
+   "title": "Poser des questions",
+   "sub": "Questions et mots interrogatifs · manger et boire",
+   "grammar": "questions",
+   "vocab": "food-drink",
+   "dialogue": "d-a2-03",
+   "listening": "l-a2-03"
+  },
+  {
+   "id": "a2-04",
+   "level": "A2",
+   "title": "Raconter ses vacances",
+   "sub": "Prétérit · voyages et transports",
+   "grammar": "past-simple",
+   "vocab": "travel-transport",
+   "dialogue": "d-a2-04",
+   "listening": "l-a2-04"
+  },
+  {
+   "id": "a2-05",
+   "level": "A2",
+   "title": "Ce qui se passait",
+   "sub": "Past continuous · la ville",
+   "grammar": "past-continuous",
+   "vocab": "town-places",
+   "dialogue": "d-a2-05",
+   "listening": "l-a2-05"
+  },
+  {
+   "id": "a2-06",
+   "level": "A2",
+   "title": "Comparer et choisir",
+   "sub": "Comparatifs et superlatifs · achats et argent",
+   "grammar": "comparatives",
+   "vocab": "shopping-money",
+   "dialogue": "d-a2-06",
+   "listening": "l-a2-06"
+  },
+  {
+   "id": "a2-07",
+   "level": "A2",
+   "title": "Faire des projets",
+   "sub": "Les formes du futur · loisirs et sports",
+   "grammar": "future",
+   "vocab": "free-time",
+   "dialogue": "d-a2-07",
+   "listening": "l-a2-07"
+  },
+  {
+   "id": "a2-08",
+   "level": "A2",
+   "title": "Conseils et obligations",
+   "sub": "Modaux : can, must, have to, should · santé et corps",
+   "grammar": "modals-1",
+   "vocab": "health-body",
+   "dialogue": "d-a2-08",
+   "listening": "l-a2-08"
+  },
+  {
+   "id": "a2-09",
+   "level": "A2",
+   "title": "Mon expérience",
+   "sub": "Present perfect, for et since · travail et métiers",
+   "grammar": "present-perfect",
+   "vocab": "work-jobs",
+   "dialogue": "d-a2-09",
+   "listening": "l-a2-09"
+  },
+  {
+   "id": "b1-01",
+   "level": "B1",
+   "title": "Raconter une histoire",
+   "sub": "Past perfect · émotions et caractère",
+   "grammar": "past-perfect",
+   "vocab": "feelings",
+   "dialogue": "d-b1-01",
+   "listening": "l-b1-01"
+  },
+  {
+   "id": "b1-02",
+   "level": "B1",
+   "title": "Si jamais…",
+   "sub": "Conditionnels 0 et 1 · aéroport et hôtel",
+   "grammar": "conditionals-1",
+   "vocab": "airport-hotel",
+   "dialogue": "d-b1-02",
+   "listening": "l-b1-02"
+  },
+  {
+   "id": "b1-03",
+   "level": "B1",
+   "title": "Imaginer et regretter",
+   "sub": "Conditionnels 2 et 3 · nature et environnement",
+   "grammar": "conditionals-2",
+   "vocab": "environment",
+   "dialogue": "d-b1-03",
+   "listening": "l-b1-03"
+  },
+  {
+   "id": "b1-04",
+   "level": "B1",
+   "title": "Comment c'est fait",
+   "sub": "Le passif · technologie et médias",
+   "grammar": "passive",
+   "vocab": "tech-media",
+   "dialogue": "d-b1-04",
+   "listening": "l-b1-04"
+  },
+  {
+   "id": "b1-05",
+   "level": "B1",
+   "title": "Rapporter des paroles",
+   "sub": "Discours indirect · société et actualité",
+   "grammar": "reported-speech",
+   "vocab": "society-news",
+   "dialogue": "d-b1-05",
+   "listening": "l-b1-05"
+  },
+  {
+   "id": "b1-06",
+   "level": "B1",
+   "title": "Préciser de qui on parle",
+   "sub": "Pronoms relatifs · études et apprentissage",
+   "grammar": "relatives",
+   "vocab": "education",
+   "dialogue": "d-b1-06",
+   "listening": "l-b1-06"
+  },
+  {
+   "id": "b1-07",
+   "level": "B1",
+   "title": "Discuter au travail",
+   "sub": "Question tags · le bureau et la vie pro",
+   "grammar": "question-tags",
+   "vocab": "office",
+   "dialogue": "d-b1-07",
+   "listening": "l-b1-07"
+  },
+  {
+   "id": "b1-08",
+   "level": "B1",
+   "title": "Supposer et déduire",
+   "sub": "Modaux : might, must, can't, could · expressions idiomatiques",
+   "grammar": "modals-2",
+   "vocab": "idioms",
+   "dialogue": "d-b1-08",
+   "listening": "l-b1-08"
+  },
+  {
+   "id": "b1-09",
+   "level": "B1",
+   "title": "Parler comme un natif",
+   "sub": "Phrasal verbs courants",
+   "grammar": "phrasal-verbs",
+   "vocab": "phrasal-verbs",
+   "dialogue": "d-b1-09",
+   "listening": "l-b1-09"
+  }
  ]
 }
