@@ -27,7 +27,8 @@ const err = (kind, item, res) => { if (!res.ok) logError(app.S, { d: today(), ki
 // ---------- Grammaire ----------
 export function grammarItems(lesson) {
   return lesson.ex.map((x, k) => {
-    const base = { explain: x.w ? rich(x.w) : '', onResult: res => err('grammar', lesson.id + '#' + k, res) };
+    const key = lesson.id + '#' + (x.id || k);
+    const base = { explain: x.w ? rich(x.w) : '', onResult: res => { app.S.seen['g:' + key] = 1; err('grammar', key, res); } };
     if (x.t === 'mcq') return { ...base, kind: 'choice', hint: 'Choisis la bonne réponse.', prompt: `<p lang="en">${rich(x.q)}</p>`, options: x.o, correct: x.a, say: x.q.includes('___') ? x.q.replace(/_{2,}/, x.o[x.a]) : '' };
     if (x.t === 'gap') return { ...base, kind: 'text', hint: x.i || 'Complète la phrase.', prompt: `<p lang="en">${rich(x.q)}</p>`, answers: x.a, recap: esc(x.q), say: x.q.replace(/\s*\(.*?\)/, '').replace(/_{2,}/, x.a[0]) };
     if (x.t === 'tr') return { ...base, kind: 'text', hint: x.i, prompt: `<p lang="en">${rich(x.q)}</p>`, answers: x.a, recap: esc(x.q) };

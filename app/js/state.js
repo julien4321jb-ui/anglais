@@ -4,7 +4,7 @@ import { today } from './core/dates.js';
 import { markDay } from './core/progress.js';
 import { build } from './core/content.js';
 
-export const PHASE = 3; // étapes et modules disponibles dans cette version
+export const PHASE = 5; // étapes et modules disponibles dans cette version
 export const app = {
   S: load(localStorage),
   C: null,
@@ -15,11 +15,12 @@ export const app = {
     markDay(app.S, today());
     app.S.stats.answers++; if (ok) app.S.stats.correct++;
   },
+  rebuild() { app.C = build(app.files, app.S.custom, app.S.gen); },
   /** Ajoute un mot à « Mes mots » (cartes) et reconstruit le contenu. */
   addWord(w) {
     if (app.C.words.has(w.id)) return false;
     app.S.custom.push(w); app.save();
-    app.C = build(app.files, app.S.custom);
+    app.C = build(app.files, app.S.custom, app.S.gen);
     return true;
   },
   mod: id => app.CFG.modules.find(m => m.id === id),

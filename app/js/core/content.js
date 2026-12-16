@@ -5,7 +5,7 @@ export const slug = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLo
 const asList = x => Array.isArray(x) ? x : [x];
 
 /** files : { 'course.json': {...}, 'grammar/x.json': {...}, ... } → contenu prêt à l'emploi */
-export function build(files, custom = []) {
+export function build(files, custom = [], gen = {}) {
   const course = files['course.json'];
   const lessons = new Map(), themes = new Map(), words = new Map();
   for (const [name, d] of Object.entries(files)) {
@@ -22,12 +22,25 @@ export function build(files, custom = []) {
     themes.set('mine', t);
     for (const w of t.words) if (!words.has(w.id)) words.set(w.id, w);
   }
-  const phrases = (files['phrases.json']?.phrases || []).map(p => ({ ...p, fr: asList(p.fr), en: asList(p.en) }));
+  // Contenu généré pour l'apprenant (phase 4) : mots par niveau, phrases, exercices ajoutés aux leçons, dialogues, écoutes.
+  for (const w of gen.words || []) {
+    const tid = 'gen-' + (w.level || 'A2');
+    if (!themes.has(tid)) themes.set(tid, { id: tid, name: 'Nouveaux mots ' + (w.level || ''), level: w.level, gen: true, words: [] });
+    if (words.has(w.id)) continue;
+    const x = { ...w, theme: tid };
+    themes.get(tid).words.push(x); words.set(x.id, x);
+  }
+  for (const x of gen.ex || []) {
+    const L = lessons.get(x.lesson);
+    if (L) lessons.set(L.id, { ...L, ex: [...L.ex, x] });
+  }
+  const phrases = [...(files['phrases.json']?.phrases || []), ...(gen.phrases || [])].map(p => ({ ...p, fr: asList(p.fr), en: asList(p.en) }));
   const verbs = (files['verbs.json']?.verbs || []).map(([base, past, pp, fr]) => ({ id: slug(base), base, past, pp, fr }));
   return { course, units: course.units, lessons, themes, words, phrases, verbs,
     pron: files['pron.json']?.groups || [], roleplays: files['roleplays.json']?.roleplays || [],
-    dialogues: files['dialogues.json']?.items || [], listening: files['listening.json']?.items || [],
-    podcasts: files['podcasts.json']?.feeds || [] };
+    dialogues: [...(files['dialogues.json']?.items || []), ...(gen.dialogues || [])], listening: [...(files['listening.json']?.items || []), ...(gen.listening || [])],
+    podcasts: files['podcasts.json']?.feeds || [],
+    challenges: (files['challenges.json']?.topics || []).map(([level, fr, en, ideas]) => ({ level, fr, en, ideas })) };
 }
 
 /** Réponses acceptées pour un temps de verbe noté « was/were » ou « learnt/learned ». */

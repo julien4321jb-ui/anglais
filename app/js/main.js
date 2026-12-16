@@ -6,6 +6,7 @@ import { speak, setNeuralVoices } from './core/tts.js';
 import { $, toast } from './ui.js';
 import { DATA_VERSION } from './core/store.js';
 import { routes } from './views/routes.js';
+import { maybeEvolve } from './views/news.js';
 
 setToday(new URLSearchParams(location.search).get('date'));
 const view = $('#view');
@@ -24,7 +25,7 @@ async function loadContent() {
   // L'empreinte fait partie de l'adresse : un fichier modifié est retéléchargé, les autres viennent du cache.
   const entries = await Promise.all(idx.files.map(async f => [f.f, await getJSON(`data/${f.f}?h=${f.h}`)]));
   app.files = Object.fromEntries(entries);
-  app.C = build(app.files, app.S.custom);
+  app.C = build(app.files, app.S.custom, app.S.gen);
   REV = idx.rev;
   return true;
 }
@@ -71,6 +72,7 @@ async function update(first) {
     const changed = await loadContent();
     if (changed && !first) toast('Contenu mis à jour.');
     if (changed && (first || !view.querySelector('[data-busy]'))) render();
+    if (app.C) setTimeout(() => maybeEvolve().catch(() => {}), 4000);
   } catch (e) {
     if (!app.C) view.innerHTML = '<div class="wrap"><p class="empty">Impossible de charger le contenu. Vérifie ta connexion, puis rouvre l\'app.</p></div>';
   }

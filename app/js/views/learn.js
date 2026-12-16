@@ -51,7 +51,7 @@ export function grammar(el, [id, sub], q) {
     return;
   }
   if (sub === 'ex') {
-    runSession(el, { color: app.color('grammar'), back: `#/grammar/${id}${u ? '?unit=' + u.id : ''}`, items: grammarItems(L),
+    runSession(el, { color: app.color('grammar'), back: `#/grammar/${id}${u ? '?unit=' + u.id : ''}`, items: pickEx(L),
       onDone: score => { best(S.lessons, id, score); return unitDone(u, 'g', score); } });
     return;
   }
@@ -61,12 +61,21 @@ export function grammar(el, [id, sub], q) {
       ${s.ex?.length ? `<ul class="exs">${s.ex.map(([en, fr]) => `<li>${speakBtn(en)}<span><span lang="en">${esc(en)}</span><small>${esc(fr)}</small></span></li>`).join('')}</ul>` : ''}</section>`).join('')}
     ${L.traps?.length ? `<section class="blk traps"><h3>Pièges des francophones</h3>${L.traps.map(([bad, good, why]) =>
       `<div class="trap"><p class="bad" lang="en"><s>${esc(bad)}</s></p><p class="good" lang="en">${esc(good)} ${speakBtn(good)}</p><p class="why">${rich(why)}</p></div>`).join('')}</section>` : ''}
-    <a class="primary big-btn" href="#/grammar/${id}/ex${u ? '?unit=' + u.id : ''}">Faire les exercices (${L.ex.length})</a>
+    <a class="primary big-btn" href="#/grammar/${id}/ex${u ? '?unit=' + u.id : ''}">Faire les exercices (${L.ex.length > 20 ? 12 : L.ex.length})</a>
     ${L.id in S.lessons ? `<p class="meta center">Meilleur score : ${pct(S.lessons[L.id])}</p>` : ''}
     ${L.oral?.length ? `<section class="blk"><h3>À l'oral</h3><p class="meta">Tu dis la phrase en anglais, l'app vérifie la forme grammaticale de ce qu'elle a entendu.${hasAzure() || hasGroq() ? '' : ' Il faut une clé Azure ou Groq (Moi → Clés).'}</p>
       <a class="primary big-btn" href="#/grammar/${id}/oral${u ? '?unit=' + u.id : ''}">Exercice oral (${L.oral.length} phrases)</a></section>` : ''}
   </div>`;
 }
+
+/** Série d'exercices : d'abord ceux jamais faits (dont les nouveaux générés), 12 au maximum. */
+function pickEx(L) {
+  const items = grammarItems(L);
+  const fresh = L.ex.map((x, k) => !S_seen(L.id + '#' + (x.id || k)));
+  const order = items.map((it, k) => [it, fresh[k] ? 0 : 1, k]).sort((a, b) => a[1] - b[1] || a[2] - b[2]).map(x => x[0]);
+  return order.slice(0, Math.max(12, L.ex.length > 20 ? 12 : L.ex.length));
+}
+const S_seen = k => !!app.S.seen['g:' + k];
 
 // ---------- Vocabulaire ----------
 export function vocab(el, [id, sub], q) {

@@ -1,6 +1,10 @@
 {
- "rev": "37a11f51fa",
+ "rev": "73ab4c9516",
  "files": [
+  {
+   "f": "challenges.json",
+   "h": "e190a0adb1"
+  },
   {
    "f": "course.json",
    "h": "99f73b3d2d"

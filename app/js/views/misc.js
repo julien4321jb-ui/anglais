@@ -8,6 +8,7 @@ import { getKeys, setKeys, hasAzure, hasGroq, hasGemini } from '../core/keys.js'
 import { testAzure, testGroq, testGemini, ttsCacheSize, clearTtsCache } from '../core/speech.js';
 import { esc, vars, svg, pct, plural, speakBtn, favBtn, toast } from '../ui.js';
 import { learnedCount } from './home.js';
+import { pronChart } from './practice.js';
 
 const norm = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const HREF = { grammar: '#/grammar', vocab: '#/vocab', verbs: '#/verbs', translate: '#/translate' };
@@ -75,8 +76,10 @@ export function me(el) {
       <div class="stat"><b>${st.answers ? pct(st.correct / st.answers) : '–'}</b><span>sur ${plural(st.answers, 'réponse')}</span></div>
     </div>
     <div class="stats"><div class="stat"><b>${Math.round(st.spokenSec / 60)}</b><span>minutes parlées</span></div><div class="stat"><b>${Math.round(st.listenedSec / 60)}</b><span>minutes d'écoute</span></div><div class="stat"><b>${st.pron.length ? Math.round(st.pron.slice(-10).reduce((t, x) => t + x.s, 0) / Math.min(10, st.pron.length)) : '–'}</b><span>prononciation</span></div></div>
-    <div class="list"><a class="row" href="#/keys"><span><b>Clés des services vocaux et IA</b><span class="meta">${[hasAzure() && 'Azure', hasGroq() && 'Groq', hasGemini() && 'Gemini'].filter(Boolean).join(', ') || 'Aucune clé : à configurer pour parler avec l\'app'}</span></span></a><a class="row" href="#/favs"><span><b>Favoris</b><span class="meta">${plural(Object.keys(S.fav).length, 'élément')}</span></span></a>
-      <a class="row" href="#/soon/errors"><span><b>Mes erreurs fréquentes</b><span class="meta">${plural(S.errors.length, 'erreur')} gardée${S.errors.length > 1 ? 's' : ''} pour les révisions ciblées (phase 5)</span></span></a></div>
+    ${pronChart(st.pron)}
+    ${st.challenges.length ? `<p class="meta">${plural(st.challenges.length, 'défi oral relevé', 'défis oraux relevés')} · dernier : fluidité ${st.challenges.at(-1).f}/10, grammaire ${st.challenges.at(-1).g}/10, vocabulaire ${st.challenges.at(-1).v}/10, ${st.challenges.at(-1).wpm} mots/min</p>` : ''}
+    <div class="list"><a class="row" href="#/keys"><span><b>Clés des services vocaux et IA</b><span class="meta">${[hasAzure() && 'Azure', hasGroq() && 'Groq', hasGemini() && 'Gemini'].filter(Boolean).join(', ') || 'Aucune clé : à configurer pour parler avec l\'app'}</span></span></a><a class="row" href="#/news"><span><b>Nouveautés</b><span class="meta">${(S.gen.log || []).length ? plural(S.gen.log.reduce((t, e) => t + e.n, 0), 'élément ajouté', 'éléments ajoutés') + ' pour toi' : 'Contenu créé automatiquement pour toi'}</span></span></a><a class="row" href="#/favs"><span><b>Favoris</b><span class="meta">${plural(Object.keys(S.fav).length, 'élément')}</span></span></a>
+      <a class="row" href="#/errors"><span><b>Mes erreurs fréquentes</b><span class="meta">${plural(S.errors.length, 'erreur')} gardée${S.errors.length > 1 ? 's' : ''} pour les révisions ciblées</span></span></a></div>
 
     <section class="blk"><h2>Réglages</h2>
       <label class="field">Accent<select id="accent"><option value="en-GB">Britannique</option><option value="en-US">Américain</option></select></label>

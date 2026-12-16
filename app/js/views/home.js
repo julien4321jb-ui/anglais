@@ -4,6 +4,7 @@ import { unitScore, currentUnit, currentLevel, streak, dueKeys, newWords, STEPS 
 import { isLearned } from '../core/srs.js';
 import { today, parse } from '../core/dates.js';
 import { esc, pct, plural, vars, svg } from '../ui.js';
+import { topicOfDay, groupErrors } from '../core/coach.js';
 
 export const learnedCount = () => Object.entries(app.S.srs).filter(([k, r]) => k.startsWith('w:') && isLearned(r)).length;
 const dateFr = d => parse(d).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -57,8 +58,10 @@ export function today_(el) {
       ${due || fresh ? '<span class="go">Commencer →</span>' : ''}</a>
     <a class="tile wide" style="${vars(app.color('translate'))}" href="#/translate/run?n=5">
       <span class="k">Traduction express</span><h3>5 phrases de ton niveau</h3><span class="go">C'est parti →</span></a>
-    <a class="tile wide soon" style="${vars(app.color('chat'))}" href="#/speak">
-      <span class="k">Bientôt</span><h3>Défi oral du jour</h3><span class="meta">Avec la conversation et la prononciation (phase 2).</span></a>
+    <a class="tile wide" style="${vars(app.color('chat'))}" href="#/challenge">
+      <span class="k">Défi oral du jour${S.stats.challenges.some(c => c.d === today()) ? ' ✓' : ''}</span><h3 lang="en">${esc(topicOfDay(C.challenges, currentLevel(C.units, S, opts)).en)}</h3><span class="meta">Parle 1 à 2 minutes, puis lis ton retour.</span><span class="go">Relever le défi →</span></a>
+    ${S.errors.length ? `<a class="tile wide" style="${vars(app.color('errors'))}" href="#/errors"><span class="k">Mes erreurs</span><h3>${plural(groupErrors(S.errors).length, 'erreur')} à retravailler</h3><span class="go">Réviser →</span></a>` : ''}
+    ${(S.gen.log || []).length > (S.gen.seenNews || 0) ? `<a class="tile wide" style="${vars(app.color('vocab'))}" href="#/news"><span class="k">Nouveautés</span><h3>Du nouveau contenu pour toi</h3><span class="go">Voir →</span></a>` : ''}
   </div>`;
 }
 
