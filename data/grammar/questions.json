@@ -1,0 +1,44 @@
+{
+ "id": "questions", "level": "A2", "title": "Poser des questions",
+ "summary": "Do, does, did et les mots interrogatifs : What, Where, How much…",
+ "sections": [
+  { "h": "La règle d'or : l'auxiliaire avant le sujet", "p": [
+    "En anglais, on ne pose pas une question avec l'intonation seule ni avec « est-ce que ». On met un **auxiliaire avant le sujet**.",
+    "Avec **be** et les modaux (can, will, should…) : on les inverse. **Is** she French? **Can** you swim?",
+    "Avec les autres verbes : on ajoute **do / does** (présent) ou **did** (passé), et le verbe reste à la base. **Do** you speak English? **Did** you sleep well?"],
+    "ex": [["Is this seat free?", "Cette place est libre ?"], ["Do you speak French?", "Vous parlez français ?"], ["Did you enjoy the meal?", "Vous avez apprécié le repas ?"]] },
+  { "h": "Les mots interrogatifs", "p": [
+    "Ils se placent en tête : **What** (quoi, quel), **Where** (où), **When** (quand), **Who** (qui), **Why** (pourquoi), **How** (comment), **Which** (lequel, parmi un choix), **Whose** (à qui).",
+    "**How much** + indénombrable (How much water?), **How many** + pluriel (How many people?), **How often** (à quelle fréquence), **How long** (combien de temps), **How old** (quel âge)."],
+    "ex": [["Where do you live?", "Où habites-tu ?"], ["How much is this?", "Combien ça coûte ?"], ["What time does the train leave?", "À quelle heure part le train ?"]] },
+  { "h": "Questions sur le sujet : pas de do", "p": [
+    "Quand **Who** ou **What** est le **sujet**, on n'utilise pas do/does/did : **Who lives** here? **What happened**?",
+    "Compare : **Who did you call?** (qui as-tu appelé ? → you est le sujet) / **Who called you?** (qui t'a appelé ? → who est le sujet)."],
+    "ex": [["Who wants a coffee?", "Qui veut un café ?"], ["What happened?", "Qu'est-ce qui s'est passé ?"]] }
+ ],
+ "traps": [
+  ["You like pizza?", "Do you like pizza?", "À l'écrit et dans un anglais correct, il faut l'auxiliaire **do**."],
+  ["Where you live?", "Where do you live?", "Mot interrogatif + **do** + sujet + verbe."],
+  ["How much people?", "How many people?", "**people** est un pluriel → **How many**."],
+  ["Who did call you?", "Who called you?", "Quand who est le sujet, pas de did."]
+ ],
+ "ex": [
+  { "t": "mcq", "q": "___ you like spicy food?", "o": ["Are", "Do", "Does"], "a": 1, "w": "like est un verbe ordinaire → **Do**." },
+  { "t": "mcq", "q": "___ she a vegetarian?", "o": ["Does", "Do", "Is"], "a": 2, "w": "Avec **be** (être), on inverse simplement : **Is** she…?" },
+  { "t": "mcq", "q": "How ___ sugar do you want?", "o": ["many", "much", "often"], "a": 1, "w": "sugar est indénombrable → **much**." },
+  { "t": "mcq", "q": "___ ordered the fish? — Me!", "o": ["Who", "Who did", "Whom"], "a": 0, "w": "Who est le sujet → pas de did." },
+  { "t": "gap", "q": "___ do you go to the gym? — Twice a week.", "a": ["How often"], "w": "Fréquence → **How often**." },
+  { "t": "gap", "q": "___ is your birthday? — In May.", "a": ["When"], "w": "Une date → **When**." },
+  { "t": "gap", "q": "___ bag is this? — It's mine.", "a": ["Whose"], "w": "À qui ? → **Whose**." },
+  { "t": "tr", "q": "She works in a restaurant.", "i": "Pose la question sur le lieu (où ?).", "a": ["Where does she work?"], "w": "Where + does + sujet + base." },
+  { "t": "tr", "q": "They want a table for four.", "i": "Transforme en question (oui/non).", "a": ["Do they want a table for four?"] },
+  { "t": "tr", "q": "You can cook.", "i": "Transforme en question.", "a": ["Can you cook?"], "w": "Avec un modal, on inverse." },
+  { "t": "order", "fr": "Qu'est-ce que tu veux boire ?", "a": ["What do you want to drink?", "What would you like to drink?"] },
+  { "t": "order", "fr": "Combien coûte le menu ?", "a": ["How much is the menu?", "How much does the menu cost?"] }
+ ],
+ "oral": [
+  ["Où est-ce que tu habites ?", ["Where do you live?"]],
+  ["Combien ça coûte ?", ["How much is it?", "How much does it cost?", "How much is this?"]],
+  ["Est-ce que tu parles anglais ?", ["Do you speak English?"]]
+ ]
+}

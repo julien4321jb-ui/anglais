@@ -1,0 +1,44 @@
+{
+ "id": "present-perfect", "level": "A2", "title": "Present perfect, for et since",
+ "summary": "Expériences, résultats présents, durées qui continuent : I've lived here for 3 years.",
+ "sections": [
+  { "h": "La forme", "p": [
+    "**have / has + participe passé** : I **have worked**, she **has seen**. Contractions : I**'ve**, she**'s**. Négation : **haven't / hasn't**. Question : **Have** you…? **Has** she…?",
+    "Le participe passé des verbes réguliers est en -ed ; pour les irréguliers, c'est la 3e colonne du tableau (go → gone, see → seen)."],
+    "ex": [["I've lost my keys.", "J'ai perdu mes clés."], ["Have you ever been to Canada?", "Tu es déjà allé au Canada ?"]] },
+  { "h": "Quand l'utiliser ?", "p": [
+    "1. Une **expérience** dans la vie, sans dire quand : I**'ve visited** Japan twice. Avec **ever** (déjà, dans les questions) et **never** (jamais).",
+    "2. Un passé qui a un **résultat maintenant** : I**'ve lost** my keys (je ne peux pas rentrer). Avec **just** (venir de), **already** (déjà), **yet** (questions et négations).",
+    "3. Une situation qui **a commencé dans le passé et continue** : I**'ve lived** here **for** ten years. Là où le français dit « j'habite ici depuis dix ans » au présent !"],
+    "ex": [["She has just left.", "Elle vient de partir."], ["I haven't finished yet.", "Je n'ai pas encore fini."], ["We've known each other since 2015.", "Nous nous connaissons depuis 2015."]] },
+  { "h": "for, since, et le piège du prétérit", "p": [
+    "**for** + une **durée** (for two hours, for three years). **since** + un **point de départ** (since Monday, since 2010, since I was a child).",
+    "Dès qu'on donne un moment **passé et terminé** (yesterday, last year, in 2019, ago), on passe au **prétérit** : I **worked** there in 2019. I**'ve worked** here since 2019."],
+    "ex": [["How long have you worked here?", "Depuis combien de temps travailles-tu ici ?"], ["I started this job two years ago.", "J'ai commencé ce travail il y a deux ans."]] }
+ ],
+ "traps": [
+  ["I work here since 2020.", "I've worked here since 2020.", "« depuis » + situation qui continue → **present perfect**, pas le présent."],
+  ["I live here for five years.", "I've lived here for five years.", "Même piège : le français met le présent, l'anglais le present perfect."],
+  ["I've seen him last week.", "I saw him last week.", "Moment passé précis → prétérit."],
+  ["I've worked here since three years.", "I've worked here for three years.", "Une durée → **for** ; un point de départ → **since**."]
+ ],
+ "ex": [
+  { "t": "mcq", "q": "I've worked in this company ___ 2018.", "o": ["for", "since", "during"], "a": 1 },
+  { "t": "mcq", "q": "She's been a nurse ___ ten years.", "o": ["for", "since", "ago"], "a": 0 },
+  { "t": "mcq", "q": "I ___ my CV last Monday.", "o": ["have sent", "sent", "have send"], "a": 1, "w": "last Monday → prétérit." },
+  { "t": "mcq", "q": "___ you ever worked abroad?", "o": ["Did", "Have", "Has"], "a": 1 },
+  { "t": "gap", "q": "I ___ (know) him for years.", "a": ["have known", "'ve known"], "w": "know → known." },
+  { "t": "gap", "q": "He ___ (just / finish) the report.", "a": ["has just finished", "'s just finished"], "w": "just se place entre has et le participe." },
+  { "t": "gap", "q": "We ___ (not / receive) your email yet.", "a": ["haven't received", "have not received"] },
+  { "t": "gap", "q": "She ___ (never / be) to the USA.", "a": ["has never been", "'s never been"], "w": "be → **been**." },
+  { "t": "tr", "q": "I live in Lyon. I started in 2016.", "i": "Fais une seule phrase avec « since ».", "a": ["I've lived in Lyon since 2016.", "I have lived in Lyon since 2016.", "I've been living in Lyon since 2016.", "I have been living in Lyon since 2016."] },
+  { "t": "tr", "q": "You have finished.", "i": "Transforme en question avec « yet ».", "a": ["Have you finished yet?"] },
+  { "t": "order", "fr": "Depuis combien de temps travailles-tu ici ?", "a": ["How long have you worked here?"] },
+  { "t": "order", "fr": "Je n'ai jamais fait ce travail.", "a": ["I have never done this job.", "I've never done this job."] }
+ ],
+ "oral": [
+  ["J'habite ici depuis trois ans.", ["I've lived here for three years.", "I have lived here for three years.", "I've been living here for three years.", "I have been living here for three years."]],
+  ["Tu es déjà allé à Londres ?", ["Have you ever been to London?"]],
+  ["Je viens de finir.", ["I've just finished.", "I have just finished."]]
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "comparatives", "level": "A2", "title": "Comparatifs et superlatifs",
+ "summary": "cheaper than, more expensive than, the best, as… as.",
+ "sections": [
+  { "h": "Adjectifs courts : -er / the -est", "p": [
+    "Adjectifs d'une syllabe (et ceux de deux syllabes en -y) : **-er than** pour comparer, **the -est** pour le superlatif.",
+    "cheap → **cheaper than** → **the cheapest** ; big → **bigger** → **the biggest** ; easy → **easier** → **the easiest**."],
+    "ex": [["This shop is cheaper than the supermarket.", "Ce magasin est moins cher que le supermarché."], ["It's the biggest city in the country.", "C'est la plus grande ville du pays."]] },
+  { "h": "Adjectifs longs : more / the most", "p": [
+    "Deux syllabes ou plus (hors -y) : **more … than**, **the most …**. expensive → **more expensive than** → **the most expensive**.",
+    "Irréguliers à connaître : good → **better** → **the best** ; bad → **worse** → **the worst** ; far → **further** → **the furthest**."],
+    "ex": [["This jacket is more expensive than that one.", "Cette veste est plus chère que celle-là."], ["It was the worst day of my life.", "C'était le pire jour de ma vie."]] },
+  { "h": "Égalité et infériorité", "p": [
+    "**as … as** : aussi … que. **not as … as** : pas aussi … que. My phone is **as good as** yours.",
+    "**less … than** existe, mais à l'oral on préfère souvent **not as … as** : It's **not as expensive as** I thought."],
+    "ex": [["This one isn't as comfortable as the other one.", "Celui-ci n'est pas aussi confortable que l'autre."]] }
+ ],
+ "traps": [
+  ["It's more cheap.", "It's cheaper.", "Adjectif court → **-er**, pas more."],
+  ["She is taller that me.", "She is taller than me.", "« que » se dit **than** dans une comparaison."],
+  ["It's the more expensive shop in town.", "It's the most expensive shop in town.", "Superlatif : **the most**."],
+  ["This is more good.", "This is better.", "good → **better** (irrégulier)."]
+ ],
+ "ex": [
+  { "t": "gap", "q": "The blue dress is ___ (cheap) than the red one.", "a": ["cheaper"] },
+  { "t": "gap", "q": "This is the ___ (good) pizza in town.", "a": ["best"] },
+  { "t": "gap", "q": "Today is ___ (hot) than yesterday.", "a": ["hotter"], "w": "Consonne doublée : hot → **hotter**." },
+  { "t": "gap", "q": "Laptops are ___ (expensive) than tablets.", "a": ["more expensive"] },
+  { "t": "gap", "q": "It was the ___ (bad) meal I've ever had.", "a": ["worst"] },
+  { "t": "mcq", "q": "My bag is as heavy ___ yours.", "o": ["than", "as", "that"], "a": 1 },
+  { "t": "mcq", "q": "This is ___ shop in the street.", "o": ["the busier", "the busiest", "the most busy"], "a": 1, "w": "busy (en -y) → **the busiest**." },
+  { "t": "mcq", "q": "Trains are ___ than planes.", "o": ["slower", "more slow", "slowest"], "a": 0 },
+  { "t": "tr", "q": "The hotel is less expensive than I thought.", "i": "Récris avec « not as … as ».", "a": ["The hotel isn't as expensive as I thought.", "The hotel is not as expensive as I thought."] },
+  { "t": "tr", "q": "No shop in town is bigger than this one.", "i": "Récris avec un superlatif : This is…", "a": ["This is the biggest shop in town."] },
+  { "t": "order", "fr": "C'est le restaurant le plus cher de la ville.", "a": ["It's the most expensive restaurant in town.", "It is the most expensive restaurant in town."] },
+  { "t": "order", "fr": "Mon téléphone est plus vieux que le tien.", "a": ["My phone is older than yours."] }
+ ],
+ "oral": [
+  ["C'est moins cher.", ["It's cheaper.", "It is cheaper."]],
+  ["C'est le meilleur café de la ville.", ["It's the best coffee in town.", "It's the best café in town.", "It's the best coffee in the city."]],
+  ["Il est plus grand que moi.", ["He's taller than me.", "He is taller than me.", "He's taller than I am."]]
+ ]
+}

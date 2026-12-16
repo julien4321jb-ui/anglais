@@ -1,0 +1,42 @@
+{
+ "id": "past-perfect", "level": "B1", "title": "Le past perfect",
+ "summary": "Le passé dans le passé : When I arrived, the film had already started.",
+ "sections": [
+  { "h": "Quand l'utiliser ?", "p": [
+    "**had + participe passé** exprime une action **antérieure** à un autre moment du passé. C'est l'équivalent du **plus-que-parfait** français (j'avais fini).",
+    "Il permet de remonter dans le temps au milieu d'un récit au prétérit : When we got to the station, the train **had left** (il était déjà parti)."],
+    "ex": [["I had never seen the sea before that trip.", "Je n'avais jamais vu la mer avant ce voyage."], ["She was angry because he had forgotten her birthday.", "Elle était en colère parce qu'il avait oublié son anniversaire."]] },
+  { "h": "La forme", "p": [
+    "**had** + participe passé, à toutes les personnes. Contraction : I**'d**, she**'d**. Négation : **hadn't**. Question : **Had** you…?",
+    "Mots fréquents : **already**, **just**, **never … before**, **by the time** (le temps que), **after**."],
+    "ex": [["By the time the police arrived, the thieves had escaped.", "Le temps que la police arrive, les voleurs s'étaient enfuis."], ["Had you met him before?", "Tu l'avais déjà rencontré ?"]] },
+  { "h": "Prétérit ou past perfect ?", "p": [
+    "Si les actions sont racontées **dans l'ordre**, le prétérit suffit : I **finished** my work and **went** home.",
+    "Le past perfect sert quand on parle d'abord de l'action **la plus récente** : When I **got** home, I realised I **had left** my bag at work."],
+    "ex": [["When I opened the fridge, I saw that someone had eaten my cake.", "Quand j'ai ouvert le frigo, j'ai vu que quelqu'un avait mangé mon gâteau."]] }
+ ],
+ "traps": [
+  ["When I arrived, the film already started.", "When I arrived, the film had already started.", "Le film avait commencé avant mon arrivée → **had started**."],
+  ["I had went there before.", "I had gone there before.", "Après had : **participe passé** (3e colonne), pas le prétérit."],
+  ["She told me she has lost her job.", "She told me she had lost her job.", "Dans un récit au passé, on recule d'un temps."]
+ ],
+ "ex": [
+  { "t": "gap", "q": "When we arrived, the concert ___ (already / start).", "a": ["had already started"] },
+  { "t": "gap", "q": "I was nervous because I ___ (never / fly) before.", "a": ["had never flown", "'d never flown"], "w": "fly → **flown**." },
+  { "t": "gap", "q": "She ___ (not / eat) anything all day, so she was starving.", "a": ["hadn't eaten", "had not eaten"] },
+  { "t": "mcq", "q": "By the time I found my phone, the call ___.", "o": ["stopped", "had stopped", "has stopped"], "a": 1 },
+  { "t": "mcq", "q": "He was sad because his cat ___.", "o": ["had died", "has died", "was dying"], "a": 0 },
+  { "t": "mcq", "q": "I recognised her because I ___ her photo online.", "o": ["have seen", "had seen", "had saw"], "a": 1 },
+  { "t": "mcq", "q": "First I had a shower, then I ___ breakfast.", "o": ["had had", "had", "have had"], "a": 1, "w": "Actions dans l'ordre → prétérit suffit." },
+  { "t": "tr", "q": "They had finished.", "i": "Transforme en question.", "a": ["Had they finished?"] },
+  { "t": "tr", "q": "I lost my keys. Then I realised it.", "i": "Une seule phrase : I realised that…", "a": ["I realised that I had lost my keys.", "I realized that I had lost my keys.", "I realised that I'd lost my keys.", "I realized that I'd lost my keys."] },
+  { "t": "gap", "q": "Everyone was surprised: nobody ___ (expect) him to win.", "a": ["had expected"] },
+  { "t": "order", "fr": "Elle avait déjà quitté le bureau.", "a": ["She had already left the office."] },
+  { "t": "order", "fr": "Je n'avais jamais vu un tel désordre.", "a": ["I had never seen such a mess."] }
+ ],
+ "oral": [
+  ["Le train était déjà parti.", ["The train had already left."]],
+  ["Je n'avais jamais vu la neige.", ["I had never seen snow.", "I'd never seen snow.", "I had never seen snow before.", "I'd never seen snow before."]],
+  ["Il avait oublié son passeport.", ["He had forgotten his passport.", "He'd forgotten his passport."]]
+ ]
+}

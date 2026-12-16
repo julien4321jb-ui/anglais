@@ -1,0 +1,45 @@
+{
+ "id": "modals-1", "level": "A2", "title": "Modaux : can, must, have to, should",
+ "summary": "Capacité, permission, obligation et conseil.",
+ "sections": [
+  { "h": "Les modaux : une forme simple", "p": [
+    "Les modaux (**can, could, must, should, will, would, may, might**) sont suivis de la **base verbale sans to**, ne prennent jamais de -s et font eux-mêmes la question et la négation.",
+    "She **can** swim (pas « cans »). **Can** she swim? She **can't** swim."],
+    "ex": [["Can you help me?", "Tu peux m'aider ?"], ["You shouldn't eat so much sugar.", "Tu ne devrais pas manger autant de sucre."]] },
+  { "h": "can / could : capacité et permission", "p": [
+    "**can** : savoir / pouvoir faire (I can drive), demander la permission (**Can** I open the window?).",
+    "**could** : passé de can (When I was five, I **could** read) ou demande plus polie (**Could** you repeat, please?)."],
+    "ex": [["Could you speak more slowly, please?", "Pourriez-vous parler plus lentement, s'il vous plaît ?"], ["I can't hear you.", "Je ne t'entends pas."]] },
+  { "h": "must / have to / should", "p": [
+    "**must** : obligation ressentie par celui qui parle, ou règle écrite (I **must** call my mum. Passengers **must** wear a seatbelt).",
+    "**have to** : obligation venant de l'extérieur, très fréquent à l'oral (I **have to** work on Saturdays). Au passé : **had to**.",
+    "Attention aux négations : **mustn't** = interdiction (You **mustn't** smoke here). **don't have to** = pas nécessaire (You **don't have to** come).",
+    "**should** : conseil (You **should** see a doctor)."],
+    "ex": [["You must keep your ticket.", "Vous devez garder votre billet."], ["I had to wait for an hour.", "J'ai dû attendre une heure."], ["You don't have to pay, it's free.", "Tu n'as pas besoin de payer, c'est gratuit."]] }
+ ],
+ "traps": [
+  ["I must to go.", "I must go.", "Après un modal, pas de **to**."],
+  ["She cans speak Italian.", "She can speak Italian.", "Les modaux ne prennent jamais de -s."],
+  ["You mustn't come, it's optional.", "You don't have to come, it's optional.", "**mustn't** = c'est interdit ; **don't have to** = ce n'est pas obligatoire."],
+  ["Do you can help me?", "Can you help me?", "Le modal fait lui-même la question."]
+ ],
+ "ex": [
+  { "t": "mcq", "q": "You ___ smoke in the hospital. It's forbidden.", "o": ["don't have to", "mustn't", "shouldn't to"], "a": 1 },
+  { "t": "mcq", "q": "It's Sunday, so I ___ get up early.", "o": ["mustn't", "don't have to", "can't to"], "a": 1, "w": "Pas d'obligation → **don't have to**." },
+  { "t": "mcq", "q": "You look tired. You ___ go to bed.", "o": ["should", "must to", "can"], "a": 0 },
+  { "t": "mcq", "q": "___ you pass me the salt, please?", "o": ["Could", "Must", "Should"], "a": 0, "w": "Demande polie → **Could**." },
+  { "t": "gap", "q": "Yesterday I ___ (have to) work until 9 pm.", "a": ["had to"] },
+  { "t": "gap", "q": "My grandmother ___ (can / not) use a smartphone.", "a": ["can't", "cannot", "can not"] },
+  { "t": "gap", "q": "When I was young, I ___ (can) run very fast.", "a": ["could"] },
+  { "t": "tr", "q": "He can swim.", "i": "Transforme en question.", "a": ["Can he swim?"] },
+  { "t": "tr", "q": "She has to wear a uniform.", "i": "Transforme en question.", "a": ["Does she have to wear a uniform?"], "w": "have to se conjugue comme un verbe normal : **does she have to**." },
+  { "t": "tr", "q": "It's a good idea to drink more water.", "i": "Donne le conseil avec « You should… ».", "a": ["You should drink more water."] },
+  { "t": "order", "fr": "Est-ce que je peux payer par carte ?", "a": ["Can I pay by card?"] },
+  { "t": "order", "fr": "Tu devrais voir un médecin.", "a": ["You should see a doctor."] }
+ ],
+ "oral": [
+  ["Est-ce que vous pouvez répéter, s'il vous plaît ?", ["Could you repeat, please?", "Can you repeat, please?", "Could you repeat that, please?", "Can you repeat that, please?"]],
+  ["Je dois partir.", ["I have to go.", "I must go.", "I have to leave.", "I must leave."]],
+  ["Tu n'as pas besoin de venir.", ["You don't have to come.", "You do not have to come."]]
+ ]
+}

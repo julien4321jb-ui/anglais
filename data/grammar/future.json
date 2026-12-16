@@ -1,0 +1,43 @@
+{
+ "id": "future", "level": "A2", "title": "Les formes du futur",
+ "summary": "will, be going to, et be + -ing pour les rendez-vous.",
+ "sections": [
+  { "h": "be going to : intention et évidence", "p": [
+    "**be going to + base** : une **intention** déjà décidée (I'm going to learn Spanish) ou une prédiction fondée sur ce qu'on **voit** (Look at those clouds, it's **going to** rain).",
+    "À l'oral, **going to** se prononce souvent « gonna »."],
+    "ex": [["I'm going to visit my parents this weekend.", "Je vais rendre visite à mes parents ce week-end."], ["Be careful, you're going to fall!", "Attention, tu vas tomber !"]] },
+  { "h": "will : décision immédiate, promesse, prédiction", "p": [
+    "**will + base** : une décision prise **sur le moment** (I'll have the soup, please), une **offre** ou une **promesse** (I'll help you), une prédiction d'opinion (I think it **will** be fine).",
+    "Négation : **won't** (= will not). Contraction courante : I**'ll**, you**'ll**, she**'ll**."],
+    "ex": [["The phone is ringing. — I'll answer it.", "Le téléphone sonne. — Je vais répondre."], ["I won't tell anyone.", "Je ne le dirai à personne."]] },
+  { "h": "be + -ing : ce qui est organisé", "p": [
+    "Pour un **rendez-vous** ou un projet **organisé** (date, billet, réservation), on utilise souvent **be + -ing** avec un repère futur : I**'m meeting** Sarah **tomorrow**.",
+    "Ne dis pas « I will meet my friends tonight » pour un plan déjà fixé : **I'm meeting my friends tonight** est plus naturel."],
+    "ex": [["We're flying to Dublin on Friday.", "Nous prenons l'avion pour Dublin vendredi."], ["What are you doing tonight?", "Qu'est-ce que tu fais ce soir ?"]] }
+ ],
+ "traps": [
+  ["I will to go.", "I will go.", "Après **will**, base verbale sans to."],
+  ["Wait, I help you.", "Wait, I'll help you.", "Offre spontanée → **will** (I'll)."],
+  ["When I will arrive, I'll call you.", "When I arrive, I'll call you.", "Après **when / as soon as / before / after** au sens futur : présent simple."],
+  ["I go to the cinema tomorrow.", "I'm going to the cinema tomorrow.", "Projet prévu → be + -ing ou going to, pas le présent simple."]
+ ],
+ "ex": [
+  { "t": "mcq", "q": "— We've run out of milk. — Oh, I ___ some.", "o": ["'ll buy", "'m going to buy", "buy"], "a": 0, "w": "Décision prise sur le moment → **will**." },
+  { "t": "mcq", "q": "Look at the sky! It ___ rain.", "o": ["will", "is going to", "rains"], "a": 1, "w": "Évidence visible → **going to**." },
+  { "t": "mcq", "q": "I ___ my dentist at 3 pm tomorrow. It's booked.", "o": ["see", "'m seeing", "will seeing"], "a": 1, "w": "Rendez-vous fixé → be + -ing." },
+  { "t": "mcq", "q": "I'll call you when I ___ home.", "o": ["will get", "get", "am going to get"], "a": 1, "w": "Après **when** : présent simple." },
+  { "t": "gap", "q": "Don't worry, I ___ (not / forget).", "a": ["won't forget", "will not forget"] },
+  { "t": "gap", "q": "She ___ (study) medicine next year. She has decided.", "a": ["is going to study", "'s going to study"], "i": "Complète avec la forme d'intention (going to)." },
+  { "t": "gap", "q": "I think the team ___ (win) tonight.", "a": ["will win", "'ll win"], "w": "Opinion avec I think → **will**." },
+  { "t": "tr", "q": "They're going to buy a house.", "i": "Transforme en question.", "a": ["Are they going to buy a house?"] },
+  { "t": "tr", "q": "I will be late.", "i": "Mets à la forme négative.", "a": ["I won't be late.", "I will not be late."] },
+  { "t": "gap", "q": "— Are you free on Saturday? — No, I ___ (play) tennis with Tom.", "a": ["am playing", "'m playing"], "w": "Plan organisé." },
+  { "t": "order", "fr": "Qu'est-ce que tu fais ce week-end ?", "a": ["What are you doing this weekend?"] },
+  { "t": "order", "fr": "Je vais apprendre à nager.", "a": ["I'm going to learn to swim.", "I am going to learn to swim."] }
+ ],
+ "oral": [
+  ["Je t'appellerai demain.", ["I'll call you tomorrow.", "I will call you tomorrow.", "I'll phone you tomorrow."]],
+  ["Il va pleuvoir.", ["It's going to rain.", "It is going to rain."]],
+  ["Qu'est-ce que tu fais ce soir ?", ["What are you doing tonight?", "What are you doing this evening?"]]
+ ]
+}

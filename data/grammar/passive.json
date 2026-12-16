@@ -1,0 +1,43 @@
+{
+ "id": "passive", "level": "B1", "title": "Le passif",
+ "summary": "Mettre l'action au centre : The app was created in 2020.",
+ "sections": [
+  { "h": "Quand l'utiliser ?", "p": [
+    "Le passif met en avant **ce qui subit l'action** plutôt que celui qui la fait, souvent parce que l'auteur est inconnu, évident ou sans importance.",
+    "Il est **beaucoup plus fréquent en anglais qu'en français**, qui préfère souvent « on » : English **is spoken** here = on parle anglais ici."],
+    "ex": [["The museum was built in 1890.", "Le musée a été construit en 1890."], ["My phone was stolen.", "On m'a volé mon téléphone."]] },
+  { "h": "La forme : be + participe passé", "p": [
+    "C'est **be** qui porte le temps : is made (présent), **was** made (prétérit), **has been** made (present perfect), **will be** made (futur), **is being** made (en cours), **can be** made (modal).",
+    "Pour dire qui fait l'action : **by** (par). The film was directed **by** a woman."],
+    "ex": [["Millions of messages are sent every day.", "Des millions de messages sont envoyés chaque jour."], ["The results will be published tomorrow.", "Les résultats seront publiés demain."], ["The website is being updated.", "Le site est en cours de mise à jour."]] },
+  { "h": "Tournures utiles", "p": [
+    "**It is said that…** / **He is said to be…** (on dit que…).",
+    "Avec deux compléments, la personne devient souvent sujet : **I was given** a laptop (on m'a donné un ordinateur). **I was told** to wait (on m'a dit d'attendre)."],
+    "ex": [["I was told to wait outside.", "On m'a dit d'attendre dehors."], ["We were given a free upgrade.", "On nous a offert un surclassement gratuit."]] }
+ ],
+ "traps": [
+  ["The bridge was build in 1900.", "The bridge was built in 1900.", "Au passif, toujours le **participe passé** (built)."],
+  ["On speaks English here.", "English is spoken here.", "Le « on » français se traduit souvent par un **passif**."],
+  ["I was said to wait.", "I was told to wait.", "« On m'a dit de… » = **I was told to…**"],
+  ["The email has sent.", "The email has been sent.", "N'oublie pas **been** au present perfect passif."]
+ ],
+ "ex": [
+  { "t": "gap", "q": "This phone ___ (make) in China.", "a": ["is made", "was made"], "w": "Présent ou prétérit passif : be + participe." },
+  { "t": "gap", "q": "The first email ___ (send) in 1971.", "a": ["was sent"] },
+  { "t": "gap", "q": "Your password ___ (change) recently. Was it you?", "a": ["has been changed"] },
+  { "t": "gap", "q": "The new version ___ (release) next month.", "a": ["will be released", "is going to be released"] },
+  { "t": "mcq", "q": "Sorry, the server ___ repaired at the moment.", "o": ["is being", "is been", "has being"], "a": 0 },
+  { "t": "mcq", "q": "The article was written ___ a famous journalist.", "o": ["from", "by", "with"], "a": 1 },
+  { "t": "mcq", "q": "This problem ___ solved easily.", "o": ["can be", "can", "can being"], "a": 0 },
+  { "t": "tr", "q": "Someone hacked the account.", "i": "Mets au passif (sans dire qui).", "a": ["The account was hacked."] },
+  { "t": "tr", "q": "They speak English all over the world.", "i": "Mets au passif.", "a": ["English is spoken all over the world."] },
+  { "t": "tr", "q": "Somebody gave me a free ticket.", "i": "Mets au passif en commençant par « I ».", "a": ["I was given a free ticket."] },
+  { "t": "order", "fr": "On m'a volé mon vélo.", "a": ["My bike was stolen.", "My bicycle was stolen."] },
+  { "t": "order", "fr": "La réunion a été annulée.", "a": ["The meeting has been cancelled.", "The meeting was cancelled."] }
+ ],
+ "oral": [
+  ["On parle anglais ici.", ["English is spoken here."]],
+  ["Mon téléphone a été volé.", ["My phone was stolen.", "My phone has been stolen."]],
+  ["On m'a dit d'attendre.", ["I was told to wait."]]
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "present-simple", "level": "A2", "title": "Le présent simple",
+ "summary": "Habitudes, vérités générales, emploi du temps : I work, she works.",
+ "sections": [
+  { "h": "Quand l'utiliser ?", "p": [
+    "Le présent simple sert à parler de ce qui est **habituel** ou **toujours vrai** : tes habitudes, ton travail, tes goûts, les faits généraux.",
+    "On l'accompagne souvent de mots de fréquence : **always** (toujours), **usually** (d'habitude), **often** (souvent), **sometimes** (parfois), **never** (jamais), **every day** (tous les jours)."],
+    "ex": [["I get up at seven every morning.", "Je me lève à sept heures tous les matins."], ["Water boils at 100 degrees.", "L'eau bout à 100 degrés."], ["She doesn't like coffee.", "Elle n'aime pas le café."]] },
+  { "h": "La forme : attention au -s", "p": [
+    "Le verbe reste à la base, sauf à la 3e personne du singulier (**he, she, it**) où l'on ajoute **-s** : I work → she **works**.",
+    "Verbes en -o, -ss, -sh, -ch, -x : on ajoute **-es** (goes, watches). Consonne + y → **-ies** (study → studies). **have** devient **has**.",
+    "Négation : **don't** / **doesn't** + base verbale. Question : **Do** / **Does** + sujet + base. Avec does/doesn't, le verbe perd son -s : She **doesn't work**, **Does** she **work**?"],
+    "ex": [["He watches TV in the evening.", "Il regarde la télé le soir."], ["Do you live in Paris?", "Tu habites à Paris ?"], ["My brother doesn't eat meat.", "Mon frère ne mange pas de viande."]] },
+  { "h": "Où placer les adverbes de fréquence ?", "p": [
+    "Ils se placent **avant le verbe** principal, mais **après be** : I **often** cook. / She is **always** late."],
+    "ex": [["We usually have lunch at noon.", "Nous déjeunons d'habitude à midi."], ["He is never at home on Sundays.", "Il n'est jamais chez lui le dimanche."]] }
+ ],
+ "traps": [
+  ["She work in a hospital.", "She works in a hospital.", "Le **-s** de la 3e personne est l'erreur n°1 des francophones, surtout à l'oral."],
+  ["Does he works here?", "Does he work here?", "Le -s est déjà porté par **does** : le verbe reste à la base."],
+  ["I am agree with you.", "I agree with you.", "**agree** est un verbe : pas de **am** devant."],
+  ["I go often to the cinema.", "I often go to the cinema.", "L'adverbe de fréquence se place avant le verbe, pas après comme en français."]
+ ],
+ "ex": [
+  { "t": "gap", "q": "My sister ___ (live) in London.", "a": ["lives"], "w": "3e personne du singulier : **lives**." },
+  { "t": "gap", "q": "He ___ (watch) the news every evening.", "a": ["watches"], "w": "Verbe en -ch : on ajoute **-es**." },
+  { "t": "gap", "q": "She ___ (study) English at night.", "a": ["studies"], "w": "Consonne + y → **-ies**." },
+  { "t": "gap", "q": "We ___ (not / like) horror films.", "a": ["don't like", "do not like"], "w": "Négation avec **we** : **don't** + base." },
+  { "t": "mcq", "q": "___ your father work on Saturdays?", "o": ["Do", "Does", "Is"], "a": 1, "w": "**your father** = he → **Does**." },
+  { "t": "mcq", "q": "Tom ___ have a car.", "o": ["don't", "doesn't", "isn't"], "a": 1, "w": "Tom = he → **doesn't** + base." },
+  { "t": "mcq", "q": "I ___ late for work.", "o": ["never am", "am never", "never be"], "a": 1, "w": "Avec **be**, l'adverbe se place après : I am never late." },
+  { "t": "tr", "q": "She drinks tea.", "i": "Mets la phrase à la forme négative.", "a": ["She doesn't drink tea.", "She does not drink tea."], "w": "doesn't + base : le -s disparaît." },
+  { "t": "tr", "q": "They play football on Sundays.", "i": "Transforme en question.", "a": ["Do they play football on Sundays?"], "w": "Do + sujet + base." },
+  { "t": "tr", "q": "I go to the gym.", "i": "Récris avec « he ».", "a": ["He goes to the gym."], "w": "go → **goes**." },
+  { "t": "order", "fr": "Il prend souvent le bus.", "a": ["He often takes the bus."], "w": "Adverbe avant le verbe." },
+  { "t": "order", "fr": "Où travaille ta mère ?", "a": ["Where does your mother work?"], "w": "Mot interrogatif + does + sujet + base." }
+ ],
+ "oral": [
+  ["Elle travaille dans une banque.", ["She works in a bank."]],
+  ["Je ne bois pas de café.", ["I don't drink coffee.", "I do not drink coffee."]],
+  ["Est-ce qu'il habite ici ?", ["Does he live here?"]]
+ ]
+}

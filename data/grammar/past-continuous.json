@@ -1,0 +1,43 @@
+{
+ "id": "past-continuous", "level": "A2", "title": "Le past continuous",
+ "summary": "Ce qui était en cours dans le passé : I was walking when it started to rain.",
+ "sections": [
+  { "h": "Quand l'utiliser ?", "p": [
+    "**was / were + -ing** décrit une action **en cours** à un moment du passé : le décor, ce qui se passait. Souvent traduit par l'**imparfait** français.",
+    "Il est souvent interrompu par une action courte au **prétérit** : I **was walking** home **when** I **saw** an accident."],
+    "ex": [["At 8 o'clock I was having breakfast.", "À 8 heures, je prenais mon petit-déjeuner."], ["It was raining when we left.", "Il pleuvait quand nous sommes partis."]] },
+  { "h": "La forme", "p": [
+    "I / he / she / it **was** + -ing ; you / we / they **were** + -ing.",
+    "Négation : **wasn't / weren't** + -ing. Question : **Was** she…? **Were** you…?"],
+    "ex": [["What were you doing at midnight?", "Que faisais-tu à minuit ?"], ["They weren't listening.", "Ils n'écoutaient pas."]] },
+  { "h": "When et while", "p": [
+    "**while** (pendant que) introduit en général l'action longue : **While** I was cooking, the phone rang.",
+    "**when** (quand) introduit souvent l'action courte : I was cooking **when** the phone rang.",
+    "Deux actions longues en même temps : deux past continuous. While she **was reading**, he **was watching** TV."],
+    "ex": [["While I was crossing the street, I dropped my phone.", "Pendant que je traversais la rue, j'ai fait tomber mon téléphone."]] }
+ ],
+ "traps": [
+  ["I was walk in the park.", "I was walking in the park.", "N'oublie pas le **-ing**."],
+  ["When I arrived, she cooked.", "When I arrived, she was cooking.", "Si l'action était déjà en cours (imparfait en français), il faut le **past continuous**."],
+  ["We was waiting for the bus.", "We were waiting for the bus.", "**we / you / they → were**."]
+ ],
+ "ex": [
+  { "t": "gap", "q": "I ___ (drive) home when I heard the news.", "a": ["was driving"] },
+  { "t": "gap", "q": "They ___ (wait) for the bus at the corner.", "a": ["were waiting"] },
+  { "t": "gap", "q": "It ___ (not / rain) when we went out.", "a": ["wasn't raining", "was not raining"] },
+  { "t": "mcq", "q": "While she ___ the street, she met an old friend.", "o": ["crossed", "was crossing", "were crossing"], "a": 1, "w": "Action longue avec while → past continuous." },
+  { "t": "mcq", "q": "I was reading when the lights ___ out.", "o": ["were going", "went", "go"], "a": 1, "w": "Action courte qui interrompt → prétérit." },
+  { "t": "mcq", "q": "What ___ you doing at 10 pm last night?", "o": ["was", "were", "did"], "a": 1, "w": "you → **were**." },
+  { "t": "mcq", "q": "When the phone rang, I ___ a shower.", "o": ["had", "was having", "have"], "a": 1, "w": "J'étais en train de… → past continuous." },
+  { "t": "tr", "q": "He was sleeping.", "i": "Transforme en question.", "a": ["Was he sleeping?"] },
+  { "t": "tr", "q": "We were talking about you.", "i": "Mets à la forme négative.", "a": ["We weren't talking about you.", "We were not talking about you."] },
+  { "t": "gap", "q": "The sun ___ (shine) and the birds were singing.", "a": ["was shining"], "w": "Le décor d'un récit." },
+  { "t": "order", "fr": "Il faisait la cuisine quand je suis arrivé.", "a": ["He was cooking when I arrived."] },
+  { "t": "order", "fr": "Que faisais-tu hier soir ?", "a": ["What were you doing last night?"] }
+ ],
+ "oral": [
+  ["Il pleuvait.", ["It was raining."]],
+  ["Je regardais la télé quand tu as appelé.", ["I was watching TV when you called.", "I was watching TV when you phoned."]],
+  ["Que faisais-tu ?", ["What were you doing?"]]
+ ]
+}

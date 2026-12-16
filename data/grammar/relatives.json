@@ -1,0 +1,44 @@
+{
+ "id": "relatives", "level": "B1", "title": "Les pronoms relatifs",
+ "summary": "who, which, that, whose, where : préciser de qui ou de quoi on parle.",
+ "sections": [
+  { "h": "who, which, that", "p": [
+    "**who** pour les personnes, **which** pour les choses et les animaux, **that** pour les deux (très fréquent à l'oral).",
+    "The teacher **who** helped me… / The course **which** I took… / The book **that** you lent me…"],
+    "ex": [["The woman who teaches us is Irish.", "La femme qui nous enseigne est irlandaise."], ["This is the course that changed my life.", "C'est le cours qui a changé ma vie."]] },
+  { "h": "Quand peut-on supprimer le pronom ?", "p": [
+    "Si le pronom est **complément** (il est suivi d'un sujet), on peut l'enlever, et c'est très courant à l'oral : The book (**that**) I'm reading is great.",
+    "S'il est **sujet** (suivi directement du verbe), on le garde : The man **who** called you… (pas « The man called you » qui change le sens)."],
+    "ex": [["The film we saw last night was boring.", "Le film que nous avons vu hier soir était ennuyeux."], ["Is this the bag you were looking for?", "C'est le sac que tu cherchais ?"]] },
+  { "h": "whose, where, when", "p": [
+    "**whose** = dont (possession) : the student **whose** laptop was stolen.",
+    "**where** pour un lieu : the school **where** I studied. **when** pour un moment : the day **when** we met.",
+    "Les prépositions se placent souvent à la fin à l'oral : the person I spoke **to** (la personne à qui j'ai parlé)."],
+    "ex": [["That's the girl whose brother is a pilot.", "C'est la fille dont le frère est pilote."], ["This is the university where my parents met.", "C'est l'université où mes parents se sont rencontrés."]] }
+ ],
+ "traps": [
+  ["The man which lives next door.", "The man who lives next door.", "Pour une personne : **who** (ou that)."],
+  ["The book what I read.", "The book that I read.", "**what** n'est jamais pronom relatif après un nom."],
+  ["The teacher who his class is noisy.", "The teacher whose class is noisy.", "« dont + possession » = **whose**."],
+  ["The man who I talked yesterday.", "The man I talked to yesterday.", "N'oublie pas la préposition (talk **to**), souvent en fin de phrase."]
+ ],
+ "ex": [
+  { "t": "mcq", "q": "The teacher ___ explained this was very patient.", "o": ["which", "who", "whose"], "a": 1 },
+  { "t": "mcq", "q": "I lost the notebook ___ you gave me.", "o": ["who", "what", "that"], "a": 2 },
+  { "t": "mcq", "q": "That's the student ___ essay won the prize.", "o": ["who", "whose", "which"], "a": 1 },
+  { "t": "mcq", "q": "This is the library ___ I study every day.", "o": ["which", "where", "when"], "a": 1 },
+  { "t": "mcq", "q": "In which sentence can you remove the pronoun?", "o": ["The girl who called you is here.", "The exam that I took was hard.", "The dog which bit me was big."], "a": 1, "w": "Le pronom est complément (suivi de « I »)." },
+  { "t": "gap", "q": "Do you remember the day ___ we met?", "a": ["when", "that"] },
+  { "t": "gap", "q": "I have a friend ___ speaks five languages.", "a": ["who", "that"] },
+  { "t": "tr", "q": "I met a man. His job is very unusual.", "i": "Une seule phrase avec « whose ».", "a": ["I met a man whose job is very unusual."] },
+  { "t": "tr", "q": "This is the school. I studied there.", "i": "Une seule phrase avec « where ».", "a": ["This is the school where I studied."] },
+  { "t": "tr", "q": "The film was boring. We watched it yesterday.", "i": "Une seule phrase : The film (that) we…", "a": ["The film we watched yesterday was boring.", "The film that we watched yesterday was boring.", "The film which we watched yesterday was boring."] },
+  { "t": "order", "fr": "C'est le professeur qui m'a aidé.", "a": ["This is the teacher who helped me.", "That's the teacher who helped me."] },
+  { "t": "order", "fr": "Le cours que je suis est en ligne.", "a": ["The course I'm taking is online.", "The course that I'm taking is online."] }
+ ],
+ "oral": [
+  ["C'est l'homme qui m'a aidé.", ["That's the man who helped me.", "This is the man who helped me.", "He's the man who helped me."]],
+  ["Le livre que je lis est génial.", ["The book I'm reading is great.", "The book that I'm reading is great.", "The book I'm reading is brilliant."]],
+  ["C'est la ville où je suis né.", ["It's the town where I was born.", "It's the city where I was born.", "That's the town where I was born.", "This is the town where I was born."]]
+ ]
+}

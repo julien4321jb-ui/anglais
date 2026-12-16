@@ -1,0 +1,44 @@
+{
+ "id": "phrasal-verbs", "level": "B1", "title": "Les phrasal verbs courants",
+ "summary": "Verbe + particule : get up, look for, give up… indispensables à l'oral.",
+ "sections": [
+  { "h": "Qu'est-ce que c'est ?", "p": [
+    "Un phrasal verb = un verbe + une **particule** (up, down, out, off, on, in, back, away…). Le sens change souvent complètement : **look** (regarder) → **look for** (chercher) → **look after** (s'occuper de).",
+    "Les natifs les préfèrent aux verbes « savants » : **find out** plutôt que discover, **put off** plutôt que postpone, **give up** plutôt que abandon. Les maîtriser rend ton anglais beaucoup plus naturel."],
+    "ex": [["I get up at seven.", "Je me lève à sept heures."], ["Can you look after my cat this weekend?", "Tu peux garder mon chat ce week-end ?"], ["I've given up sugar.", "J'ai arrêté le sucre."]] },
+  { "h": "Où placer le complément ?", "p": [
+    "Beaucoup de phrasal verbs sont **séparables** : on peut dire **turn off the light** ou **turn the light off**.",
+    "Mais avec un **pronom** (it, them, him…), il se place **obligatoirement au milieu** : **turn it off** (jamais « turn off it »).",
+    "Certains sont **inséparables** : **look for** it, **look after** them, **get on** the bus."],
+    "ex": [["Put your coat on. — OK, I'll put it on.", "Mets ton manteau. — D'accord, je le mets."], ["I'm looking for my glasses. Have you seen them?", "Je cherche mes lunettes. Tu les as vues ?"]] },
+  { "h": "15 incontournables", "p": [
+    "**get up** (se lever), **wake up** (se réveiller), **find out** (découvrir, apprendre), **give up** (abandonner, arrêter), **look for** (chercher), **look after** (s'occuper de), **look forward to** (avoir hâte de), **turn on / off** (allumer / éteindre), **pick up** (ramasser, aller chercher quelqu'un), **put off** (reporter), **run out of** (manquer de, ne plus avoir), **set up** (créer, installer), **carry on** (continuer), **get on with** (bien s'entendre avec), **come back** (revenir).",
+    "**look forward to** est suivi d'un nom ou de **-ing** : I'm looking forward to **seeing** you."],
+    "ex": [["We've run out of milk.", "On n'a plus de lait."], ["I'll pick you up at the station.", "Je viendrai te chercher à la gare."], ["I'm looking forward to meeting you.", "J'ai hâte de vous rencontrer."]] }
+ ],
+ "traps": [
+  ["Turn off it, please.", "Turn it off, please.", "Pronom → au milieu du phrasal verb."],
+  ["I look forward to see you.", "I look forward to seeing you.", "**to** est ici une préposition : suivi de **-ing**."],
+  ["I search my keys.", "I'm looking for my keys.", "« chercher » = **look for** (search = fouiller)."],
+  ["We don't have more coffee.", "We've run out of coffee.", "**run out of** est la tournure naturelle pour « ne plus avoir »."]
+ ],
+ "ex": [
+  { "t": "mcq", "q": "Can you ___ the TV? I can't hear anything.", "o": ["turn up", "turn off", "turn out"], "a": 0, "w": "turn up = monter le son." },
+  { "t": "mcq", "q": "I'm ___ my phone. Have you seen it?", "o": ["looking after", "looking for", "looking forward"], "a": 1 },
+  { "t": "mcq", "q": "The meeting has been ___ until next week.", "o": ["put off", "put on", "given up"], "a": 0 },
+  { "t": "mcq", "q": "We've ___ petrol. We need to stop.", "o": ["run out of", "run into", "got out of"], "a": 0 },
+  { "t": "mcq", "q": "Your shoes are on the floor. Please pick ___.", "o": ["up them", "them up", "them"], "a": 1 },
+  { "t": "gap", "q": "I'm looking forward to ___ (hear) from you.", "a": ["hearing"] },
+  { "t": "gap", "q": "She ___ (give up) smoking last year.", "a": ["gave up"] },
+  { "t": "gap", "q": "Can you ___ (look after) the children tonight?", "a": ["look after"] },
+  { "t": "tr", "q": "Turn off the lights.", "i": "Remplace « the lights » par un pronom.", "a": ["Turn them off."] },
+  { "t": "tr", "q": "I discovered the truth.", "i": "Récris avec un phrasal verb (find…).", "a": ["I found out the truth.", "I found the truth out."] },
+  { "t": "order", "fr": "Je viendrai te chercher à l'aéroport.", "a": ["I'll pick you up at the airport.", "I will pick you up at the airport."] },
+  { "t": "order", "fr": "Je m'entends bien avec mes collègues.", "a": ["I get on well with my colleagues.", "I get on with my colleagues."] }
+ ],
+ "oral": [
+  ["Je me lève à sept heures.", ["I get up at seven.", "I get up at seven o'clock.", "I get up at 7."]],
+  ["J'ai hâte de te voir.", ["I'm looking forward to seeing you.", "I am looking forward to seeing you.", "I look forward to seeing you."]],
+  ["On n'a plus de pain.", ["We've run out of bread.", "We have run out of bread.", "We're out of bread."]]
+ ]
+}

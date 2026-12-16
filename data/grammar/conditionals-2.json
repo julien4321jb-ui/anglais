@@ -1,0 +1,44 @@
+{
+ "id": "conditionals-2", "level": "B1", "title": "Conditionnels 2 et 3",
+ "summary": "L'imaginaire et les regrets : If I had more time… / If I had known…",
+ "sections": [
+  { "h": "Conditionnel 2 : imaginer", "p": [
+    "**If + prétérit, would + base** : une situation **imaginaire** ou peu probable, au présent ou au futur. **If** I **had** more money, I**'d travel** more. (Si j'avais…, je voyagerais…)",
+    "Avec be, on dit souvent **were** à toutes les personnes, surtout dans **If I were you** (à ta place) pour donner un conseil.",
+    "**could** et **might** peuvent remplacer would : If we recycled more, we **could** reduce waste."],
+    "ex": [["If I lived by the sea, I would swim every day.", "Si je vivais au bord de la mer, je nagerais tous les jours."], ["If I were you, I'd take the job.", "À ta place, j'accepterais le poste."]] },
+  { "h": "Conditionnel 3 : le passé qu'on ne peut plus changer", "p": [
+    "**If + had + participe passé, would have + participe passé** : une situation passée **qui ne s'est pas produite**, pour un regret ou un reproche.",
+    "**If** I **had known**, I **would have come**. (Si j'avais su, je serais venu.) À l'oral : I**'d have** come, prononcé souvent « I'd've »."],
+    "ex": [["If we had left earlier, we wouldn't have missed the train.", "Si nous étions partis plus tôt, nous n'aurions pas raté le train."], ["She would have passed if she had studied more.", "Elle aurait réussi si elle avait plus travaillé."]] },
+  { "h": "Le repère : comme en français, pas de conditionnel après si", "p": [
+    "Français : « Si j'**avais**… je **ferais** » → anglais : If I **had**… I **would do**. Jamais **would** juste après **if**.",
+    "Pour exprimer un souhait : **I wish** + prétérit (I wish I **had** more time = j'aimerais avoir plus de temps)."],
+    "ex": [["I wish I spoke Spanish.", "J'aimerais parler espagnol."]] }
+ ],
+ "traps": [
+  ["If I would have money, I would buy it.", "If I had money, I would buy it.", "Pas de **would** après **if**."],
+  ["If I would have known, I would have come.", "If I had known, I would have come.", "Conditionnel 3 : **if + had + participe**."],
+  ["If I am you, I would call her.", "If I were you, I would call her.", "Conseil : **If I were you**."],
+  ["If we had left earlier, we would catch the train.", "If we had left earlier, we would have caught the train.", "Passé imaginaire → **would have + participe**."]
+ ],
+ "ex": [
+  { "t": "gap", "q": "If I ___ (have) a car, I would drive to work.", "a": ["had"] },
+  { "t": "gap", "q": "If people used bikes more, there ___ (be) less pollution.", "a": ["would be", "'d be"] },
+  { "t": "gap", "q": "If I ___ (know) about the strike, I would have taken the bus.", "a": ["had known", "'d known"] },
+  { "t": "gap", "q": "If you had asked me, I ___ (help) you.", "a": ["would have helped", "'d have helped"] },
+  { "t": "mcq", "q": "If I ___ you, I'd apologise.", "o": ["am", "were", "would be"], "a": 1 },
+  { "t": "mcq", "q": "What would you do if you ___ the lottery?", "o": ["win", "won", "would win"], "a": 1 },
+  { "t": "mcq", "q": "If it hadn't rained, we ___ a picnic.", "o": ["would have had", "would had", "had had"], "a": 0 },
+  { "t": "mcq", "q": "I wish I ___ more free time.", "o": ["have", "had", "would have"], "a": 1 },
+  { "t": "tr", "q": "I don't have time, so I don't do sport.", "i": "Récris au conditionnel 2 : If I…", "a": ["If I had time, I would do sport.", "If I had time, I'd do sport.", "If I had time, I would do some sport.", "If I had time, I'd do some sport.", "If I had more time, I would do sport.", "If I had more time, I'd do sport."] },
+  { "t": "tr", "q": "We didn't take a map, so we got lost.", "i": "Récris au conditionnel 3 : If we had…", "a": ["If we had taken a map, we wouldn't have got lost.", "If we had taken a map, we would not have got lost.", "If we had taken a map, we wouldn't have gotten lost.", "If we'd taken a map, we wouldn't have got lost."] },
+  { "t": "order", "fr": "Si j'avais su, je serais venu.", "a": ["If I had known, I would have come."] },
+  { "t": "order", "fr": "À ta place, je ne dirais rien.", "a": ["If I were you, I wouldn't say anything.", "If I were you, I would not say anything."] }
+ ],
+ "oral": [
+  ["Si j'avais plus de temps, je voyagerais.", ["If I had more time, I would travel.", "If I had more time, I'd travel."]],
+  ["À ta place, j'accepterais.", ["If I were you, I would accept.", "If I were you, I'd accept.", "If I were you, I'd accept it.", "If I were you, I would accept it."]],
+  ["Si j'avais su, je serais venu.", ["If I had known, I would have come.", "If I'd known, I would have come.", "If I'd known, I'd have come."]]
+ ]
+}

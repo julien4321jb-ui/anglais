@@ -1,0 +1,226 @@
+{
+ "id": "question-tags",
+ "level": "B1",
+ "title": "Les question tags",
+ "summary": "« n'est-ce pas ? » à l'anglaise : It's cold, isn't it?",
+ "sections": [
+  {
+   "h": "À quoi ça sert ?",
+   "p": [
+    "Le question tag est une petite question ajoutée en fin de phrase pour **demander une confirmation** ou **entretenir la conversation**. C'est l'équivalent de « n'est-ce pas ? », « hein ? », « non ? ».",
+    "Très fréquent dans le **small talk** au travail : Nice weather, **isn't it?** You're new here, **aren't you?**"
+   ],
+   "ex": [
+    [
+     "It's a lovely day, isn't it?",
+     "Il fait beau, hein ?"
+    ],
+    [
+     "You work in marketing, don't you?",
+     "Tu travailles au marketing, non ?"
+    ]
+   ]
+  },
+  {
+   "h": "La règle : on reprend l'auxiliaire, et on inverse",
+   "p": [
+    "Phrase **positive** → tag **négatif** ; phrase **négative** → tag **positif**.",
+    "On reprend l'**auxiliaire** ou le **modal** de la phrase (be, have, can, will…) + le **pronom** sujet : She **can** drive, **can't she**? They **haven't** arrived, **have they**?",
+    "Sans auxiliaire (présent ou prétérit simple), on utilise **do / does / did** : You **live** near here, **don't you**? He **called**, **didn't he**?"
+   ],
+   "ex": [
+    [
+     "The meeting starts at ten, doesn't it?",
+     "La réunion commence à dix heures, non ?"
+    ],
+    [
+     "You didn't send the file, did you?",
+     "Tu n'as pas envoyé le fichier, si ?"
+    ],
+    [
+     "We should leave now, shouldn't we?",
+     "On devrait partir maintenant, non ?"
+    ]
+   ]
+  },
+  {
+   "h": "Cas particuliers et intonation",
+   "p": [
+    "**I am** → **aren't I?** (I'm late, aren't I?). **Let's** → **shall we?** (Let's start, shall we?). Impératif → **will you?** (Close the door, will you?).",
+    "**There is** → **isn't there?**. Avec **never, nobody, nothing**, la phrase est déjà négative → tag positif : You never call, **do you**?",
+    "Intonation : **descendante** si tu es presque sûr (tu attends un accord), **montante** si c'est une vraie question."
+   ],
+   "ex": [
+    [
+     "I'm on the list, aren't I?",
+     "Je suis sur la liste, non ?"
+    ],
+    [
+     "Let's take a break, shall we?",
+     "On fait une pause ?"
+    ]
+   ]
+  }
+ ],
+ "traps": [
+  [
+   "It's cold, no?",
+   "It's cold, isn't it?",
+   "« non ? » ne se traduit pas par **no** : on utilise un question tag."
+  ],
+  [
+   "You like jazz, isn't it?",
+   "You like jazz, don't you?",
+   "Le tag reprend l'auxiliaire du verbe : like → **do**."
+  ],
+  [
+   "She's French, isn't it?",
+   "She's French, isn't she?",
+   "On reprend le **pronom** du sujet (she), pas **it**."
+  ],
+  [
+   "I'm right, amn't I?",
+   "I'm right, aren't I?",
+   "Forme spéciale : **aren't I?**"
+  ]
+ ],
+ "ex": [
+  {
+   "t": "gap",
+   "q": "You're coming to the meeting, ___?",
+   "a": [
+    "aren't you"
+   ]
+  },
+  {
+   "t": "gap",
+   "q": "She works in sales, ___?",
+   "a": [
+    "doesn't she",
+    "does she not"
+   ]
+  },
+  {
+   "t": "gap",
+   "q": "They haven't replied yet, ___?",
+   "a": [
+    "have they"
+   ]
+  },
+  {
+   "t": "gap",
+   "q": "He finished the report, ___?",
+   "a": [
+    "didn't he"
+   ]
+  },
+  {
+   "t": "gap",
+   "q": "You can't stay late tonight, ___?",
+   "a": [
+    "can you"
+   ]
+  },
+  {
+   "t": "mcq",
+   "q": "Let's order lunch, ___?",
+   "o": [
+    "don't we",
+    "shall we",
+    "will we"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "q": "I'm a bit late, ___?",
+   "o": [
+    "am I not",
+    "aren't I",
+    "isn't it"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "q": "Nobody called, ___?",
+   "o": [
+    "did they",
+    "didn't they",
+    "did he"
+   ],
+   "a": 0,
+   "w": "nobody → phrase négative et tag avec **they**."
+  },
+  {
+   "t": "mcq",
+   "q": "There's a printer on this floor, ___?",
+   "o": [
+    "isn't it",
+    "isn't there",
+    "is there"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "q": "We should book a room, ___?",
+   "o": [
+    "shouldn't we",
+    "don't we",
+    "should we"
+   ],
+   "a": 0
+  },
+  {
+   "t": "tr",
+   "q": "The train leaves at six.",
+   "i": "Ajoute un question tag pour demander confirmation.",
+   "a": [
+    "The train leaves at six, doesn't it?",
+    "The train leaves at 6, doesn't it?"
+   ],
+   "w": "Pas d'auxiliaire : leaves → **doesn't it**."
+  },
+  {
+   "t": "order",
+   "fr": "Tu es nouveau ici, non ?",
+   "a": [
+    "You're new here, aren't you?",
+    "You are new here, aren't you?"
+   ]
+  },
+  {
+   "t": "order",
+   "fr": "Il fait beau, n'est-ce pas ?",
+   "a": [
+    "It's a nice day, isn't it?",
+    "It is a nice day, isn't it?"
+   ]
+  }
+ ],
+ "oral": [
+  [
+   "Il fait froid, hein ?",
+   [
+    "It's cold, isn't it?",
+    "It is cold, isn't it?"
+   ]
+  ],
+  [
+   "Tu habites près d'ici, non ?",
+   [
+    "You live near here, don't you?",
+    "You live nearby, don't you?",
+    "You live around here, don't you?"
+   ]
+  ],
+  [
+   "Tu n'as pas oublié, si ?",
+   [
+    "You didn't forget, did you?",
+    "You haven't forgotten, have you?"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "anglais",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "index": "node scripts/build-index.mjs",
+    "test": "node scripts/build-index.mjs && node --test test/*.test.mjs",
+    "test:offline": "node scripts/test-offline.mjs",
+    "site": "node scripts/build-site.mjs"
+  }
+}

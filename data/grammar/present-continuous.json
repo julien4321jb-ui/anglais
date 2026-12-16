@@ -1,0 +1,43 @@
+{
+ "id": "present-continuous", "level": "A2", "title": "Be + -ing (présent progressif)",
+ "summary": "Ce qui se passe en ce moment : I'm reading, she's working from home this week.",
+ "sections": [
+  { "h": "Quand l'utiliser ?", "p": [
+    "**be + verbe en -ing** décrit une action **en cours**, maintenant ou autour de maintenant, ou une situation **temporaire**.",
+    "C'est l'équivalent de « être en train de ». Mots fréquents : **now**, **right now**, **at the moment**, **today**, **this week**, **Look!**, **Listen!**"],
+    "ex": [["I'm cooking dinner right now.", "Je prépare le dîner en ce moment."], ["She's working from home this week.", "Elle travaille de chez elle cette semaine."], ["Look! It's snowing.", "Regarde ! Il neige."]] },
+  { "h": "La forme", "p": [
+    "**am / is / are** + verbe + **-ing**. Négation : **I'm not / isn't / aren't**. Question : **Are you…? Is he…?**",
+    "Orthographe : make → **making** (e final tombe), sit → **sitting**, run → **running** (consonne doublée après voyelle courte), lie → **lying**."],
+    "ex": [["Are you listening to me?", "Tu m'écoutes ?"], ["They aren't watching TV.", "Ils ne regardent pas la télé."], ["What are you doing?", "Qu'est-ce que tu fais ?"]] },
+  { "h": "Présent simple ou be + -ing ?", "p": [
+    "Habitude → présent simple : I **work** in an office. En ce moment / temporaire → be + -ing : I**'m working** at home today.",
+    "Certains verbes d'état ne prennent presque jamais -ing : **like, love, hate, want, need, know, understand, believe, remember, belong, seem**. On dit **I know**, jamais « I'm knowing »."],
+    "ex": [["I usually drive, but today I'm taking the train.", "D'habitude je conduis, mais aujourd'hui je prends le train."], ["I don't understand this word.", "Je ne comprends pas ce mot."]] }
+ ],
+ "traps": [
+  ["I'm understanding now.", "I understand now.", "**understand** est un verbe d'état : pas de forme en -ing."],
+  ["What do you do? — I read a book.", "What are you doing? — I'm reading a book.", "« Qu'est-ce que tu fais ? » en ce moment = **What are you doing?** ; **What do you do?** veut dire « Quel est ton métier ? »."],
+  ["She is work now.", "She is working now.", "N'oublie jamais le **-ing** après be."],
+  ["I'm wanting a coffee.", "I want a coffee.", "**want** est un verbe d'état."]
+ ],
+ "ex": [
+  { "t": "gap", "q": "Be quiet! The baby ___ (sleep).", "a": ["is sleeping", "'s sleeping"], "w": "Action en cours : **is sleeping**." },
+  { "t": "gap", "q": "I ___ (write) an email at the moment.", "a": ["am writing", "'m writing"], "w": "write → **writing** (le e tombe)." },
+  { "t": "gap", "q": "They ___ (sit) in the garden.", "a": ["are sitting", "'re sitting"], "w": "sit → **sitting** : consonne doublée." },
+  { "t": "gap", "q": "She ___ (not / work) today, she's ill.", "a": ["isn't working", "is not working", "'s not working"], "w": "Négation : **isn't** + -ing." },
+  { "t": "mcq", "q": "Listen! Someone ___ at the door.", "o": ["knocks", "is knocking", "knock"], "a": 1, "w": "Listen! → action en cours." },
+  { "t": "mcq", "q": "I ___ what you mean.", "o": ["am knowing", "know", "knowing"], "a": 1, "w": "**know** : verbe d'état." },
+  { "t": "mcq", "q": "He usually ___ to work, but today he's walking.", "o": ["drives", "is driving", "drive"], "a": 0, "w": "**usually** → habitude → présent simple." },
+  { "t": "mcq", "q": "— What do you do? — ___", "o": ["I'm reading.", "I'm a nurse.", "I'm doing my homework."], "a": 1, "w": "**What do you do?** = quel est ton métier ?" },
+  { "t": "tr", "q": "You are listening to the radio.", "i": "Transforme en question.", "a": ["Are you listening to the radio?"], "w": "On inverse be et le sujet." },
+  { "t": "tr", "q": "He plays tennis.", "i": "Récris pour dire qu'il le fait en ce moment.", "a": ["He is playing tennis.", "He's playing tennis."], "w": "be + -ing." },
+  { "t": "order", "fr": "Qu'est-ce que tu fais ?", "a": ["What are you doing?"] },
+  { "t": "order", "fr": "Nous ne regardons pas la télé.", "a": ["We aren't watching TV.", "We are not watching TV."] }
+ ],
+ "oral": [
+  ["Je suis en train de lire.", ["I'm reading.", "I am reading."]],
+  ["Qu'est-ce que tu fais ?", ["What are you doing?"]],
+  ["Il pleut.", ["It's raining.", "It is raining."]]
+ ]
+}

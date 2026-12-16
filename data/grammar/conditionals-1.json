@@ -1,0 +1,43 @@
+{
+ "id": "conditionals-1", "level": "B1", "title": "Conditionnels 0 et 1",
+ "summary": "Vérités générales et conséquences probables : If it rains, we'll stay home.",
+ "sections": [
+  { "h": "Conditionnel 0 : ce qui est toujours vrai", "p": [
+    "**If + présent, présent** : un fait général, une règle, une conséquence automatique. **If** you **heat** ice, it **melts**.",
+    "Ici, **if** peut souvent être remplacé par **when** (quand / chaque fois que)."],
+    "ex": [["If you press this button, the machine stops.", "Si tu appuies sur ce bouton, la machine s'arrête."], ["If I drink coffee at night, I can't sleep.", "Si je bois du café le soir, je ne peux pas dormir."]] },
+  { "h": "Conditionnel 1 : une situation possible dans le futur", "p": [
+    "**If + présent, will + base** : une condition **réaliste** et sa conséquence. **If** it **rains**, we**'ll stay** at home.",
+    "Comme en français, **jamais de will après if** : If you **miss** the flight, you'll have to pay. (Si tu rates le vol…)",
+    "La conséquence peut aussi être un impératif ou un modal : If you're tired, **go** to bed. If the hotel is full, we **can** go elsewhere."],
+    "ex": [["If we miss the bus, we'll take a taxi.", "Si on rate le bus, on prendra un taxi."], ["If you need anything, call reception.", "Si vous avez besoin de quoi que ce soit, appelez la réception."]] },
+  { "h": "unless, as soon as, when", "p": [
+    "**unless** = if … not (à moins que) : We'll miss the flight **unless** we leave now.",
+    "Même règle après **when, as soon as, before, after, until** : présent pour parler du futur. I'll text you **as soon as** I **land**."],
+    "ex": [["I'll call you as soon as I arrive at the hotel.", "Je t'appellerai dès que j'arriverai à l'hôtel."]] }
+ ],
+ "traps": [
+  ["If it will rain, we'll stay home.", "If it rains, we'll stay home.", "Jamais **will** après **if** dans ce type de phrase."],
+  ["I'll call you when I will land.", "I'll call you when I land.", "Après **when / as soon as** : présent."],
+  ["Unless you don't hurry, you'll miss it.", "Unless you hurry, you'll miss it.", "**unless** contient déjà la négation."]
+ ],
+ "ex": [
+  { "t": "gap", "q": "If the flight ___ (be) delayed, we'll miss our connection.", "a": ["is"] },
+  { "t": "gap", "q": "If you ___ (book) now, you'll get a discount.", "a": ["book"] },
+  { "t": "gap", "q": "If the hotel is full, we ___ (look) for another one.", "a": ["will look", "'ll look"] },
+  { "t": "gap", "q": "If you heat water to 100 degrees, it ___ (boil).", "a": ["boils"], "w": "Vérité générale → conditionnel 0." },
+  { "t": "mcq", "q": "I'll send you a message as soon as I ___.", "o": ["will land", "land", "landed"], "a": 1 },
+  { "t": "mcq", "q": "We'll miss the train ___ we leave right now.", "o": ["if", "unless", "when"], "a": 1 },
+  { "t": "mcq", "q": "If you ___ your boarding pass, you can't get on the plane.", "o": ["don't have", "won't have", "didn't have"], "a": 0 },
+  { "t": "mcq", "q": "If you need a taxi, ___ the receptionist.", "o": ["you ask", "ask", "will ask"], "a": 1, "w": "Conséquence à l'impératif." },
+  { "t": "tr", "q": "If you don't hurry, you'll be late.", "i": "Récris avec « Unless ».", "a": ["Unless you hurry, you'll be late.", "Unless you hurry, you will be late."] },
+  { "t": "tr", "q": "It might rain. If so, we'll stay inside.", "i": "Une seule phrase commençant par « If it… ».", "a": ["If it rains, we'll stay inside.", "If it rains, we will stay inside."] },
+  { "t": "order", "fr": "Si tu as faim, on mangera à l'aéroport.", "a": ["If you're hungry, we'll eat at the airport.", "If you are hungry, we will eat at the airport."] },
+  { "t": "order", "fr": "Je t'appellerai quand j'arriverai.", "a": ["I'll call you when I arrive.", "I will call you when I arrive."] }
+ ],
+ "oral": [
+  ["S'il pleut, on restera à la maison.", ["If it rains, we'll stay at home.", "If it rains, we'll stay home.", "If it rains, we will stay at home.", "If it rains, we will stay home."]],
+  ["Si tu as besoin d'aide, appelle-moi.", ["If you need help, call me.", "If you need any help, call me."]],
+  ["Je t'écrirai dès que j'arrive.", ["I'll text you as soon as I arrive.", "I'll write to you as soon as I arrive.", "I'll message you as soon as I arrive."]]
+ ]
+}

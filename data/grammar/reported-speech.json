@@ -1,0 +1,45 @@
+{
+ "id": "reported-speech", "level": "B1", "title": "Le discours indirect",
+ "summary": "Rapporter ce que quelqu'un a dit : She said (that) she was tired.",
+ "sections": [
+  { "h": "say et tell", "p": [
+    "**say** + ce qui est dit : She **said** (that) she was tired.",
+    "**tell** + **la personne** + ce qui est dit : She **told me** (that) she was tired. On ne dit jamais « she said me »."],
+    "ex": [["He said he was busy.", "Il a dit qu'il était occupé."], ["She told us the meeting was cancelled.", "Elle nous a dit que la réunion était annulée."]] },
+  { "h": "Le recul des temps", "p": [
+    "Quand le verbe introducteur est au passé (said, told), on **recule** souvent d'un temps, comme en français :",
+    "présent → **prétérit** (« I'm tired » → she said she **was** tired) ; prétérit ou present perfect → **past perfect** (« I've finished » → he said he **had finished**) ; will → **would** ; can → **could** ; must → **had to**.",
+    "Les repères changent aussi : today → **that day**, tomorrow → **the next day**, yesterday → **the day before**, here → **there**.",
+    "Si l'information est toujours vraie, on peut garder le présent : He said he **lives** in Leeds."],
+    "ex": [["She said she would call me later.", "Elle a dit qu'elle m'appellerait plus tard."], ["He told me he couldn't come.", "Il m'a dit qu'il ne pouvait pas venir."]] },
+  { "h": "Questions et ordres rapportés", "p": [
+    "Questions : pas d'inversion, pas de do/did, et **if / whether** pour les questions oui/non. « Where do you live? » → She asked me **where I lived**. « Are you OK? » → He asked **if I was** OK.",
+    "Ordres et demandes : **tell / ask + personne + to + base**. « Wait here » → He **told me to wait** there. « Please don't shout » → She **asked us not to shout**."],
+    "ex": [["She asked me where I worked.", "Elle m'a demandé où je travaillais."], ["The doctor told me to rest.", "Le médecin m'a dit de me reposer."]] }
+ ],
+ "traps": [
+  ["He said me that he was late.", "He told me that he was late.", "Avec la personne → **tell** (told me)."],
+  ["She asked me where did I live.", "She asked me where I lived.", "Question rapportée : ordre normal sujet + verbe, pas de did."],
+  ["He told me wait.", "He told me to wait.", "Ordre rapporté : **told + personne + to**."],
+  ["She asked if I am hungry.", "She asked if I was hungry.", "Recul des temps après asked."]
+ ],
+ "ex": [
+  { "t": "mcq", "q": "She ___ me she was leaving.", "o": ["said", "told", "says"], "a": 1 },
+  { "t": "mcq", "q": "He ___ that the shop was closed.", "o": ["told", "said", "told to"], "a": 1 },
+  { "t": "mcq", "q": "They asked me ___ I wanted to join them.", "o": ["that", "if", "do"], "a": 1 },
+  { "t": "mcq", "q": "The manager told us ___ late again.", "o": ["not be", "to not being", "not to be"], "a": 2 },
+  { "t": "tr", "q": "« I'm tired, » she said.", "i": "Rapporte : She said (that)…", "a": ["She said she was tired.", "She said that she was tired."] },
+  { "t": "tr", "q": "« I will help you, » he told me.", "i": "Rapporte : He told me (that)…", "a": ["He told me he would help me.", "He told me that he would help me."] },
+  { "t": "tr", "q": "« Where do you work? » she asked me.", "i": "Rapporte : She asked me…", "a": ["She asked me where I worked."] },
+  { "t": "tr", "q": "« Have you finished? » he asked.", "i": "Rapporte : He asked if…", "a": ["He asked if I had finished.", "He asked whether I had finished.", "He asked me if I had finished.", "He asked me whether I had finished."] },
+  { "t": "tr", "q": "« Close the door, » she told me.", "i": "Rapporte : She told me…", "a": ["She told me to close the door."] },
+  { "t": "gap", "q": "« I can't swim. » → He said he ___ swim.", "a": ["couldn't", "could not"] },
+  { "t": "order", "fr": "Il m'a demandé où j'habitais.", "a": ["He asked me where I lived."] },
+  { "t": "order", "fr": "Elle m'a dit d'attendre ici.", "a": ["She told me to wait here."] }
+ ],
+ "oral": [
+  ["Il a dit qu'il était fatigué.", ["He said he was tired.", "He said that he was tired."]],
+  ["Elle m'a dit de l'appeler.", ["She told me to call her.", "She told me to phone her."]],
+  ["Il m'a demandé si j'étais libre.", ["He asked me if I was free.", "He asked if I was free.", "He asked me whether I was free."]]
+ ]
+}

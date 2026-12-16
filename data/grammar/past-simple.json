@@ -1,0 +1,44 @@
+{
+ "id": "past-simple", "level": "A2", "title": "Le prétérit (past simple)",
+ "summary": "Une action terminée à un moment précis du passé : I visited, we went.",
+ "sections": [
+  { "h": "Quand l'utiliser ?", "p": [
+    "Le prétérit raconte une action **terminée**, située à un moment **précis** du passé : **yesterday**, **last week**, **in 2019**, **two days ago**.",
+    "C'est le temps du récit. En français, on le traduit le plus souvent par le **passé composé** : I went = je suis allé."],
+    "ex": [["We visited Rome last summer.", "Nous avons visité Rome l'été dernier."], ["I saw her two days ago.", "Je l'ai vue il y a deux jours."]] },
+  { "h": "Verbes réguliers et irréguliers", "p": [
+    "Réguliers : on ajoute **-ed** (work → worked, live → lived, stop → stopped, study → studied).",
+    "Irréguliers : il faut les apprendre (go → **went**, see → **saw**, buy → **bought**). Le tableau des verbes irréguliers est dans le module dédié.",
+    "Le prétérit est le même à toutes les personnes : I / you / she / they **went**."],
+    "ex": [["She bought a new phone.", "Elle a acheté un nouveau téléphone."], ["The train stopped suddenly.", "Le train s'est arrêté brusquement."]] },
+  { "h": "Négation et question avec did", "p": [
+    "Négation : **didn't** + base verbale. Question : **Did** + sujet + base. Le verbe revient à la base, car **did** porte déjà le passé.",
+    "Exception : **be** n'utilise pas did → **was / were**, **wasn't / weren't**, **Was** it good?"],
+    "ex": [["I didn't sleep well.", "Je n'ai pas bien dormi."], ["Did you take the bus?", "Tu as pris le bus ?"], ["The flight wasn't expensive.", "Le vol n'était pas cher."]] }
+ ],
+ "traps": [
+  ["I didn't went.", "I didn't go.", "Après **didn't**, le verbe reste à la base."],
+  ["Did you saw the film?", "Did you see the film?", "Après **did**, base verbale."],
+  ["I have seen him yesterday.", "I saw him yesterday.", "Avec un moment passé précis (yesterday), on utilise le **prétérit**, pas le present perfect."],
+  ["Yesterday I go to the beach.", "Yesterday I went to the beach.", "À l'oral, pense à mettre le verbe au passé même quand le mot « yesterday » indique déjà le passé."]
+ ],
+ "ex": [
+  { "t": "gap", "q": "We ___ (stay) in a small hotel.", "a": ["stayed"] },
+  { "t": "gap", "q": "I ___ (take) a taxi to the airport.", "a": ["took"], "w": "take → **took**." },
+  { "t": "gap", "q": "The plane ___ (arrive) late.", "a": ["arrived"] },
+  { "t": "gap", "q": "They ___ (not / enjoy) the trip.", "a": ["didn't enjoy", "did not enjoy"] },
+  { "t": "gap", "q": "It ___ (be) very hot in Spain.", "a": ["was"] },
+  { "t": "mcq", "q": "Did you ___ your passport?", "o": ["forgot", "forget", "forgotten"], "a": 1, "w": "Après did : base verbale." },
+  { "t": "mcq", "q": "We ___ to Scotland in 2022.", "o": ["have gone", "went", "go"], "a": 1, "w": "Date précise → prétérit." },
+  { "t": "mcq", "q": "___ the museum interesting?", "o": ["Did", "Was", "Were"], "a": 1, "w": "Avec be : **Was** (singulier)." },
+  { "t": "tr", "q": "She lost her keys.", "i": "Mets à la forme négative.", "a": ["She didn't lose her keys.", "She did not lose her keys."], "w": "lost redevient **lose** après didn't." },
+  { "t": "tr", "q": "You met him at the station.", "i": "Transforme en question.", "a": ["Did you meet him at the station?"] },
+  { "t": "order", "fr": "À quelle heure es-tu arrivé ?", "a": ["What time did you arrive?"] },
+  { "t": "order", "fr": "Nous avons pris le train de nuit.", "a": ["We took the night train."] }
+ ],
+ "oral": [
+  ["Je suis allé à Londres l'année dernière.", ["I went to London last year."]],
+  ["Tu as bien dormi ?", ["Did you sleep well?"]],
+  ["Je n'ai pas vu le film.", ["I didn't see the film.", "I did not see the film.", "I didn't see the movie."]]
+ ]
+}

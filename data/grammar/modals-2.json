@@ -1,0 +1,47 @@
+{
+ "id": "modals-2", "level": "B1", "title": "Modaux : supposer et déduire",
+ "summary": "might, may, could, must, can't, et should have pour le passé.",
+ "sections": [
+  { "h": "Du possible au certain", "p": [
+    "Pour dire à quel point on est sûr de quelque chose, l'anglais utilise des modaux :",
+    "**must** = je suis presque sûr que oui (Il doit être fatigué → He **must** be tired).",
+    "**might / may / could** = c'est possible (Il est peut-être malade → He **might** be ill).",
+    "**can't** = je suis presque sûr que non (Ça ne peut pas être vrai → That **can't** be true). Attention : le contraire de must (déduction) est **can't**, pas mustn't."],
+    "ex": [["You must be hungry after that long trip.", "Tu dois avoir faim après ce long voyage."], ["She might be at the gym.", "Elle est peut-être à la salle de sport."], ["He can't be serious!", "Il ne peut pas être sérieux !"]] },
+  { "h": "Déductions sur le passé : modal + have + participe", "p": [
+    "**must have** + participe : He **must have missed** the train (il a dû rater le train).",
+    "**might / may / could have** : She **might have forgotten** (elle a peut-être oublié).",
+    "**can't / couldn't have** : They **can't have left** already (ils ne peuvent pas déjà être partis)."],
+    "ex": [["I can't find my keys. I must have left them at work.", "Je ne trouve pas mes clés. J'ai dû les laisser au travail."], ["He might have got lost.", "Il s'est peut-être perdu."]] },
+  { "h": "Regrets et reproches : should have, could have", "p": [
+    "**should have** + participe = « aurais dû » : You **should have told** me (tu aurais dû me le dire).",
+    "**could have** + participe = « aurait pu » : We **could have won** (on aurait pu gagner).",
+    "À l'oral : should've, could've, must've (prononcés « shoulda », « coulda », « musta »)."],
+    "ex": [["I should have listened to you.", "J'aurais dû t'écouter."], ["You could have called me!", "Tu aurais pu m'appeler !"]] }
+ ],
+ "traps": [
+  ["He must be ill. (pour dire « il est peut-être malade »)", "He might be ill.", "« peut-être » = **might / may** ; **must** veut dire « je suis presque sûr »."],
+  ["It mustn't be true.", "It can't be true.", "Déduction négative = **can't**."],
+  ["You should told me.", "You should have told me.", "« aurais dû » = **should have + participe**."],
+  ["He must has forgotten.", "He must have forgotten.", "Après un modal : **have**, jamais has."]
+ ],
+ "ex": [
+  { "t": "mcq", "q": "She's been working all day. She ___ be exhausted.", "o": ["can't", "must", "should"], "a": 1 },
+  { "t": "mcq", "q": "That ___ be Tom, he's on holiday in Spain.", "o": ["mustn't", "can't", "might"], "a": 1 },
+  { "t": "mcq", "q": "Take an umbrella. It ___ rain later.", "o": ["might", "must", "can't"], "a": 0 },
+  { "t": "mcq", "q": "The lights are off. They ___ gone to bed.", "o": ["must have", "must", "should"], "a": 0 },
+  { "t": "mcq", "q": "I failed the exam. I ___ studied more.", "o": ["must have", "should have", "can't have"], "a": 1 },
+  { "t": "gap", "q": "You ___ (should / tell) me earlier!", "a": ["should have told", "should've told"] },
+  { "t": "gap", "q": "He's not answering. He ___ (might / fall) asleep.", "a": ["might have fallen", "might've fallen"] },
+  { "t": "gap", "q": "She ___ (can't / see) us, it was too dark.", "a": ["can't have seen", "cannot have seen", "couldn't have seen"] },
+  { "t": "tr", "q": "I'm sure he's at home.", "i": "Récris avec « must ».", "a": ["He must be at home."] },
+  { "t": "tr", "q": "Perhaps she's in a meeting.", "i": "Récris avec « might ».", "a": ["She might be in a meeting."] },
+  { "t": "order", "fr": "J'ai dû laisser mon téléphone dans le taxi.", "a": ["I must have left my phone in the taxi."] },
+  { "t": "order", "fr": "Tu aurais dû me demander.", "a": ["You should have asked me."] }
+ ],
+ "oral": [
+  ["Tu dois être fatigué.", ["You must be tired."]],
+  ["Ça ne peut pas être vrai.", ["That can't be true.", "It can't be true.", "That cannot be true."]],
+  ["J'aurais dû t'écouter.", ["I should have listened to you.", "I should've listened to you."]]
+ ]
+}
