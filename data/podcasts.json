@@ -495,6 +495,22 @@
    "note": "",
    "episodes": [
     {
+     "id": "7a7c16b7de71",
+     "title": "Luigi Mangione sentenced to 35 years",
+     "date": "2026-12-19",
+     "dur": 1632,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv3k43.mp3",
+     "desc": "Luigi Mangione - who admitted to stalking and killing the American healthcare CEO Brian Thompson - has been sentenced to more than 35 years in prison. The federal judge said it was a \"story of so much suffering\". We get the latest from our correspondent at court in New York. Also: Germany's parliament considers banning the right wing AfD party. We find out why seven Chilean firefighters became ars"
+    },
+    {
+     "id": "fcc172dd73a0",
+     "title": "Japan to overhaul its defence and security",
+     "date": "2026-12-18",
+     "dur": 1701,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv13ml.mp3",
+     "desc": "Japan has unveiled a sweeping overhaul of its security policy because of what it describes as \"a strong sense of crisis\". The country's government said its strategy of acquiring long-range missile capabilities could no longer safeguard its national interests, and that it needed to boost the use of artificial intelligence and unmanned systems. Tokyo says the move is driven by Russia's deepening mil"
+    },
+    {
      "id": "727b0fcfbd53",
      "title": "Intelligence failures not to blame for Bondi Beach shootings",
      "date": "2026-12-18",
@@ -573,22 +589,6 @@
      "dur": 1663,
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psq4hx.mp3",
      "desc": "A highly dubious transcript has emerged of a supposed phone call between the British prime minister and French president. In it, Andy Burnham and Emmanuel Macron appear to disparage the Russian people and suggest they want to prolong the war in Ukraine. The transcript has caused a major stir in Russia, with some officials now saying Europeans should be excluded from negotiations to end the war. Bu"
-    },
-    {
-     "id": "d6074e0d2ec3",
-     "title": "Serbia in mourning after deadly explosion at weapons factory",
-     "date": "2026-12-13",
-     "dur": 1606,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pszjm0.mp3",
-     "desc": "Three days of national mourning have been declared in Serbia after at least 11 people were killed and more than 1,700 injured in a blast near the capital Belgrade. There are fears the death toll will rise further. Also: Rallies have been held in cities across the United States to demand justice for Liang Jiecai -- a Chinese chef who died after being assaulted on the New York subway last month. In "
-    },
-    {
-     "id": "470e50bf79e3",
-     "title": "The Happy Pod: Birthday wishes to our baby, from the world",
-     "date": "2026-12-12",
-     "dur": 1590,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psrh3n.mp3",
-     "desc": "Nick and Makena have written to celebrities, royalty, musicians, sporting teams and organisations from across the globe to be part of their son Arlo's first birthday celebrations in January. They are making a time capsule. Also, would you eat a 52-year-old Christmas pudding? A man in the UK inherited his grandmother's final festive pudding which she baked in 1974. He shared it with 5 generations o"
     }
    ]
   },
@@ -599,11 +599,19 @@
    "note": "",
    "episodes": [
     {
+     "id": "dcebc233b08f",
+     "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+     "date": "2026-12-18",
+     "dur": 2173,
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/51ee7af3-86db-4af0-b6bb-8e96fb4b83cd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=51ee7af3-86db-4af0-b6bb-8e96fb4b83cd&feed=54nAGcIl",
+     "desc": "Commerce Secretary Howard Lutnick testified on Thursday in the second high-profile Senate hearing prompted by the scandals surrounding Nvidia’s chief executive, Jensen Huang. Mr. Lutnick used the opportunity to deny responsibility for allowing chips to be smuggled into China and instead blamed his fellow Trump administration officials. Today, Maggie Haberman, a White House correspondent for The Ne"
+    },
+    {
      "id": "bb6cd31f7e44",
      "title": "The Killing of Jacky Liang and the Reckoning It Provoked",
      "date": "2026-12-17",
      "dur": 1803,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/3c5e8a14-1403-4804-a4e6-0011cd25e83a/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=3c5e8a14-1403-4804-a4e6-0011cd25e83a&feed=54nAGcIl",
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/3c5e8a14-1403-4804-a4e6-0011cd25e83a/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=3c5e8a14-1403-4804-a4e6-0011cd25e83a&feed=54nAGcIl",
      "desc": "The killing of Liang Jiecai, a 42-year-old Chinese immigrant who was known as Jacky, on the New York City subway last month touched off waves of anger, protest and finger-pointing. Emails were pouring in, asking us to cover what had happened and saying that we were missing an important story. So today, we talk to one of our listeners about her very personal experience with all of this, and why wha"
     },
     {
@@ -611,7 +619,7 @@
      "title": "A New, Fragile Coalition Takes Power in Israel",
      "date": "2026-12-16",
      "dur": 1918,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/13e4ad9d-997c-4b8b-b156-ca6d3e038288/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=13e4ad9d-997c-4b8b-b156-ca6d3e038288&feed=54nAGcIl",
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/13e4ad9d-997c-4b8b-b156-ca6d3e038288/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=13e4ad9d-997c-4b8b-b156-ca6d3e038288&feed=54nAGcIl",
      "desc": "After an election that ousted Israel’s longest-serving prime minister, Benjamin Netanyahu, a big question is whether his replacement, Gadi Eisenkot, can heal a divided country. Aaron Boxerman, a reporter covering Israel and Gaza for The New York Times, explains why Mr. Eisenkot’s government is so fragile, what challenges he faces and what Mr. Netanyahu could still do to torpedo his efforts. Guest:"
     },
     {
@@ -619,7 +627,7 @@
      "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
      "date": "2026-12-15",
      "dur": 1547,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1075c7c5-4ccc-4b20-b9ad-3f15a00061fb/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1075c7c5-4ccc-4b20-b9ad-3f15a00061fb&feed=54nAGcIl",
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1075c7c5-4ccc-4b20-b9ad-3f15a00061fb/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1075c7c5-4ccc-4b20-b9ad-3f15a00061fb&feed=54nAGcIl",
      "desc": "As part of a major push to deregulate many sectors of the federal government, the Trump administration has taken aim squarely at the Environmental Protection Agency. It has gutted environmental rules and put former industry lobbyists in charge of regulating companies they used to represent. Eric Lipton, an investigative reporter for The New York Times, teamed up with environmental researchers to s"
     },
     {
@@ -627,7 +635,7 @@
      "title": "How a Tiny Chip Became America’s Biggest Weapon",
      "date": "2026-12-14",
      "dur": 2061,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/f96ced93-4a7c-4d48-ba61-362809cc3d90/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=f96ced93-4a7c-4d48-ba61-362809cc3d90&feed=54nAGcIl",
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/f96ced93-4a7c-4d48-ba61-362809cc3d90/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=f96ced93-4a7c-4d48-ba61-362809cc3d90&feed=54nAGcIl",
      "desc": "At the heart of the scandals swirling around Jensen Huang, the chief executive of Nvidia, is a policy fight over whether China should have access to America’s most prized technology: the Nvidia chips that power the artificial intelligence boom. Paul Mozur, who writes about global technology for The New York Times, breaks down how America got so far ahead of China on computer chips. Guest: Paul Moz"
     },
     {
@@ -635,7 +643,7 @@
      "title": "2026 Was the Year of …",
      "date": "2026-12-13",
      "dur": 3084,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/550f8734-1e43-46e2-b6d7-641b09950f50/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=550f8734-1e43-46e2-b6d7-641b09950f50&feed=54nAGcIl",
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/550f8734-1e43-46e2-b6d7-641b09950f50/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=550f8734-1e43-46e2-b6d7-641b09950f50&feed=54nAGcIl",
      "desc": "As 2026 draws to a close, we posed a question to our colleagues: What was the most 2026 thing they covered, or wished they covered, this year? These are not necessarily the biggest stories, or the most important ones, but the stories and moments that best captures the year we lived. On this episode, reporters and critics from every corner of the newsroom weigh in, and our host Natalie Kitroeff tal"
     },
     {
@@ -643,7 +651,7 @@
      "title": "Sarah Huckabee Sanders Says MAGA Isn’t Dead",
      "date": "2026-12-12",
      "dur": 2692,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/56ffdefa-73ec-426c-bd7c-41e39fea212c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=56ffdefa-73ec-426c-bd7c-41e39fea212c&feed=54nAGcIl",
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/56ffdefa-73ec-426c-bd7c-41e39fea212c/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=56ffdefa-73ec-426c-bd7c-41e39fea212c&feed=54nAGcIl",
      "desc": "The governor of Arkansas and Trump loyalist on what comes next for Republicans. Thoughts? Email us at&nbsp; theinterview@nytimes.com Watch our show on YouTube: youtube.com/@TheInterviewPodcast For transcripts and more, visit: nytimes.com/theinterview For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available by the next workday. Subscri"
     },
     {
@@ -651,7 +659,7 @@
      "title": "A Supreme Court Showdown on Deportations",
      "date": "2026-12-11",
      "dur": 1701,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1&feed=54nAGcIl",
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1&feed=54nAGcIl",
      "desc": "This week, after nearly three years of challenges, appeals and emergency orders, the Supreme Court moved closer to issuing a final decision on one of the Trump era’s most disputed immigration policies: deporting people to countries they did not come from. Ann Marimow, Supreme Court reporter for The New York Times, breaks down the arguments the justices heard from both sides and explains what made "
     },
     {
@@ -659,7 +667,7 @@
      "title": "From Schumer to A.O.C.: The Democrats’ Generational Shift",
      "date": "2026-12-10",
      "dur": 1958,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/e26130b2-3bbf-483e-823a-b525add62126/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=e26130b2-3bbf-483e-823a-b525add62126&feed=54nAGcIl",
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/e26130b2-3bbf-483e-823a-b525add62126/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=e26130b2-3bbf-483e-823a-b525add62126&feed=54nAGcIl",
      "desc": "Over the past few days, Senator Chuck Schumer of New York announced that he would not seek re-election in 2028, and Representative Alexandria Ocasio-Cortez announced plans to run for the Senate, forgoing a presidential bid. The New York Times reporters Shane Goldmacher, Michael Gold and Reid Epstein sat down with Michael Barbaro to make sense of the week and how it will reshape the 2028 election. "
     },
     {
@@ -667,7 +675,7 @@
      "title": "Inside the Freakout Over Encryption",
      "date": "2026-12-09",
      "dur": 1455,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/106e2b6a-83b2-4bcd-9c23-bc3dfa1b0690/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=106e2b6a-83b2-4bcd-9c23-bc3dfa1b0690&feed=54nAGcIl",
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/106e2b6a-83b2-4bcd-9c23-bc3dfa1b0690/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=106e2b6a-83b2-4bcd-9c23-bc3dfa1b0690&feed=54nAGcIl",
      "desc": "In a set of coordinated warnings, America’s intelligence agencies and its major technology companies are sounding the alarm over the security of the encryption systems that protect money, messages and national security. Dustin Volz, a cybersecurity reporter for The New York Times, reveals what’s behind the freakout. Guest: Dustin Volz , who covers cybersecurity and intelligence for The New York Ti"
     },
     {
@@ -675,7 +683,7 @@
      "title": "The Secret Money Behind Trump’s D.C. Makeover",
      "date": "2026-12-08",
      "dur": 1502,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/b94d6a8e-cc04-4b96-8482-22193ba5b6dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=b94d6a8e-cc04-4b96-8482-22193ba5b6dd&feed=54nAGcIl",
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/b94d6a8e-cc04-4b96-8482-22193ba5b6dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=b94d6a8e-cc04-4b96-8482-22193ba5b6dd&feed=54nAGcIl",
      "desc": "Ever since President Trump announced his plans to renovate so much of Washington, a major question has been who will pay for all of it. David A. Fahrenthold, an investigative reporter at The New York Times, recently figured out a big part of that answer. He explains where $300 million in funding came from and why it matters. Guest: David A. Fahrenthold , an investigative reporter for The New York "
     },
     {
@@ -683,16 +691,8 @@
      "title": "El Niño Is Here, and It’s Brutal",
      "date": "2026-12-07",
      "dur": 1763,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/8e2f0992-9e21-4b32-a5c1-7c9bdd139daf/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=8e2f0992-9e21-4b32-a5c1-7c9bdd139daf&feed=54nAGcIl",
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/8e2f0992-9e21-4b32-a5c1-7c9bdd139daf/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=8e2f0992-9e21-4b32-a5c1-7c9bdd139daf&feed=54nAGcIl",
      "desc": "The El Niño that was expected to be the most severe on record has arrived and is turning the world’s weather upside down, from Indonesia to California to Peru. David Gelles, a climate reporter for The New York Times, takes us on a tour of its impacts and explains why it could be a harbinger of things to come. Guest: David Gelles , a reporter on the New York Times climate team. Background reading:&"
-    },
-    {
-     "id": "4a3dc8de6c0f",
-     "title": "The End of the Cybertruck, a Culture War on Wheels",
-     "date": "2026-12-06",
-     "dur": 2374,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/db9e43d3-2071-4221-a425-18d40113d1dd/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=db9e43d3-2071-4221-a425-18d40113d1dd&feed=54nAGcIl",
-     "desc": "Elon Musk, the chief executive of Tesla, announced last month that production of the Cybertruck would cease next year. The truck was made for only three years, but it took about $2 billion to produce. In the end, the Cybertruck failed to live up to Musk’s promises, and sales slumped. But over the truck’s short life, it still managed to make waves. In this obituary for the Cybertruck, our host Mich"
     }
    ]
   }
