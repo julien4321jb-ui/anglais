@@ -153,7 +153,7 @@ const GUIDES = [
     fields: [['groqKey', 'Clé Groq', 'password']], test: testGroq },
   { id: 'gemini', name: 'Gemini (Google)', use: 'IA de conversation et des bilans, et relecture des contenus générés.',
     free: 'Gratuit sans carte bancaire, avec des limites par minute et par jour. Avec l\'offre gratuite, Google peut utiliser ce que tu envoies pour améliorer ses produits : n\'y mets rien de personnel.',
-    steps: ['Va sur <b>aistudio.google.com</b> et connecte-toi avec ton compte Google.', 'Touche <b>Get API key</b> puis <b>Create API key</b> (accepte de créer un projet si c\'est demandé).', 'Copie la clé (elle commence par <b>AIza</b>).'],
+    steps: ['Va sur <b>aistudio.google.com</b> et connecte-toi avec ton compte Google.', 'Touche <b>Get API key</b> puis <b>Create API key</b> (accepte de créer un projet si c\'est demandé).', 'Copie la clé (elle commence par <b>AIza</b> ou <b>AQ.</b>). Tu peux la retrouver plus tard avec le bouton « Copier la clé ».'],
     fields: [['geminiKey', 'Clé Gemini', 'password']], test: testGemini }
 ];
 
