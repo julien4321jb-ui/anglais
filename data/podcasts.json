@@ -319,6 +319,14 @@
    "note": "",
    "episodes": [
     {
+     "id": "0355e542959e",
+     "title": "The English we speak: That old chestnut",
+     "date": "2026-12-22",
+     "dur": 121,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvf1vr.mp3",
+     "desc": "Learn an expression for when someone repeats something so much that it becomes boring. Get your free transcript of this episode so you can read along here: https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261221 Subscribe to our email newsletter for weekly tips! https://www.bbc.co.uk/send/u178220599 Check out our other podcasts, including: - 6 Minute English - Le"
+    },
+    {
      "id": "0aa7549b4f79",
      "title": "Up there",
      "date": "2026-12-15",
@@ -405,14 +413,6 @@
      "dur": 142,
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pf6tnh.mp3",
      "desc": "I’ve got too many plans. I’m going to sack them off and just chill out this week! Learn how to use 'sack something off' in this programme with Georgie and Feifei. Get a free transcript for this episode here: https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261005 Have you signed up to our email newsletter yet? If not, what are you waiting for?! Get weekly tips fr"
-    },
-    {
-     "id": "43baad4bb362",
-     "title": "The English We Speak: In a tizzy",
-     "date": "2026-09-29",
-     "dur": 140,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pd008c.mp3",
-     "desc": "An expression to use when you feel stressed about something small and usually not worth the panic. Learn it here with Georgie and Feifei. Get a free transcript for this episode here: https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-260928 Have you signed up to our email newsletter yet? If not, what are you waiting for?! Get weekly tips from your favourite present"
     }
    ]
   },
@@ -495,6 +495,22 @@
    "note": "",
    "episodes": [
     {
+     "id": "2361055a902a",
+     "title": "Interim head chosen to lead United Nations",
+     "date": "2026-12-22",
+     "dur": 1717,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvjqpd.mp3",
+     "desc": "Diplomats fail to select a new, permanent UN secretary general to succeed Antonio Guterres. It's the first time the security council has failed to agree on a candidate. Instead, they picked Catherine Pollard, a diplomat from Guyana and a UN insider, to lead the United Nations for two months. Also: a British woman whose ex-husband drugged her and invited strangers to rape her has urged the governme"
+    },
+    {
+     "id": "9714fa06caa0",
+     "title": "European team join investigation of Serbia weapons blast",
+     "date": "2026-12-21",
+     "dur": 1836,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvg7xb.mp3",
+     "desc": "A team of European investigators is arriving in Serbia to help establish the cause of an explosion at a munitions plant near Belgrade earlier this month. The blast killed 16 people and injured more than 1700. US intelligence is reported to believe Russia was to blame; Moscow denies this. At least seven Palestinians are killed in new Israeli strikes on Gaza as France's foreign minister Jean-Noel Ba"
+    },
+    {
      "id": "f460b96705be",
      "title": "Lebanon's PM pleads for unity after Hezbollah rally",
      "date": "2026-12-21",
@@ -573,22 +589,6 @@
      "dur": 1749,
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptlfdc.mp3",
      "desc": "Families of coal miners trapped by an underground blast in a pit in the Indian state of West Bengal on Sunday wait anxiously for news of their loved ones; rescue workers struggle to reach them because of a high level of toxic gases. Multiple bodies are recovered. Also: more Ukrainian and Russian prisoners-of-war are swapped by the warring sides on day two of an exchange on the Ukraine-Belarus bord"
-    },
-    {
-     "id": "682a926cc9ed",
-     "title": "G20 wraps but AI and Ukraine divisions remain",
-     "date": "2026-12-16",
-     "dur": 1779,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pth15r.mp3",
-     "desc": "The G20 summit winds up with no final statement on the Russia-Ukraine war. Mr Trump defended his relationship with President Putin and demanded President Zelensky's resignation. He also rejected global AI regulation. Also: A US immigration agent is charged with murder over the killing of a nurse in January at the height of anti-ICE protests in Minnesota. New Zealand police charge a suspect with 29"
-    },
-    {
-     "id": "c1dad9c12559",
-     "title": "Russia and Ukraine begin largest prisoner exchange",
-     "date": "2026-12-15",
-     "dur": 1866,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptdd5f.mp3",
-     "desc": "Russia and Ukraine are conducting the largest prisoner-of-war exchange so far, involving more than 3,000 people over two days. The deal was agreed as part of negotiations overseen by the United States. Also: EU foreign policy chief, Kaja Kallas, visits Israel as the country's new government seeks to reset relations with the West; Australian retail giant Woolworths reels from a major cyber-attack; "
     }
    ]
   },
@@ -599,10 +599,18 @@
    "note": "",
    "episodes": [
     {
+     "id": "e20f665a5638",
+     "title": "A Beloved College Is Closing. It Won’t Be the Last.",
+     "date": "2026-12-22",
+     "dur": 2316,
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/4489f546-389d-462a-8bfe-1eaf12efcdf6/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=4489f546-389d-462a-8bfe-1eaf12efcdf6&feed=54nAGcIl",
+     "desc": "In what has been described as an epidemic, dozens of colleges — from Massachusetts to Ohio to California — have shut down over the past two decades, and dozens more are at risk. Their closures have become a flashpoint in a heated debate over the value of higher education in America, and what that education should look like. Jessica Cheung, a senior audio producer at “The Daily,” brought us the ins"
+    },
+    {
      "id": "c63fba01d450",
      "title": "The Web of Influence Revealed in the Epstein Files",
      "date": "2026-12-21",
-     "dur": 2140,
+     "dur": 2145,
      "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/1d6c20f4-0cec-4dc8-ac6b-db13c8656f5e/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=1d6c20f4-0cec-4dc8-ac6b-db13c8656f5e&feed=54nAGcIl",
      "desc": "Warning: This episode contains mentions of suicide. Last week, President Trump vetoed a bill intended to force the release of more information from the Epstein files. Both chambers of Congress defied the president, overrode his veto and turned the bill into law. This has again put a spotlight on what’s in the documents related to the sex offender Jeffrey Epstein and what is being hidden. Nick Conf"
     },
@@ -685,14 +693,6 @@
      "dur": 1701,
      "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=240be8d7-88f1-4bb1-8e7d-dd0e5c7dd0f1&feed=54nAGcIl",
      "desc": "This week, after nearly three years of challenges, appeals and emergency orders, the Supreme Court moved closer to issuing a final decision on one of the Trump era’s most disputed immigration policies: deporting people to countries they did not come from. Ann Marimow, Supreme Court reporter for The New York Times, breaks down the arguments the justices heard from both sides and explains what made "
-    },
-    {
-     "id": "990f646dcff1",
-     "title": "From Schumer to A.O.C.: The Democrats’ Generational Shift",
-     "date": "2026-12-10",
-     "dur": 1958,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/e26130b2-3bbf-483e-823a-b525add62126/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=e26130b2-3bbf-483e-823a-b525add62126&feed=54nAGcIl",
-     "desc": "Over the past few days, Senator Chuck Schumer of New York announced that he would not seek re-election in 2028, and Representative Alexandria Ocasio-Cortez announced plans to run for the Senate, forgoing a presidential bid. The New York Times reporters Shane Goldmacher, Michael Gold and Reid Epstein sat down with Michael Barbaro to make sense of the week and how it will reshape the 2028 election. "
     }
    ]
   }
