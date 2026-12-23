@@ -11,9 +11,9 @@ export const app = {
   CFG: null,
   save() { if (!save(localStorage, app.S)) console.warn('Sauvegarde impossible (stockage plein ?)'); },
   /** À appeler après chaque réponse : compte la journée dans la série et les statistiques. */
-  answered(ok) {
+  answered(pts) {
     markDay(app.S, today());
-    app.S.stats.answers++; if (ok) app.S.stats.correct++;
+    app.S.stats.answers++; app.S.stats.correct += +pts || 0; // 1 juste, 0,5 demi-faute
   },
   rebuild() { app.C = build(app.files, app.S.custom, app.S.gen); },
   /** Ajoute un mot à « Mes mots » (cartes) et reconstruit le contenu. */

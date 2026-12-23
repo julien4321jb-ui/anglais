@@ -1,19 +1,23 @@
 // Série d'exercices, une question à la fois : saisie, QCM, remise dans l'ordre, ou carte à retourner.
 // Chaque question peut fournir onResult(res) (révisions, erreurs) ; la fin de série appelle onDone(score, results).
 import { app } from '../state.js';
-import { check, shuffle } from '../core/match.js';
+import { check, shuffle, points } from '../core/match.js';
 import { speak } from '../core/tts.js';
 import { esc, vars, pct, speakBtn, plural } from '../ui.js';
 import { micHTML, bindMic } from './mic.js';
 import { SpeechError } from '../core/speech.js';
 import { NoAIError } from '../core/ai.js';
+import { judge } from '../core/judge.js';
+import { hasAI } from '../core/keys.js';
 
 const GRADES = [[1, 'Raté'], [3, 'Difficile'], [4, 'Correct'], [5, 'Facile']];
 
 /**
  * @param el      conteneur de la page
  * @param o       { title, color, items, back, onDone, practice }
- *   item = { kind: 'text'|'choice'|'order'|'flash', prompt, hint, lang, answers, options, correct, back, explain, say, typos, check, onResult }
+ *   item = { kind: 'text'|'choice'|'order'|'flash', prompt, hint, lang, answers, options, correct, back, explain, say, typos, check, judge, onResult }
+ *   judge = { source, from } : une réponse fausse est relue par l'IA, qui peut la classer en demi-faute (même sens).
+ * Résultat : ok (juste), near (demi-faute : orthographe ou autre tournure correcte, compte pour moitié) ou faux.
  */
 export function runSession(el, o) {
   const items = o.items;
@@ -66,13 +70,16 @@ export function runSession(el, o) {
     done = true;
     const fb = body.querySelector('.fb');
     const say = it.say || (it.lang !== 'fr' && res.expected) || '';
+    const nearMsg = res.why === 'spelling' ? 'Presque : attention à l\'orthographe.' : 'Presque : ta réponse est juste et se comprend, mais la formulation attendue est :';
     let h = res.ok
-      ? `<p class="ok">${res.typo ? 'Accepté, attention à l\'orthographe' : 'Juste !'}</p>${res.typo || it.showAnswer ? `<p class="exp">${esc(res.expected)}</p>` : ''}`
-      : `<p class="ko">${res.given ? 'Pas tout à fait.' : 'La réponse :'}</p><p class="exp">${esc(res.expected)}</p>`;
+      ? `<p class="ok">Juste !</p>${it.showAnswer ? `<p class="exp">${esc(res.expected)}</p>` : ''}`
+      : res.near
+        ? `<p class="near">${nearMsg}</p><p class="exp">${esc(res.expected)}</p>${res.note ? `<p class="why">${esc(res.note)}</p>` : ''}<p class="meta">Compté comme une demi-faute.</p>`
+        : `<p class="ko">${res.given ? 'Pas tout à fait.' : 'La réponse :'}</p><p class="exp">${esc(res.expected)}</p>${res.note ? `<p class="why">${esc(res.note)}</p>` : ''}`;
     if (it.explain) h += `<p class="why">${it.explain}</p>`;
     if (say) h += `<p>${speakBtn(say)}</p>`;
     fb.innerHTML = h; fb.hidden = false;
-    fb.className = 'fb ' + (res.ok ? 'is-ok' : 'is-ko');
+    fb.className = 'fb ' + (res.ok ? 'is-ok' : res.near ? 'is-near' : 'is-ko');
     const acts = body.querySelector('.acts');
     acts.innerHTML = `<button class="primary" data-act="next">${i + 1 < items.length ? 'Continuer' : 'Voir mon score'}</button>`;
     acts.querySelector('button').focus();
@@ -85,18 +92,30 @@ export function runSession(el, o) {
     const it = items[i];
     results[i] = res;
     if (!o.practice) {
-      app.answered(res.ok);
+      app.answered(points(res));
       it.onResult?.(res);
       app.save();
     }
   }
 
-  function submit(skip) {
+  let judging = false;
+  async function submit(skip) {
     const it = items[i];
     if (it.kind === 'text') {
+      if (judging) return;
       given = skip ? '' : body.querySelector('.in').value;
       if (!skip && !given.trim()) { body.querySelector('.in').focus(); return; }
-      const r = it.check ? it.check(given) : check(given, it.answers, { lang: it.lang || 'en', typos: !!it.typos });
+      let r = it.check ? it.check(given) : check(given, it.answers, { lang: it.lang || 'en', typos: !!it.typos });
+      if (!r.ok && !r.near && !skip && it.judge && hasAI() && navigator.onLine !== false) {
+        const at = i; judging = true;
+        const go = body.querySelector('[data-act=go]'); if (go) { go.disabled = true; go.textContent = 'Je vérifie le sens…'; }
+        try {
+          const j = await judge(app.CFG.ai, { ...it.judge, given, answers: it.answers });
+          r = { ...r, near: j.near, why: j.near ? 'meaning' : undefined, note: j.note };
+        } catch { /* pas d'IA disponible : la réponse reste fausse */ }
+        judging = false;
+        if (at !== i || done) return;
+      }
       feedback({ ...r, given });
     } else if (it.kind === 'order') {
       given = skip ? '' : picked.map(j => it._words[j]).join(' ');
@@ -109,7 +128,7 @@ export function runSession(el, o) {
     const it = items[i];
     const act = e.target.closest('[data-act]')?.dataset.act;
     if (act === 'next') { next(); return; }
-    if (act === 'skip' && !done) { if (it.kind === 'speak') { feedback({ ok: false, typo: false, given: '', expected: it.answers[0] }); return; } submit(true); return; }
+    if (act === 'skip' && !done) { if (it.kind === 'speak') { feedback({ ok: false, near: false, given: '', expected: it.answers[0] }); return; } submit(true); return; }
     if (act === 'type' && !done) { items[i] = { ...it, kind: 'text' }; show(); return; }
     if (act === 'go' && !done) {
       if (it.kind === 'flash') {
@@ -126,7 +145,7 @@ export function runSession(el, o) {
     if (opt && !done) {
       const j = +opt.dataset.j;
       body.querySelectorAll('.opts button').forEach((b, k) => { b.disabled = true; if (k === it.correct) b.classList.add('good'); else if (k === j) b.classList.add('bad'); });
-      feedback({ ok: j === it.correct, typo: false, given: it.options[j], expected: it.options[it.correct] });
+      feedback({ ok: j === it.correct, near: false, given: it.options[j], expected: it.options[it.correct] });
       return;
     }
     const chip = e.target.closest('.chip');
@@ -151,12 +170,12 @@ export function runSession(el, o) {
   function finish() {
     bar.style.width = '100%';
     delete el.dataset.busy;
-    const ok = results.filter(r => r?.ok).length;
-    const score = items.length ? ok / items.length : 0;
+    const ok = results.filter(r => r?.ok).length, near = results.filter(r => r?.near).length;
+    const score = items.length ? results.reduce((t, r) => t + (r ? points(r) : 0), 0) / items.length : 0;
     const extra = o.practice ? '' : (o.onDone?.(score, results) || '');
     app.save();
     const missed = items.map((it, k) => [it, results[k]]).filter(([, r]) => r && !r.ok && r.grade === undefined);
-    body.innerHTML = `<div class="end"><p class="big">${pct(score)}</p><p>${plural(ok, 'bonne réponse', 'bonnes réponses')} sur ${items.length}.</p>${extra}
+    body.innerHTML = `<div class="end"><p class="big">${pct(score)}</p><p>${plural(ok, 'bonne réponse', 'bonnes réponses')} sur ${items.length}${near ? `, plus ${plural(near, 'demi-faute')}` : ''}.</p>${extra}
       ${missed.length ? `<h3>À retenir</h3><ul class="miss">${missed.map(([it, r]) => `<li><span>${it.recap || it.prompt}</span><b lang="en">${esc(r.expected)}</b></li>`).join('')}</ul>` : ''}
       <div class="acts">${missed.length ? '<button data-act="retry">Refaire mes erreurs</button>' : ''}<a class="primary" href="${esc(o.back)}">Terminer</a></div></div>`;
     pos.textContent = '';

@@ -134,6 +134,9 @@ small{display:block;font-size:14px;color:var(--mute)}
 .fb p{margin:0 0 6px}
 .fb.is-ok{border-left:5px solid var(--ok)}
 .fb.is-ko{border-left:5px solid var(--red)}
+.fb.is-near{border-left:5px solid #b7791f}
+.fb .near{color:light-dark(#8a5a12,#f0b35a);font-weight:700}
+.fb .meta{font-size:13px;color:var(--mute)}
 .fb .ok{color:var(--ok)}
 .fb .ko{color:var(--red);font-weight:700}
 .fb .exp{font-size:19px;font-weight:600}

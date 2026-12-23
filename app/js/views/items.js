@@ -16,7 +16,7 @@ import { wordsHTML } from './mic.js';
  */
 export function srsUpdate(key, res) {
   const r = app.S.srs[key];
-  const grade = res.grade ?? (res.ok ? (res.typo ? GRADE.hard : GRADE.good) : GRADE.miss);
+  const grade = res.grade ?? (res.ok ? GRADE.good : res.near ? GRADE.hard : GRADE.miss); // demi-faute : on garde l'acquis, révision plus proche
   if (!r || isDue(r) || grade < 3) {
     if (!r && key.startsWith('w:')) countNew(app.S, 1);
     app.S.srs[key] = schedule(r, grade);
@@ -57,7 +57,7 @@ export function wordChoiceFr(w, pool) {
 }
 /** Saisie FR → EN, petites fautes de frappe tolérées. Les variantes « colour / color » sont notées avec « / ». */
 export function wordText(w) {
-  return { kind: 'text', hint: 'Écris le mot en anglais.', prompt: `<p class="word">${esc(w.fr)}</p>`, answers: forms(w.en), typos: true, say: forms(w.en)[0], recap: esc(w.fr),
+  return { kind: 'text', hint: 'Écris le mot en anglais.', prompt: `<p class="word">${esc(w.fr)}</p>`, answers: forms(w.en), typos: true, judge: { source: w.fr, from: 'fr' }, say: forms(w.en)[0], recap: esc(w.fr),
     explain: w.ex ? `<span lang="en">${esc(w.ex)}</span><br><small>${esc(w.exFr)}</small>` : '', onResult: res => { srsUpdate('w:' + w.id, res); err('vocab', w.id, res); } };
 }
 /** Carte de découverte : le mot, l'exemple, puis auto-évaluation. */
@@ -75,7 +75,7 @@ export function wordReview(w, pool) {
 export function phraseItem(p, dir) {
   const toEn = dir === 'en';
   return {
-    kind: 'text', lang: toEn ? 'en' : 'fr', typos: true,
+    kind: 'text', lang: toEn ? 'en' : 'fr', typos: true, judge: { source: toEn ? p.fr[0] : p.en[0], from: toEn ? 'fr' : 'en' },
     hint: toEn ? 'Traduis en anglais.' : 'Traduis en français.',
     prompt: toEn ? `<p class="sent">${esc(p.fr[0])}</p>` : `<p class="sent" lang="en">${esc(p.en[0])}</p>`,
     answers: toEn ? p.en : p.fr, say: p.en[0], showAnswer: true,
@@ -97,7 +97,7 @@ export function verbItem(v) {
       const parts = given.split(/[,;]+|\s+-\s+|\s{2,}/).map(s => s.trim()).filter(Boolean);
       const [a, b] = parts.length === 2 ? parts : given.trim().split(/\s+/);
       const ok = !!a && !!b && check(a, past).ok && check(b, pp).ok;
-      return { ok, typo: false, expected };
+      return { ok, near: false, expected };
     },
     onResult: res => { srsUpdate('iv:' + v.id, res); err('verbs', v.id, res); }
   };
@@ -129,7 +129,7 @@ export function oralWord(w) {
     async listen(rec) {
       const a = await assess(rec.wav, ref);
       const ok = (a.completeness ?? 0) >= 80 && (a.accuracy ?? 0) >= 60;
-      return { ok, typo: false, expected: ref, heard: a.text, heardHTML: `${wordsHTML(a.words, esc)}<span class="meta">Prononciation : ${Math.round(a.pron ?? a.accuracy ?? 0)} / 100</span>` };
+      return { ok, near: false, expected: ref, heard: a.text, heardHTML: `${wordsHTML(a.words, esc)}<span class="meta">Prononciation : ${Math.round(a.pron ?? a.accuracy ?? 0)} / 100</span>` };
     },
     onResult: res => { srsUpdate('w:' + w.id, res); err('vocab-oral', w.id, res); }
   };

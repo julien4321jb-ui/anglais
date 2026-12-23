@@ -45,13 +45,19 @@ test('correction : plusieurs réponses acceptées', () => {
   assert.ok(check("I've been living here for five years", a).ok);
   assert.equal(check('I live here for five years', a).ok, false);
 });
-test('correction : fautes de frappe seulement sur les mots longs, jamais sur une terminaison', () => {
-  assert.deepEqual(check('neihgbour', ['neighbour'], { typos: true }), { ok: true, typo: true, expected: 'neighbour' });
-  assert.equal(check('neighbour', ['neighbour'], { typos: true }).typo, false);
-  assert.equal(check('he walk', ['he walks'], { typos: true }).ok, false);
-  assert.equal(check('I visit Rome', ['I visited Rome'], { typos: true }).ok, false);
-  assert.equal(check('cat', ['car'], { typos: true }).ok, false);
-  assert.equal(check('neihgbour', ['neighbour']).ok, false, 'sans option typos : refusé');
+test('correction : une faute d\'orthographe est une demi-faute, jamais une faute de grammaire', () => {
+  assert.deepEqual(check('neihgbour', ['neighbour'], { typos: true }), { ok: false, near: true, why: 'spelling', expected: 'neighbour' });
+  assert.equal(check('neighbour', ['neighbour'], { typos: true }).ok, true);
+  assert.equal(check('I would like a coffe', ['I would like a coffee'], { typos: true }).near, true, 'mot court, une lettre');
+  assert.equal(check('acomodation', ['accommodation'], { typos: true }).near, true, 'mot long : deux lettres');
+  assert.equal(check('he walk', ['he walks'], { typos: true }).near, false);
+  assert.equal(check('I visit Rome', ['I visited Rome'], { typos: true }).near, false);
+  assert.equal(check('cat', ['car'], { typos: true }).near, false, 'mot de 3 lettres : autre mot');
+  assert.equal(check('neihgbour', ['neighbour']).near, false, 'sans option typos : faux');
+});
+test('correction en français : orthographe = demi-faute, même sur une terminaison', () => {
+  assert.equal(check('je voudrai un cafe', ['Je voudrais un café.'], { lang: 'fr', typos: true }).near, true);
+  assert.equal(check("j'aimerais un café", ['Je voudrais un café.'], { lang: 'fr', typos: true }).near, false, 'autre tournure : c\'est l\'IA qui juge');
 });
 test('correction en français : accents et ponctuation ignorés', () => {
   assert.ok(check('elle a refuse l offre', ["Elle a refusé l'offre."], { lang: 'fr' }).ok);

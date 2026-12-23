@@ -6,7 +6,7 @@ const DATA = 'anglais-contenu';
 const FONTS = 'anglais-polices';
 const FILES = ['./', 'index.html', 'app.css', 'manifest.webmanifest', 'config.json', 'data/index.json',
   'js/main.js', 'js/state.js', 'js/ui.js',
-  'js/core/ai.js', 'js/core/coach.js', 'js/core/content.js', 'js/core/dates.js', 'js/core/gen.js', 'js/core/keys.js', 'js/core/match.js', 'js/core/progress.js', 'js/core/recorder.js', 'js/core/speech.js', 'js/core/srs.js', 'js/core/store.js', 'js/core/tts.js',
+  'js/core/ai.js', 'js/core/coach.js', 'js/core/content.js', 'js/core/dates.js', 'js/core/gen.js', 'js/core/judge.js', 'js/core/keys.js', 'js/core/match.js', 'js/core/progress.js', 'js/core/recorder.js', 'js/core/speech.js', 'js/core/srs.js', 'js/core/store.js', 'js/core/tts.js',
   'js/views/home.js', 'js/views/items.js', 'js/views/learn.js', 'js/views/listen.js', 'js/views/mic.js', 'js/views/misc.js', 'js/views/news.js', 'js/views/practice.js', 'js/views/routes.js', 'js/views/session.js', 'js/views/speak.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];
 

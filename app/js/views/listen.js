@@ -176,7 +176,7 @@ function openItem(x, ep, segs) {
       const said = hasGroq() ? await whisper(rec.wav) : (await transcribe(rec.wav)).text;
       if (!said) throw new SpeechError('Je n\'ai rien entendu.');
       const r = await ask(app.CFG.ai, 'chat', [{ role: 'user', content: `Podcast transcript: """${ctx}"""\nQuestion: ${x.q}\nModel answer: ${x.answer}\nLearner's spoken answer (transcribed): "${said}"\nIs the learner's answer correct in meaning according to the transcript (ignore small grammar mistakes)? Return JSON only: {"ok":true|false,"feedbackFr":"one short sentence in French; if there is a grammar mistake, give the corrected sentence in English"}` }], { json: true, maxTokens: 300, temperature: 0 });
-      return { ok: !!r.data?.ok, typo: false, expected: x.answer, heard: said, heardHTML: `J'ai entendu : « ${esc(said)} »<br><small>${esc(r.data?.feedbackFr || '')}</small>` };
+      return { ok: !!r.data?.ok, near: false, expected: x.answer, heard: said, heardHTML: `J'ai entendu : « ${esc(said)} »<br><small>${esc(r.data?.feedbackFr || '')}</small>` };
     }
   };
 }
