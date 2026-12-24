@@ -64,7 +64,13 @@ try {
   const title = await evaluate('document.querySelector(".hero h1").textContent');
   check('Leçon de grammaire hors ligne', /présent simple/i.test(title), title);
   await go('#/grammar/present-simple/ex');
-  await evaluate(`(() => { const i = document.querySelector('.in'); i.value = 'lives'; document.querySelector('[data-act=go]').click(); return true; })()`);
+  await evaluate(waitFor('.sbody .prompt'));
+  await evaluate(`(() => { const i = document.querySelector('.in'), o = document.querySelector('.opts button'), c = document.querySelector('.chips .chip');
+    if (i) { i.value = 'lives'; document.querySelector('[data-act=go]').click(); }
+    else if (o) o.click();
+    else { document.querySelector('[data-act=skip]')?.click(); }
+    return true; })()`);
+  await sleep(300);
   // L'ordre des exercices dépend de ceux déjà faits : on vérifie seulement que la correction s'affiche, avec la réponse.
   const fb = await evaluate(`(() => { const f = document.querySelector('.fb'); return f && !f.hidden && /is-(ok|ko|near)/.test(f.className) ? f.textContent : ''; })()`);
   check('Exercice corrigé hors ligne', /Juste|Pas tout à fait|Presque/.test(fb), fb.trim().slice(0, 40));
