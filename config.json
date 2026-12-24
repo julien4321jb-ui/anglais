@@ -157,7 +157,24 @@
         "family": "google"
       }
     ],
-    "whisper": "whisper-large-v3-turbo"
+    "whisper": "whisper-large-v3-turbo",
+    "quick": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "family": "openai"
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "family": "google"
+      },
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "family": "openai"
+      }
+    ]
   },
   "voices": {
     "en-GB": [

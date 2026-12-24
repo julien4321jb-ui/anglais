@@ -24,3 +24,19 @@ test('juge : la consigne cite la source, les réponses et la réponse donnée', 
 test('points : 1 juste, 0,5 demi-faute, 0 faux', () => {
   assert.equal(points({ ok: true }), 1); assert.equal(points({ ok: false, near: true }), 0.5); assert.equal(points({ ok: false }), 0);
 });
+
+test('juge : modèle rapide, réflexion basse, délai court', async () => {
+  let sent;
+  const fetchImpl = async (u, o) => { sent = { u, body: JSON.parse(o.body) }; return { ok: true, status: 200, json: async () => ({ choices: [{ message: { content: '{"verdict":"near","noteFr":"ok"}' } }] }) }; };
+  const c = { ...cfg, quick: [{ provider: 'groq', model: 'rapide', family: 'f' }] };
+  await judge(c, ex, { keys, fetchImpl });
+  assert.equal(sent.body.model, 'rapide');
+  assert.equal(sent.body.reasoning_effort, 'low');
+});
+test('ask : un modèle qui refuse le réglage de réflexion est rappelé sans', async () => {
+  const { ask } = await import('../app/js/core/ai.js');
+  const bodies = [];
+  const fetchImpl = async (u, o) => { const b = JSON.parse(o.body); bodies.push(b); return b.reasoning_effort ? { ok: false, status: 400 } : { ok: true, status: 200, json: async () => ({ choices: [{ message: { content: 'hello' } }] }) }; };
+  const r = await ask(cfg, 'chat', [{ role: 'user', content: 'x' }], { keys, fetchImpl, reasoning: 'low' });
+  assert.equal(r.text, 'hello'); assert.equal(bodies.length, 2);
+});
