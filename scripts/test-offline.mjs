@@ -65,8 +65,9 @@ try {
   check('Leçon de grammaire hors ligne', /présent simple/i.test(title), title);
   await go('#/grammar/present-simple/ex');
   await evaluate(`(() => { const i = document.querySelector('.in'); i.value = 'lives'; document.querySelector('[data-act=go]').click(); return true; })()`);
-  const fb = await evaluate(`document.querySelector('.fb').textContent`);
-  check('Exercice corrigé hors ligne', /Juste/.test(fb), fb.trim().slice(0, 40));
+  // L'ordre des exercices dépend de ceux déjà faits : on vérifie seulement que la correction s'affiche, avec la réponse.
+  const fb = await evaluate(`(() => { const f = document.querySelector('.fb'); return f && !f.hidden && /is-(ok|ko|near)/.test(f.className) ? f.textContent : ''; })()`);
+  check('Exercice corrigé hors ligne', /Juste|Pas tout à fait|Presque/.test(fb), fb.trim().slice(0, 40));
   check('Réponse enregistrée', await evaluate('window.__anglais.app.S.stats.correct') >= 1);
   await go('#/verbs');
   check('Tableau des verbes hors ligne', (await evaluate(waitFor('tbody tr'))) >= 100);
