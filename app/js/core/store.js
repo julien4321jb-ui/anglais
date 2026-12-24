@@ -1,9 +1,12 @@
 // Progression : enregistrée uniquement sur le téléphone (localStorage), avec numéro de version pour les migrations.
+import { respace } from './srs.js';
+
 export const DATA_VERSION = 1;
 export const KEY = 'anglais';
 
 export const blank = () => ({
   v: DATA_VERSION,
+  srsV: 2,        // version des intervalles de révision
   srs: {},        // révisions espacées : "w:<mot>", "p:<phrase>", "iv:<verbe>"
   units: {},      // meilleur score par étape d'unité : { g, v, t } entre 0 et 1
   lessons: {},    // meilleur score par leçon de grammaire (accès libre)
@@ -28,6 +31,7 @@ export function migrate(d) {
   const s = { ...b, ...d, stats: { ...b.stats, ...(d.stats || {}) }, settings: { ...b.settings, ...(d.settings || {}) } };
   if (!Array.isArray(s.days) || !Array.isArray(s.errors) || typeof s.units !== 'object' || typeof s.fav !== 'object') throw new Error('format');
   delete s.app; delete s.exported;
+  if ((d.srsV || 1) < 2) { respace(s.srs); s.srsV = 2; } // nouveaux intervalles, plus espacés
   return s;
 }
 

@@ -1,7 +1,7 @@
-// Demi-faute « de sens » : quand une traduction ne correspond à aucune réponse attendue, une IA dit si
+// Même sens, autre formulation : quand une traduction ne correspond à aucune réponse attendue, une IA dit si
 // elle garde le même sens dans une langue correcte (synonyme, autre tournure : « j'aimerais » pour
-// « je voudrais »). Si oui, c'est une demi-faute : on montre quand même la formulation attendue.
-// L'IA ne peut jamais rendre une réponse entièrement juste : au mieux, elle la classe en « presque ».
+// « je voudrais »). Si oui, la réponse est juste (choix de Julien : ne pas freiner la progression) ;
+// la formulation du cours est quand même montrée. near = « même sens » dans la réponse de l'IA.
 import { ask } from './ai.js';
 import { clean } from './match.js';
 

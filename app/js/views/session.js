@@ -16,8 +16,8 @@ const GRADES = [[1, 'Raté'], [3, 'Difficile'], [4, 'Correct'], [5, 'Facile']];
  * @param el      conteneur de la page
  * @param o       { title, color, items, back, onDone, practice }
  *   item = { kind: 'text'|'choice'|'order'|'flash', prompt, hint, lang, answers, options, correct, back, explain, say, typos, check, judge, onResult }
- *   judge = { source, from } : une réponse fausse est relue par l'IA, qui peut la classer en demi-faute (même sens).
- * Résultat : ok (juste), near (demi-faute : orthographe ou autre tournure correcte, compte pour moitié) ou faux.
+ *   judge = { source, from } : une réponse fausse est relue par l'IA ; si elle a le même sens, elle est juste (autre formulation).
+ * Résultat : ok (juste, éventuellement alt = autre formulation correcte), near (demi-faute d'orthographe, compte pour moitié) ou faux.
  */
 export function runSession(el, o) {
   const items = o.items;
@@ -70,9 +70,11 @@ export function runSession(el, o) {
     done = true;
     const fb = body.querySelector('.fb');
     const say = it.say || (it.lang !== 'fr' && res.expected) || '';
-    const nearMsg = res.why === 'spelling' ? 'Presque : attention à l\'orthographe.' : 'Presque : ta réponse est juste et se comprend, mais la formulation attendue est :';
+    const nearMsg = 'Presque : attention à l\'orthographe.';
     let h = res.ok
-      ? `<p class="ok">Juste !</p>${it.showAnswer ? `<p class="exp">${esc(res.expected)}</p>` : ''}`
+      ? res.alt
+        ? `<p class="ok">Juste ! Même sens. Formulation du cours :</p><p class="exp">${esc(res.expected)}</p>${res.note ? `<p class="why">${esc(res.note)}</p>` : ''}`
+        : `<p class="ok">Juste !</p>${it.showAnswer ? `<p class="exp">${esc(res.expected)}</p>` : ''}`
       : res.near
         ? `<p class="near">${nearMsg}</p><p class="exp">${esc(res.expected)}</p>${res.note ? `<p class="why">${esc(res.note)}</p>` : ''}<p class="meta">Compté comme une demi-faute.</p>`
         : `<p class="ko">${res.given ? 'Pas tout à fait.' : 'La réponse :'}</p><p class="exp">${esc(res.expected)}</p>${res.note ? `<p class="why">${esc(res.note)}</p>` : ''}`;
@@ -111,7 +113,7 @@ export function runSession(el, o) {
         const go = body.querySelector('[data-act=go]'); if (go) { go.disabled = true; go.textContent = 'Je vérifie le sens…'; }
         try {
           const j = await judge(app.CFG.ai, { ...it.judge, given, answers: it.answers });
-          r = { ...r, near: j.near, why: j.near ? 'meaning' : undefined, note: j.note };
+          r = j.near ? { ...r, ok: true, near: false, alt: true, note: j.note } : { ...r, note: j.note };
         } catch { /* pas d'IA disponible : la réponse reste fausse */ }
         judging = false;
         if (at !== i || done) return;

@@ -1,23 +1,32 @@
 // Tests de la logique : révision espacée, correction tolérante, progression, sauvegarde.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { schedule, isDue, isLearned, GRADE } from '../app/js/core/srs.js';
+import { schedule, isDue, isLearned, GRADE, respace } from '../app/js/core/srs.js';
 import { check, variants, clean } from '../app/js/core/match.js';
 import { unitScore, currentUnit, currentLevel, streak, newWords, countNew } from '../app/js/core/progress.js';
 import { blank, migrate, logError } from '../app/js/core/store.js';
 
 const D = '2026-12-16';
 
-test('SM-2 : intervalles 1, 4, puis × facilité ; une erreur fait repartir à 1 jour', () => {
+test('SM-2 : intervalles 3, 8, puis × facilité ; une erreur fait repartir à 1 jour', () => {
   let r = schedule(null, GRADE.good, D);
-  assert.equal(r.i, 1); assert.equal(r.due, '2026-12-17');
-  r = schedule(r, GRADE.good, '2026-12-17'); assert.equal(r.i, 4);
-  r = schedule(r, GRADE.good, '2026-12-21'); assert.equal(r.i, 10);
+  assert.equal(r.i, 3); assert.equal(r.due, '2026-12-19');
+  r = schedule(r, GRADE.good, '2026-12-19'); assert.equal(r.i, 8);
+  r = schedule(r, GRADE.good, '2026-12-27'); assert.equal(r.i, 20);
   assert.ok(isLearned(r));
-  const miss = schedule(r, GRADE.miss, '2026-12-31');
+  assert.equal(schedule(null, GRADE.hard, D).i, 2); assert.equal(schedule(null, GRADE.easy, D).i, 5);
+  const miss = schedule(r, GRADE.miss, '2027-01-16');
   assert.equal(miss.i, 1); assert.equal(miss.n, 0); assert.equal(miss.lapses, 1);
   assert.ok(miss.e < r.e && miss.e >= 1.3);
-  assert.ok(isDue(miss, '2027-01-01')); assert.ok(!isDue(miss, '2026-12-31'));
+  assert.ok(isDue(miss, '2027-01-17')); assert.ok(!isDue(miss, '2027-01-16'));
+});
+test('SM-2 : les cartes déjà programmées sont réespacées une seule fois', () => {
+  const srs = { a: { n: 1, i: 1, e: 2.5, last: D, due: '2026-12-17' }, b: { n: 2, i: 4, e: 2.5, last: D, due: '2026-12-20' }, c: { n: 0, i: 1, last: D, due: '2026-12-17' } };
+  respace(srs);
+  assert.equal(srs.a.due, '2026-12-19'); assert.equal(srs.b.due, '2026-12-24'); assert.equal(srs.c.due, '2026-12-17', 'carte ratée : demain');
+  const s = migrate({ v: 1, srs: { a: { n: 1, i: 1, last: D, due: '2026-12-17' } }, units: {}, days: [], fav: {}, errors: [] });
+  assert.equal(s.srs.a.due, '2026-12-19'); assert.equal(s.srsV, 2);
+  assert.equal(migrate(s).srs.a.due, '2026-12-19');
 });
 test('SM-2 : facile espace plus, difficile espace moins', () => {
   const base = schedule(schedule(null, 4, D), 4, D);
