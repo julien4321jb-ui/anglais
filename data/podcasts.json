@@ -495,6 +495,22 @@
    "note": "",
    "episodes": [
     {
+     "id": "e01c5be74759",
+     "title": "Netherlands bans Meta smart glasses",
+     "date": "2026-12-25",
+     "dur": 1659,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw23z7.mp3",
+     "desc": "A Dutch court has banned the sale of Meta's AI-powered smart glasses in the Netherlands over privacy concerns. The tech giant says it will appeal. Also: Donald Trump says he'll decide \"in the next couple of weeks\" whether to launch a US military operation in Cuba. A suicide bombing at a funeral kills more than 20 people in Pakistan's Khyber Pakhtunkhwa province. Britain's government urges women to"
+    },
+    {
+     "id": "1f8ab2d8ed31",
+     "title": "Ukraine and Russia accuse each other of ceasefire violations",
+     "date": "2026-12-24",
+     "dur": 1579,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw05dk.mp3",
+     "desc": "Ukraine and Russia accuse each other of violating a Christmas ceasefire. Russia says there were 300 breaches by Ukraine. Kyiv accuses Moscow of drone and artillery attacks. Earlier President Zelensky of Ukraine called for an extension of the 48-hour ceasefire to a full two weeks. Also: A court in Bangkok sentences 3 former student activists to prison over speeches they gave calling for a review of"
+    },
+    {
      "id": "adb36e3969c2",
      "title": "Ukraine-Russia Christmas ceasefire begins",
      "date": "2026-12-24",
@@ -573,22 +589,6 @@
      "dur": 1589,
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv1b2s.mp3",
      "desc": "Messages from around the world arrive at the school in Missouri from where Jerry the gingerbread man went missing after being put in the oven. He left the children a note. We speak to three of them, plus their teacher. Also: the experimental vaccine that has shrunk a woman's lung cancer by more than 90%; Coby the Labrador whose job is to sniff out snakes to protect their habitat; why the Dutch are"
-    },
-    {
-     "id": "7a7c16b7de71",
-     "title": "Luigi Mangione sentenced to 35 years",
-     "date": "2026-12-19",
-     "dur": 1632,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv3k43.mp3",
-     "desc": "Luigi Mangione - who admitted to stalking and killing the American healthcare CEO Brian Thompson - has been sentenced to more than 35 years in prison. The federal judge said it was a \"story of so much suffering\". We get the latest from our correspondent at court in New York. Also: Germany's parliament considers banning the right wing AfD party. We find out why seven Chilean firefighters became ars"
-    },
-    {
-     "id": "fcc172dd73a0",
-     "title": "Japan to overhaul its defence and security",
-     "date": "2026-12-18",
-     "dur": 1701,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv13ml.mp3",
-     "desc": "Japan has unveiled a sweeping overhaul of its security policy because of what it describes as \"a strong sense of crisis\". The country's government said its strategy of acquiring long-range missile capabilities could no longer safeguard its national interests, and that it needed to boost the use of artificial intelligence and unmanned systems. Tokyo says the move is driven by Russia's deepening mil"
     }
    ]
   },
