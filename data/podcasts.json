@@ -495,6 +495,22 @@
    "note": "",
    "episodes": [
     {
+     "id": "86b15cb9a084",
+     "title": "Explosions in Kyiv as ceasefire ends",
+     "date": "2026-12-26",
+     "dur": 1686,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw4r8c.mp3",
+     "desc": "There have been explosions in Kyiv, shortly after a Christmas truce between Ukraine and Russia expired. There are two more ceasefires scheduled over the holiday period. Also: Finland says it's shot down a Russian missile in its airspace. 19 people are killed in a crush in southern Nigeria. Pakistan closes down Al Jazeera's news bureau in Islamabad. US and China battle over export controls on AI mi"
+    },
+    {
+     "id": "0965f6493a51",
+     "title": "The Happy Pod: The best stories of 2026",
+     "date": "2026-12-25",
+     "dur": 1816,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvlz7b.mp3",
+     "desc": "The Happy Pod's happiest stories of 2026; including the man who's saving lives with the surgeon who saved his. Mesfin Dollar met Jim Kauten when he travelled from his home in Ethiopia to the United States for two heart surgeries. Now, they operate together with the charity Heart Attack Ethiopia. Also, meet the dads behind the viral sensation 'pints & ponytails'. The sessions include men learning h"
+    },
+    {
      "id": "e01c5be74759",
      "title": "Netherlands bans Meta smart glasses",
      "date": "2026-12-25",
@@ -573,22 +589,6 @@
      "dur": 1676,
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptyrtw.mp3",
      "desc": "Imagine being able to detect dozens of types of cancer with a single blood test, potentially before you even have symptoms. That is the promise of Galleri, a test developed by the American company Grail. This week, it received approval from US regulators, a decision that could pave the way for wider use and insurance coverage. But there’s a catch - a major clinical trial in England, involving more"
-    },
-    {
-     "id": "a80595c2ef21",
-     "title": "Violent anti-government protests in Israel",
-     "date": "2026-12-20",
-     "dur": 1715,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv76jl.mp3",
-     "desc": "Demonstrators in Tel Aviv lit fires and threw stones on a major highway after former Israeli prime minister, Benjamin Netanyahu, urged protestors to bring down the government. Dozens of police were injured and there were many arrests. Also: Romania says it has shot down another suspected Russian drone over its territorial waters in the Black Sea - close to the border with Ukraine. At least six peo"
-    },
-    {
-     "id": "cb626d8b3739",
-     "title": "The Happy Pod: The gingerbread man that ran away",
-     "date": "2026-12-19",
-     "dur": 1589,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pv1b2s.mp3",
-     "desc": "Messages from around the world arrive at the school in Missouri from where Jerry the gingerbread man went missing after being put in the oven. He left the children a note. We speak to three of them, plus their teacher. Also: the experimental vaccine that has shrunk a woman's lung cancer by more than 90%; Coby the Labrador whose job is to sniff out snakes to protect their habitat; why the Dutch are"
     }
    ]
   },
