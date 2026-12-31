@@ -1,5 +1,5 @@
 {
- "rev": "07b004b1f3",
+ "rev": "6f49ca062e",
  "files": [
   {
    "f": "challenges.json",
@@ -95,7 +95,7 @@
   },
   {
    "f": "podcasts.json",
-   "h": "3268ae7793"
+   "h": "bd0a2f4cf7"
   },
   {
    "f": "pron.json",
