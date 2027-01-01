@@ -495,6 +495,22 @@
    "note": "",
    "episodes": [
     {
+     "id": "68bf6fb7efae",
+     "title": "Putin and Zelensky thank troops as brief ceasefire holds",
+     "date": "2027-01-01",
+     "dur": 1680,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwwpdl.mp3",
+     "desc": "The Russian and Ukrainian leaders have marked the New Year with speeches praising the bravery of their militaries and the stoicism of their civilian populations. We ask what the future could hold for both sides. Also: what European countries can learn from Finland about preparing for the possibility of a war with Russia. Commemorations are held in a Swiss ski resort, a year after a blaze killed mo"
+    },
+    {
+     "id": "87338af97c5f",
+     "title": "Dozens killed in Kashmir avalanche",
+     "date": "2026-12-31",
+     "dur": 1846,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwtj0p.mp3",
+     "desc": "Rescue operations are under way in Indian-administered Kashmir, where more than 30 people have been killed and dozens more are missing after a massive avalanche. Snow and debris engulfed houses as they swept through a village in the Gurez Valley. Also, there's been an upsurge in tension between the United States and Iran, with more ships being hit in the Strait of Hormuz. The second of three 48-ho"
+    },
+    {
      "id": "4f3676046f8b",
      "title": "Second Ukraine Russia ceasefire underway",
      "date": "2026-12-31",
@@ -573,22 +589,6 @@
      "dur": 1686,
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw4r8c.mp3",
      "desc": "There have been explosions in Kyiv, shortly after a Christmas truce between Ukraine and Russia expired. There are two more ceasefires scheduled over the holiday period. Also: Finland says it's shot down a Russian missile in its airspace. 19 people are killed in a crush in southern Nigeria. Pakistan closes down Al Jazeera's news bureau in Islamabad. US and China battle over export controls on AI mi"
-    },
-    {
-     "id": "0965f6493a51",
-     "title": "The Happy Pod: The best stories of 2026",
-     "date": "2026-12-25",
-     "dur": 1816,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvlz7b.mp3",
-     "desc": "The Happy Pod's happiest stories of 2026; including the man who's saving lives with the surgeon who saved his. Mesfin Dollar met Jim Kauten when he travelled from his home in Ethiopia to the United States for two heart surgeries. Now, they operate together with the charity Heart Attack Ethiopia. Also, meet the dads behind the viral sensation 'pints & ponytails'. The sessions include men learning h"
-    },
-    {
-     "id": "e01c5be74759",
-     "title": "Netherlands bans Meta smart glasses",
-     "date": "2026-12-25",
-     "dur": 1659,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw23z7.mp3",
-     "desc": "A Dutch court has banned the sale of Meta's AI-powered smart glasses in the Netherlands over privacy concerns. The tech giant says it will appeal. Also: Donald Trump says he'll decide \"in the next couple of weeks\" whether to launch a US military operation in Cuba. A suicide bombing at a funeral kills more than 20 people in Pakistan's Khyber Pakhtunkhwa province. Britain's government urges women to"
     }
    ]
   },
