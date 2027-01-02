@@ -495,6 +495,22 @@
    "note": "",
    "episodes": [
     {
+     "id": "69ebb8c7df6d",
+     "title": "US and Israel launch new strikes on Iran",
+     "date": "2027-01-02",
+     "dur": 1714,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0px0b6y.mp3",
+     "desc": "The US and Israel have attacked Iran with Donald Trump saying the strikes, which targeted military leaders and launch sites, are not over \"by a long shot\". Iran has vowed a \"crushing and decisive response\" to the attacks, which were heard in major cities including Tehran. Retaliatory strikes are being reported across the Middle East, with explosions heard in Israel and several Gulf countries. Also"
+    },
+    {
+     "id": "03c243a7b7bc",
+     "title": "Gaza officials: Israeli strikes kill 15 Palestinians",
+     "date": "2027-01-01",
+     "dur": 1614,
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pwys3q.mp3",
+     "desc": "The Gaza civil defence service, which operates under the Hamas-led government, says at least 15 people have been killed in Israeli attacks today. In one incident, eight family members, including two children and two women, are reported to have been killed by Israeli artillery shelling of a house in Gaza City. The Israeli military said it carried out two strikes against \"terrorists\" but did not giv"
+    },
+    {
      "id": "68bf6fb7efae",
      "title": "Putin and Zelensky thank troops as brief ceasefire holds",
      "date": "2027-01-01",
@@ -573,22 +589,6 @@
      "dur": 1633,
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvysfh.mp3",
      "desc": "President Donald Trump has voiced his support for a bill going through Congress which aims to move the United States to Daylight Saving Time permanently, and abolish changing the clocks bi-annually. It’s not the first time that the US government, or politicians globally, have experimented with whether to change the clocks or not. So what happens when time becomes a political issue? Asma speaks to "
-    },
-    {
-     "id": "3cd41c763e93",
-     "title": "Cuban president vows not to surrender to US aggression",
-     "date": "2026-12-27",
-     "dur": 1695,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw8f4p.mp3",
-     "desc": "President Miguel Díaz-Canel says Cuba will not surrender in the face of US aggression, as American military activity fuels fears of an attack similar to the operation that ousted the Maduro regime in Venezuela. Also: Israel kills Hezbollah's military chief of staff in an airstrike in Lebanon. Ukraine deploys robots to rescue civilians from the front line. El Niño batters South America with extreme"
-    },
-    {
-     "id": "86b15cb9a084",
-     "title": "Explosions in Kyiv as ceasefire ends",
-     "date": "2026-12-26",
-     "dur": 1686,
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pw4r8c.mp3",
-     "desc": "There have been explosions in Kyiv, shortly after a Christmas truce between Ukraine and Russia expired. There are two more ceasefires scheduled over the holiday period. Also: Finland says it's shot down a Russian missile in its airspace. 19 people are killed in a crush in southern Nigeria. Pakistan closes down Al Jazeera's news bureau in Islamabad. US and China battle over export controls on AI mi"
     }
    ]
   },
@@ -598,6 +598,14 @@
    "level": "B2",
    "note": "",
    "episodes": [
+    {
+     "id": "1648fbb27b53",
+     "title": "Seth Rogen Knows the Secret to Marriage — and Being Rich in Hollywood [Re-Run]",
+     "date": "2027-01-02",
+     "dur": 4603,
+     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/440121b2-b757-4c54-99dc-41386eaad5e7/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=440121b2-b757-4c54-99dc-41386eaad5e7&feed=54nAGcIl",
+     "desc": "To ring in the new year, we’re airing one of our favorites from last year: Lulu’s conversation with Seth Rogen. This episode originally aired on June 13, 2026. Since it aired, Rogen (along with the entire cast of “The Invite”) was nominated for a Golden Globe for his performance. Thoughts? Email us at&nbsp; theinterview@nytimes.com Watch our show on YouTube: youtube.com/@TheInterviewPodcast For tr"
+    },
     {
      "id": "045050f25303",
      "title": "How a 1,000-Year-Old Tapestry Took London by Storm (Encore)",
@@ -685,14 +693,6 @@
      "dur": 2559,
      "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/ef97835c-5fb4-4610-b38c-8524484305e8/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=ef97835c-5fb4-4610-b38c-8524484305e8&feed=54nAGcIl",
      "desc": "This year, Melissa Kirsch, a writer at large for The Times, brought readers The Good List , a weekly newsletter of ideas, inspiration, artifacts, rituals and provocations that are, well, good. Kirsch’s mission is to “undertake the pursuit of joy with sincerity — not without discernment, but with a discerning curiosity.” On today’s episode of “The Sunday Daily,” Kirsch talks with host Michael Barba"
-    },
-    {
-     "id": "60b0211f1dc7",
-     "title": "Andrew Garfield Feels It All. Including in This Interview.",
-     "date": "2026-12-19",
-     "dur": 2783,
-     "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/bf54f59a-d80f-465a-88ca-474a8dd1e040/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=bf54f59a-d80f-465a-88ca-474a8dd1e040&feed=54nAGcIl",
-     "desc": "The actor, who plays Sam Altman in his latest movie, is flooded with gratitude, disgusted and overwhelmed. Thoughts? Email us at&nbsp; theinterview@nytimes.com Watch our show on YouTube: youtube.com/@TheInterviewPodcast For transcripts and more, visit: nytimes.com/theinterview For more information on today’s episode, visit nytimes.com/thedaily . Transcripts of each episode will be made available b"
     }
    ]
   }
